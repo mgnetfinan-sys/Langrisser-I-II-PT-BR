@@ -1,0 +1,20 @@
+# Ignora tudo e libera somente o que pode ser publicado
+*
+!*/
+!/.gitignore
+!/README.md
+!/LEIA-ME.txt
+!/LICENSE
+!/LICENSE-TRADUCAO.md
+!/textos/*.tsv
+!/ferramentas/*.py
+
+# Nunca publicar: arquivos do jogo, backups, caches
+_backup_original/
+__pycache__/
+preview/
+lotes/
+*.assets
+*.resS
+*.bak*
+*.pyc

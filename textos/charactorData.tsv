@@ -1,0 +1,402 @@
+linha	coluna	ingles	portugues
+11	表示名称EN		Dummy
+12	表示名称EN		Civil
+13	表示名称EN		Soldado
+14	表示名称EN		Berserker
+15	表示名称EN		Guarda Sombria
+16	表示名称EN		Canhão
+17	表示名称EN		Ogro
+18	表示名称EN		Piqueiro
+19	表示名称EN		Falange
+20	表示名称EN		Golem
+21	表示名称EN		Lanceiro
+22	表示名称EN		Tropa
+23	表示名称EN		Dragão Cavaleiro
+24	表示名称EN		Lanceiro Real
+25	表示名称EN		Homem-Lobo
+26	表示名称EN		Fada
+27	表示名称EN		Harpia
+28	表示名称EN		Gárgula
+29	表示名称EN		Anjo
+30	表示名称EN		Grifo
+31	表示名称EN		Homem-Peixe
+32	表示名称EN		Homem-Lagarto
+33	表示名称EN		Nix
+34	表示名称EN		Monge
+35	表示名称EN		Cruzado
+36	表示名称EN		Bárbaro
+37	表示名称EN		Bandido
+38	表示名称EN		Elfo
+39	表示名称EN		Elfo Sombrio
+40	表示名称EN		Bruxa
+41	表示名称EN		Alto Elfo
+42	表示名称EN		Balista
+43	表示名称EN		Demônio
+44	表示名称EN		Arquidemônio
+45	表示名称EN		Zumbi
+46	表示名称EN		Esqueleto
+47	表示名称EN		Slime
+48	表示名称EN		Cão Infernal
+49	表示名称EN		Formiga Gigante
+50	表示名称EN		Rastejante
+51	表示名称EN		Dino de Osso
+52	表示名称EN		Leviatã
+53	表示名称EN		Morcego
+54	表示名称EN		Espectro
+55	表示名称EN		Espectro Sombrio
+56	表示名称EN		Elemental
+57	表示名称EN		Calcáspides
+58	表示名称EN		Bruxa Suprema
+59	表示名称EN		Balista Elite
+60	表示名称EN		Dummy
+61	表示名称EN		Fenrir
+62	表示名称EN		Valquíria
+63	表示名称EN		Freya
+64	表示名称EN		Lorde Demônio
+65	表示名称EN		Golem de Ferro
+66	表示名称EN		Salamandra
+67	表示名称EN		Dragão Branco
+68	表示名称EN		Sleipnir
+69	表示名称EN		Irmão
+70	表示名称EN		Dummy
+71	表示名称EN		Rastejante do Pântano
+72	表示名称EN		Armadura Viva
+73	表示名称EN		Golem de Pedra
+74	表示名称EN		Fantasma
+75	表示名称EN		Lich
+76	表示名称EN		Cérbero
+77	表示名称EN		Mestre dos Dinos
+78	表示名称EN		Lobisomem
+79	表示名称EN		Serpente
+80	表示名称EN		Rainha Formiga
+81	表示名称EN		Fênix
+82	表示名称EN		Wyvern
+83	表示名称EN		Roca
+84	表示名称EN		Dullahan
+85	表示名称EN		Lorde Vampiro
+86	表示名称EN		Vampiro
+87	表示名称EN		Súcubo
+88	表示名称EN		Grande Dragão
+89	表示名称EN		Jormungand
+90	表示名称EN		Kraken
+91	表示名称EN		Cila
+92	表示名称EN		Minotauro
+93	表示名称EN		Ifrit
+94	表示名称EN		Basilisco
+95	表示名称EN		Dummy
+96	表示名称EN		Dummy
+97	表示名称EN		Dummy
+98	表示名称EN		Dummy
+99	表示名称EN		Dummy
+100	表示名称EN		Dummy
+101	表示名称EN		Fenrir
+102	表示名称EN		Valquíria
+103	表示名称EN		Freya
+104	表示名称EN		Lorde Demônio
+105	表示名称EN		Golem de Ferro
+106	表示名称EN		Salamandra
+107	表示名称EN		Dragão Branco
+108	表示名称EN		Sleipnir
+109	表示名称EN		Irmão
+110	表示名称EN		Dummy
+111	表示名称EN		Ledin
+112	表示名称EN		Chris
+113	表示名称EN		Taylor
+114	表示名称EN		Narm
+115	表示名称EN		Jessica
+116	表示名称EN		Hawking
+117	表示名称EN		Thorn
+118	表示名称EN		Albert
+119	表示名称EN		Lance
+120	表示名称EN		Volkoff
+121	表示名称EN		Laias
+122	表示名称EN		Laetitia
+123	表示名称EN		Digos
+124	表示名称EN		Boser
+125	表示名称EN		Nagya
+126	表示名称EN		Nicolis
+127	表示名称EN		Betty
+128	表示名称EN		Ledin
+129	表示名称EN		Elwin
+130	表示名称EN		Liana
+131	表示名称EN		Cherie
+132	表示名称EN		Keith
+133	表示名称EN		Scott
+134	表示名称EN		Lester
+135	表示名称EN		Aaron
+136	表示名称EN		Hein
+137	表示名称EN		Rohga
+138	表示名称EN		Leon
+139	表示名称EN		Imelda
+140	表示名称EN		Egbert
+141	表示名称EN		Vargas
+142	表示名称EN		Sonya
+143	表示名称EN		Princesa Sombria
+144	表示名称EN		Lana
+145	表示名称EN		Est
+146	表示名称EN		Ost
+147	表示名称EN		Elwin
+148	表示名称EN		Illzach
+149	表示名称EN		Xeld
+150	表示名称EN		Celia
+151	表示名称EN		Caos
+152	表示名称EN		Lucilis
+153	表示名称EN		Sieghard
+154	表示名称EN		Laird
+155	表示名称EN		Ridel
+156	表示名称EN		Evanze
+157	表示名称EN		Baldo
+158	表示名称EN		Zolm
+159	表示名称EN		Morgan
+160	表示名称EN		Eliza
+161	表示名称EN		Bernhardt
+162	表示名称EN		Loren
+163	表示名称EN		Sar Galious
+164	表示名称EN		Ka Iroh
+165	表示名称EN		De Motov
+166	表示名称EN		Guerreiro Shika
+167	表示名称EN		Aldeão
+168	表示名称EN		Sacerdote
+169	表示名称EN		Adon
+170	表示名称EN		Samson
+171	表示名称EN		Baran
+172	表示名称EN		Irmão
+173	表示名称EN		Oficial Imperial
+174	表示名称EN		Oficial Imperial
+175	表示名称EN		Oficial Imperial
+176	表示名称EN		Oficial Imperial
+177	表示名称EN		Oficial Imperial
+178	表示名称EN		Oficial Imperial
+179	表示名称EN		Oficial Imperial
+180	表示名称EN		Oficial Imperial
+181	表示名称EN		Oficial Imperial
+182	表示名称EN		Oficial Imperial
+183	表示名称EN		Ledin
+184	表示名称EN		Chris
+185	表示名称EN		Taylor
+186	表示名称EN		Narm
+187	表示名称EN		Jessica
+188	表示名称EN		Hawking
+189	表示名称EN		Thorn
+190	表示名称EN		Albert
+191	表示名称EN		Lance
+192	表示名称EN		Volkoff
+193	表示名称EN		Laias
+194	表示名称EN		Laetitia
+195	表示名称EN		Digos
+196	表示名称EN		Boser
+197	表示名称EN		Nagya
+198	表示名称EN		Nicolis
+199	表示名称EN		Betty
+200	表示名称EN		Elwin
+201	表示名称EN		Liana
+202	表示名称EN		Cherie
+203	表示名称EN		Keith
+204	表示名称EN		Scott
+205	表示名称EN		Lester
+206	表示名称EN		Aaron
+207	表示名称EN		Hein
+208	表示名称EN		Rohga
+209	表示名称EN		Leon
+210	表示名称EN		Imelda
+211	表示名称EN		Egbert
+212	表示名称EN		Vargas
+213	表示名称EN		Sonya
+214	表示名称EN		Princesa Sombria
+215	表示名称EN		Lana
+216	表示名称EN		Est
+217	表示名称EN		Ost
+218	表示名称EN		Kossel
+219	表示名称EN		Antonov
+220	表示名称EN		Nervye
+221	表示名称EN		Bernoulli
+222	表示名称EN		Zaldaff
+223	表示名称EN		Galvez
+224	表示名称EN		Scaladis
+225	表示名称EN		Kirchner
+226	表示名称EN		Distin
+227	表示名称EN		Barents
+228	表示名称EN		Distin
+229	表示名称EN		Pahrenz (não usado)
+230	表示名称EN		Reslam
+231	表示名称EN		Assam
+232	表示名称EN		Axel
+233	表示名称EN		Lukeward
+234	表示名称EN		Lersath
+235	表示名称EN		Larcas
+236	表示名称EN		Liup
+237	表示名称EN		Matunis
+238	表示名称EN		Ramisrose
+239	表示名称EN		Alfern
+240	表示名称EN		Morgan
+241	表示名称EN		Ojha
+242	表示名称EN		Akutrakt
+243	表示名称EN		Zervith
+244	表示名称EN		Terlhorn
+245	表示名称EN		Heisgate
+246	表示名称EN		Tsudak
+247	表示名称EN		Augitans
+248	表示名称EN		Drafiem
+249	表示名称EN		Hedias
+250	表示名称EN		Nicolis
+251	表示名称EN		Sacerdote
+252	表示名称EN		Camilla
+253	表示名称EN		Kramer
+254	表示名称EN		Faias
+255	表示名称EN		Bruxa
+256	表示名称EN		Akitaan
+257	表示名称EN		Ukkii
+258	表示名称EN		Kanio
+259	表示名称EN		Ledin
+260	表示名称EN		Rastejante do Pântano
+261	表示名称EN		Rastejante do Pântano
+262	表示名称EN		Rastejante do Pântano
+263	表示名称EN		Rastejante do Pântano
+264	表示名称EN		Armadura Viva
+265	表示名称EN		Golem de Pedra
+266	表示名称EN		Fantasma
+267	表示名称EN		Cérbero
+268	表示名称EN		Cérbero
+269	表示名称EN		Cérbero
+270	表示名称EN		Mestre dos Dinos
+271	表示名称EN		Mestre dos Dinos
+272	表示名称EN		Mestre dos Dinos
+273	表示名称EN		Lobisomem
+274	表示名称EN		Lobisomem
+275	表示名称EN		Lobisomem
+276	表示名称EN		Lobisomem
+277	表示名称EN		Serpente
+278	表示名称EN		Serpente
+279	表示名称EN		Serpente
+280	表示名称EN		Rainha Formiga
+281	表示名称EN		Fênix
+282	表示名称EN		Fênix
+283	表示名称EN		Wyvern
+284	表示名称EN		Wyvern
+285	表示名称EN		Wyvern
+286	表示名称EN		Roca
+287	表示名称EN		Lorde Vampiro
+288	表示名称EN		Lorde Vampiro
+289	表示名称EN		Súcubo
+290	表示名称EN		Súcubo
+291	表示名称EN		Grande Dragão
+292	表示名称EN		Grande Dragão
+293	表示名称EN		Jormungand
+294	表示名称EN		Kraken
+295	表示名称EN		Cila
+296	表示名称EN		Minotauro
+297	表示名称EN		Minotauro
+298	表示名称EN		Basilisco
+299	表示名称EN		Guerreiro Shika
+300	表示名称EN		Guerreiro Shika
+301	表示名称EN		Guerreiro Shika
+302	表示名称EN		Guerreiro Shika
+303	表示名称EN		Guerreiro Shika
+304	表示名称EN		Aldeão
+305	表示名称EN		Aldeão
+306	表示名称EN		Irmão
+307	表示名称EN		Irmão
+308	表示名称EN		Irmão
+309	表示名称EN		Irmão
+310	表示名称EN		Irmão
+311	表示名称EN		Comandante
+312	表示名称EN		Comandante
+313	表示名称EN		Comandante
+314	表示名称EN		Comandante
+315	表示名称EN		Comandante
+316	表示名称EN		Comandante
+317	表示名称EN		Comandante Aliado
+318	表示名称EN		Comandante Aliado
+319	表示名称EN		Oficial Imperial
+320	表示名称EN		Oficial Imperial
+321	表示名称EN		Oficial Imperial
+322	表示名称EN		Oficial Imperial
+323	表示名称EN		Oficial Imperial
+324	表示名称EN		Mensageiro
+325	表示名称EN		Mensageiro
+326	表示名称EN		Mensageiro
+327	表示名称EN		Mensageiro
+328	表示名称EN		Bandido
+329	表示名称EN		Comandante Aliado
+330	表示名称EN		Comandante Aliado
+331	表示名称EN		Comandante Aliado
+332	表示名称EN		Comandante Aliado
+333	表示名称EN		Comandante Aliado
+334	表示名称EN		Comandante Aliado
+335	表示名称EN		Assassino
+336	表示名称EN		Assassino
+337	表示名称EN		Assassino
+338	表示名称EN		Assassino
+339	表示名称EN		Comandante
+340	表示名称EN		Comandante
+341	表示名称EN		Oficial Imperial
+342	表示名称EN		Oficial Imperial
+343	表示名称EN		Bandido
+344	表示名称EN		Bandido
+345	表示名称EN		Bandido
+346	表示名称EN		Bandido
+347	表示名称EN		Bandido
+348	表示名称EN		Comandante
+349	表示名称EN		Comandante
+350	表示名称EN		Comandante
+351	表示名称EN		Comandante
+352	表示名称EN		Comandante
+353	表示名称EN		Oficial Imperial
+354	表示名称EN		Comandante
+355	表示名称EN		Comandante
+356	表示名称EN		Comandante
+357	表示名称EN		Comandante
+358	表示名称EN		Comandante
+359	表示名称EN		Oficial Imperial
+360	表示名称EN		Oficial Imperial
+361	表示名称EN		Oficial Imperial
+362	表示名称EN		Comandante
+363	表示名称EN		Comandante
+364	表示名称EN		Comandante
+365	表示名称EN		Comandante
+366	表示名称EN		Comandante
+367	表示名称EN		Oficial Imperial
+368	表示名称EN		Comandante
+369	表示名称EN		Comandante
+370	表示名称EN		Comandante Aliado
+371	表示名称EN		Comandante Aliado
+372	表示名称EN		Oficial Imperial
+373	表示名称EN		Comandante
+374	表示名称EN		Comandante
+375	表示名称EN		Comandante
+376	表示名称EN		Comandante
+377	表示名称EN		Comandante
+378	表示名称EN		Oficial Imperial
+379	表示名称EN		Comandante
+380	表示名称EN		Comandante
+381	表示名称EN		Comandante
+382	表示名称EN		Comandante
+383	表示名称EN		Comandante
+384	表示名称EN		Comandante
+385	表示名称EN		Oficial Imperial
+386	表示名称EN		Oficial Imperial
+387	表示名称EN		Oficial Imperial
+388	表示名称EN		Oficial Imperial
+389	表示名称EN		Oficial Imperial
+390	表示名称EN		Oficial Imperial
+391	表示名称EN		Oficial Imperial
+392	表示名称EN		Oficial Imperial
+393	表示名称EN		Oficial Imperial
+394	表示名称EN		Comandante
+395	表示名称EN		Comandante
+396	表示名称EN		Comandante
+397	表示名称EN		Comandante
+398	表示名称EN		Comandante
+399	表示名称EN		Comandante
+400	表示名称EN		Oficial Imperial
+401	表示名称EN		Oficial Imperial
+402	表示名称EN		Comandante
+403	表示名称EN		Comandante
+404	表示名称EN		Comandante
+405	表示名称EN		Comandante
+406	表示名称EN		Comandante
+407	表示名称EN		Oficial Imperial
+408	表示名称EN		Oficial Imperial
+409	表示名称EN		Oficial Imperial
+410	表示名称EN		Oficial Imperial
+411	表示名称EN		Oficial Imperial

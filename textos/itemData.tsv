@@ -1,0 +1,385 @@
+linha	coluna	ingles	portugues
+12	アイテム名称_EN		Item 0
+12	説明文_EN		Português:0
+12	説明文ショート_EN		Português:0
+13	アイテム名称_EN		Faca
+13	説明文_EN		ATQ<#ffdd00>+3<#ffffff>　⏎Uma faca do dia a dia que serve tanto de ferramenta prática quanto de arma.
+13	説明文ショート_EN		ATQ<#ffdd00>+3<#ffffff>
+14	アイテム名称_EN		Martelo de Guerra
+14	説明文_EN		ATQ<#ffdd00>+8<#ffffff>　DES<#88aaff>-2<#ffffff>　⏎Um martelo gigantesco com uma ponta de um dos lados para perfurar armaduras.
+14	説明文ショート_EN		ATQ<#ffdd00>+8<#ffffff>　DES<#88aaff>-2<#ffffff>　
+15	アイテム名称_EN		Espada Grande
+15	説明文_EN		ATQ<#ffdd00>+10<#ffffff>　⏎Esta espada extremamente pesada， do tamanho de um adulto， exige as duas mãos para ser empunhada.
+15	説明文ショート_EN		ATQ<#ffdd00>+10<#ffffff>　
+16	アイテム名称_EN		Estilete
+16	説明文_EN		ATQ<#ffdd00>+5<#ffffff>　DES<#ffdd00>+3<#ffffff>　AGI<#ffdd00>+3<#ffffff>　⏎Uma adaga de incrível poder de perfuração， fácil de usar， até para magos de baixo nível.
+16	説明文ショート_EN		ATQ<#ffdd00>+5<#ffffff>　DES<#ffdd00>+3<#ffffff>　AGI<#ffdd00>+3<#ffffff>　
+17	アイテム名称_EN		Machado Lochaber
+17	説明文_EN		ATQ<#ffdd00>+10<#ffffff>　DEF<#ffdd00>+5<#ffffff>　⏎Machado fácil de empunhar， usado para derrubar cavalaria.
+17	説明文ショート_EN		ATQ<#ffdd00>+10<#ffffff>　DEF<#ffdd00>+5<#ffffff>　
+18	アイテム名称_EN		Cajado
+18	説明文_EN		ATQ<#ffdd00>+5<#ffffff>　MAG<#ffdd00>+10<#ffffff>　⏎Um bastão que amplifica o poder mágico， mas também pode ser usado para golpear.
+18	説明文ショート_EN		ATQ<#ffdd00>+5<#ffffff>　MAG<#ffdd00>+10<#ffffff>　
+19	アイテム名称_EN		Introdução à Magia
+19	説明文_EN		MAG<#ffdd00>+15<#ffffff>　RMG<#ffdd00>+5<#ffffff>　⏎Toda magia começa pelo básico. Bem-vindo ao mundo da magia!
+19	説明文ショート_EN		MAG<#ffdd00>+15<#ffffff>　RMG<#ffdd00>+5<#ffffff>　
+20	アイテム名称_EN		Pallasch
+20	説明文_EN		Bônus de Área: ATQ<#ffdd00>+5%<#ffffff>　ATQ<#ffdd00>+15<#ffffff>　⏎Espada larga e reta， com lâminas dos dois lados， usada pela cavalaria.
+20	説明文ショート_EN		Bônus de Área: ATQ<#ffdd00>+5%<#ffffff>　ATQ<#ffdd00>+15<#ffffff>　
+21	アイテム名称_EN		Sinclair
+21	説明文_EN		ATQ<#ffdd00>+15<#ffffff>　DEF<#ffdd00>+10<#ffffff>　⏎Espada de dois gumes， popular por seu formato simples. Ótima tanto para infantaria quanto para cavalaria.
+21	説明文ショート_EN		ATQ<#ffdd00>+15<#ffffff>　DEF<#ffdd00>+10<#ffffff>　
+22	アイテム名称_EN		Varinha Mágica
+22	説明文_EN		ATQ<#ffdd00>+10<#ffffff>　MAG<#ffdd00>+10<#ffffff>　⏎Varinha encantada que extrai a energia espiritual de quem a usa.
+22	説明文ショート_EN		ATQ<#ffdd00>+10<#ffffff>　MAG<#ffdd00>+10<#ffffff>　
+23	アイテム名称_EN		Cajado de Gemas
+23	説明文_EN		MAG<#ffdd00>+20<#ffffff>　⏎Varinha adornada com gemas para aumentar ainda mais seu poder mágico.
+23	説明文ショート_EN		MAG<#ffdd00>+20<#ffffff>　
+24	アイテム名称_EN		Tomo do Feiticeiro
+24	説明文_EN		MAG<#ffdd00>+15<#ffffff>　RMG<#ffdd00>+10<#ffffff>　⏎Livro para magos em formação que aprendem magia sem mestre. Mas cuidado， pois você também pode descobrir maldições...
+24	説明文ショート_EN		MAG<#ffdd00>+15<#ffffff>　RMG<#ffdd00>+10<#ffffff>　
+25	アイテム名称_EN		Glaive
+25	説明文_EN		ATQ<#ffdd00>+25<#ffffff>　⏎Lança versátil， marcada por uma grande ponta. Pode cortar， espetar， perfurar ou retalhar.
+25	説明文ショート_EN		ATQ<#ffdd00>+25<#ffffff>　
+26	アイテム名称_EN		Alabarda
+26	説明文_EN		Bônus de Área: DEF<#ffdd00>+10%<#ffffff>　ATQ<#ffdd00>+18<#ffffff>　DEF<#ffdd00>+10<#ffffff>　⏎Uma arma que se adapta a qualquer situação. Exige habilidade para empunhar.
+26	説明文ショート_EN		Bônus de Área: DEF<#ffdd00>+10%<#ffffff>　ATQ<#ffdd00>+18<#ffffff>　DEF<#ffdd00>+10<#ffffff>　
+27	アイテム名称_EN		Varinha de Visgo
+27	説明文_EN		Bônus de Área: RMG<#ffdd00>+15%<#ffffff>　MAG<#ffdd00>+30<#ffffff>　⏎Varinha feita de visgo， que dizem ser um poderoso catalisador mágico.
+27	説明文ショート_EN		Bônus de Área: RMG<#ffdd00>+15%<#ffffff>　MAG<#ffdd00>+30<#ffffff>　
+28	アイテム名称_EN		Grimório
+28	説明文_EN		MAG<#ffdd00>+25<#ffffff>　RMG<#ffdd00>+15<#ffffff>　⏎Livro que contém segredos sobre a história da magia， rituais de invocação e feitiços.
+28	説明文ショート_EN		MAG<#ffdd00>+25<#ffffff>　RMG<#ffdd00>+15<#ffffff>　
+29	アイテム名称_EN		Arco Longo
+29	説明文_EN		ATQ<#ffdd00>+30<#ffffff>　DES<#ffdd00>+7<#ffffff>　⏎Arco simples e poderoso， feito de teixo.
+29	説明文ショート_EN		ATQ<#ffdd00>+30<#ffffff>　DES<#ffdd00>+7<#ffffff>　
+30	アイテム名称_EN		Flamberge
+30	説明文_EN		ATQ<#ffdd00>+35<#ffffff>　⏎Espada de duas mãos com lâmina ondulada， especialmente afiada. Muitos a adoram por sua aparência real.
+30	説明文ショート_EN		ATQ<#ffdd00>+35<#ffffff>　
+31	アイテム名称_EN		Zweihander
+31	説明文_EN		ATQ<#ffdd00>+30<#ffffff>　DEF<#ffdd00>+10<#ffffff>　AGI<#88aaff>-2<#ffffff>　⏎Espada de duas mãos usada comumente por mercenários. Sua lâmina grande se sai bem tanto no ataque quanto na defesa.
+31	説明文ショート_EN		ATQ<#ffdd00>+30<#ffffff>　DEF<#ffdd00>+10<#ffffff>　AGI<#88aaff>-2<#ffffff>　
+32	アイテム名称_EN		Cajado de Cristal
+32	説明文_EN		MAG<#ffdd00>+45<#ffffff>　⏎Varinha coberta por uma infinidade de cristais. É um pouco frágil， então use com cuidado.
+32	説明文ショート_EN		MAG<#ffdd00>+45<#ffffff>　
+33	アイテム名称_EN		Cajado do Mago
+33	説明文_EN		Bônus de Área: RMG<#ffdd00>+10%<#ffffff>　MAG<#ffdd00>+40<#ffffff>　⏎Varinha feita à mão por um mágico habilidoso. É um item popular no bazar.
+33	説明文ショート_EN		Bônus de Área: RMG<#ffdd00>+10%<#ffffff>　MAG<#ffdd00>+40<#ffffff>　
+34	アイテム名称_EN		Balestra
+34	説明文_EN		ATQ<#ffdd00>+50<#ffffff>　DEF<#88aaff>-10<#ffffff>　MOV<#88aaff>-1<#ffffff>　⏎Balestra mecânica poderosa. Exige tempo para recarregar.
+34	説明文ショート_EN		ATQ<#ffdd00>+50<#ffffff>　DEF<#88aaff>-10<#ffffff>　MOV<#88aaff>-1<#ffffff>　
+35	アイテム名称_EN		Machado do Diabo
+35	説明文_EN		ATQ<#ffdd00>+55<#ffffff>　DEF<#88aaff>-30<#ffffff>　⏎Machado de batalha ensanguentado que amaldiçoa quem o empunha em troca de força profana.
+35	説明文ショート_EN		ATQ<#ffdd00>+55<#ffffff>　DEF<#88aaff>-30<#ffffff>　
+36	アイテム名称_EN		Espada Dourada
+36	説明文_EN		ATQ<#ffdd00>+40<#ffffff>　DEF<#ffdd00>+10<#ffffff>　⏎Espada que ilumina todos no campo de batalha. Não há melhor forma de exibir seu prestígio.
+36	説明文ショート_EN		ATQ<#ffdd00>+40<#ffffff>　DEF<#ffdd00>+10<#ffffff>　
+37	アイテム名称_EN		Espada do Exorcista
+37	説明文_EN		ATQ<#ffdd00>+50<#ffffff>　⏎Dizem que esta espada pode exorcizar demônios. Superstições à parte， sua lâmina afiada faz dela uma visão comum na linha de frente.
+37	説明文ショート_EN		ATQ<#ffdd00>+50<#ffffff>　
+38	アイテム名称_EN		Cajado de Força
+38	説明文_EN		ATQ<#ffdd00>+10<#ffffff>　MAG<#ffdd00>+50<#ffffff>　⏎Varinha que torna quem a empunha mais forte na magia e no corpo. Sua fabricação é incomparável.
+38	説明文ショート_EN		ATQ<#ffdd00>+10<#ffffff>　MAG<#ffdd00>+50<#ffffff>　
+39	アイテム名称_EN		Varinha Dourada
+39	説明文_EN		ATQ<#88aaff>-10<#ffffff>　MAG<#ffdd00>+50<#ffffff>　MP<#ffdd00>+10<#ffffff>　⏎Varinha de ouro puro. Sua própria existência parece metafísica.
+39	説明文ショート_EN		ATQ<#88aaff>-10<#ffffff>　MAG<#ffdd00>+50<#ffffff>　MP<#ffdd00>+10<#ffffff>　
+40	アイテム名称_EN		Lança Flamejante
+40	説明文_EN		ATQ<#ffdd00>+40<#ffffff>　MAG<#ffdd00>+30<#ffffff>　⏎Lança encantada， embebida em chamas escaldantes， que dizem ter pertencido a um lendário cavaleiro dragão.
+40	説明文ショート_EN		ATQ<#ffdd00>+40<#ffffff>　MAG<#ffdd00>+30<#ffffff>　
+41	アイテム名称_EN		Lâmina de Gelo
+41	説明文_EN		ATQ<#ffdd00>+60<#ffffff>　DEF<#ffdd00>+20<#ffffff>　⏎Espada encantada de uma afiação peculiar， capaz de congelar a alma de quem ela corta.
+41	説明文ショート_EN		ATQ<#ffdd00>+60<#ffffff>　DEF<#ffdd00>+20<#ffffff>　
+42	アイテム名称_EN		Machado do Relâmpago
+42	説明文_EN		ATQ<#ffdd00>+80<#ffffff>　DEF<#88aaff>-30<#ffffff>　RMG<#88aaff>-10<#ffffff>　DES<#ffdd00>+5<#ffffff>　⏎Machado de guerra encantado que exige um poder extraordinário de quem o empunha para invocar seus poderes divinos de relâmpago.
+42	説明文ショート_EN		ATQ<#ffdd00>+80<#ffffff>　DEF<#88aaff>-30<#ffffff>　RMG<#88aaff>-10<#ffffff>　DES<#ffdd00>+5<#ffffff>　
+43	アイテム名称_EN		Cajado Rúnico
+43	説明文_EN		MAG<#ffdd00>+50<#ffffff>　RMG<#ffdd00>+20<#ffffff>　⏎Cajado com escrita antiga gravada em cada superfície. Concede imenso poder mágico a quem o empunha.
+43	説明文ショート_EN		MAG<#ffdd00>+50<#ffffff>　RMG<#ffdd00>+20<#ffffff>　
+44	アイテム名称_EN		Necronomicon
+44	説明文_EN		MAG<#ffdd00>+70<#ffffff>　RMG<#88aaff>-10<#ffffff>　MP<#88aaff>-10<#ffffff>　⏎Livro antigo com magia esquecida inscrita em suas páginas. Só de lê-lo já drena o poder mágico.
+44	説明文ショート_EN		MAG<#ffdd00>+70<#ffffff>　RMG<#88aaff>-10<#ffffff>　MP<#88aaff>-10<#ffffff>　
+45	アイテム名称_EN		Matador de Dragões
+45	説明文_EN		Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　ATQ<#ffdd00>+50<#ffffff>　HP<#ffdd00>+30<#ffffff>　⏎Lâmina demoníaca poderosa， que dizem ter sido a espada de um herói que matou um dragão maligno de outrora.
+45	説明文ショート_EN		Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　ATQ<#ffdd00>+50<#ffffff>　HP<#ffdd00>+30<#ffffff>
+46	アイテム名称_EN		Cajado Sagrado
+46	説明文_EN		MAG<#ffdd00>+30<#ffffff>　RMG<#ffdd00>+50<#ffffff>　⏎Cajado de luz， chave para liberar o poder da Espada Sagrada Langrisser.
+46	説明文ショート_EN		MAG<#ffdd00>+30<#ffffff>　RMG<#ffdd00>+50<#ffffff>　
+47	アイテム名称_EN		Cajado Sombrio
+47	説明文_EN		MAG<#ffdd00>+30<#ffffff>　RMG<#ffdd00>+50<#ffffff>　⏎Cajado de trevas， chave para liberar o poder da Espada Amaldiçoada Alhazard.
+47	説明文ショート_EN		MAG<#ffdd00>+30<#ffffff>　RMG<#ffdd00>+50<#ffffff>　
+48	アイテム名称_EN		Langrisser
+48	説明文_EN		Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　ATQ<#ffdd00>+50<#ffffff>　DEF<#ffdd00>+30<#ffffff>　⏎A lendária Espada Sagrada forjada pelo Rei de Elthlead， Sieghard.
+48	説明文ショート_EN		Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　ATQ<#ffdd00>+50<#ffffff>　DEF<#ffdd00>+30<#ffffff>　
+49	アイテム名称_EN		Verdadeiro Langrisser
+49	説明文_EN		Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　ATQ<#ffdd00>+70<#ffffff>　DEF<#ffdd00>+50<#ffffff>　⏎A lendária Espada Sagrada， desselada. Foi abençoada por Lucilis， a Deusa da Luz.
+49	説明文ショート_EN		Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　ATQ<#ffdd00>+70<#ffffff>　DEF<#ffdd00>+50<#ffffff>　
+50	アイテム名称_EN		Alhazard
+50	説明文_EN		ATQ<#ffdd00>+60<#ffffff>　DEF<#ffdd00>+60<#ffffff>　MP<#88aaff>-10<#ffffff>　⏎A Espada Amaldiçoada das trevas， condenada pelo Caos.
+50	説明文ショート_EN		ATQ<#ffdd00>+60<#ffffff>　DEF<#ffdd00>+60<#ffffff>　MP<#88aaff>-10<#ffffff>　
+51	アイテム名称_EN		Verdadeiro Alhazard
+51	説明文_EN		ATQ<#ffdd00>+80<#ffffff>　DEF<#ffdd00>+75<#ffffff>　MP<#88aaff>-10<#ffffff>　⏎A lendária Espada Amaldiçoada， desselada. Ostenta o poder de controlar demônios e destruir o mundo.
+51	説明文ショート_EN		ATQ<#ffdd00>+80<#ffffff>　DEF<#ffdd00>+75<#ffffff>　MP<#88aaff>-10<#ffffff>　
+52	アイテム名称_EN		Espada do Messias
+52	説明文_EN		Nenhum⏎Uma espécie de espada sem graça， com um logotipo de cavalo e estrela. Seus efeitos são desconhecidos.
+52	説明文ショート_EN		Nenhum
+53	アイテム名称_EN		Extra
+53	説明文_EN		Nenhum⏎Roupas resistentes feitas de tecido grosso.
+53	説明文ショート_EN		Nenhum
+54	アイテム名称_EN		Extra
+54	説明文_EN		Nenhum⏎Extra
+54	説明文ショート_EN		Nenhum
+55	アイテム名称_EN		Extra
+55	説明文_EN		Nenhum⏎Extra
+55	説明文ショート_EN		Nenhum
+56	アイテム名称_EN		Escudo Pequeno
+56	説明文_EN		DEF<#ffdd00>+5<#ffffff>　⏎Escudo simples feito de uma pequena tábua de madeira reforçada com aço.
+56	説明文ショート_EN		DEF<#ffdd00>+5<#ffffff>　
+57	アイテム名称_EN		Manto
+57	説明文_EN		DEF<#ffdd00>+2<#ffffff>　RMG<#ffdd00>+5<#ffffff>　⏎Roupa resistente feita de tecido grosso.
+57	説明文ショート_EN		DEF<#ffdd00>+2<#ffffff>　RMG<#ffdd00>+5<#ffffff>　
+58	アイテム名称_EN		Escudo Grande
+58	説明文_EN		DEF<#ffdd00>+8<#ffffff>　⏎Escudo grande e pesado， feito de ferro.
+58	説明文ショート_EN		DEF<#ffdd00>+8<#ffffff>　
+59	アイテム名称_EN		Armadura de Couro
+59	説明文_EN		DEF<#ffdd00>+12<#ffffff>　⏎Conjunto de roupa protetora simples， feito em camadas de couro curtido.
+59	説明文ショート_EN		DEF<#ffdd00>+12<#ffffff>　
+60	アイテム名称_EN		Manto Miragem
+60	説明文_EN		DEF<#ffdd00>+10<#ffffff>　RMG<#ffdd00>+8<#ffffff>　⏎Manto abençoado que aumenta a defesa física e mágica.
+60	説明文ショート_EN		DEF<#ffdd00>+10<#ffffff>　RMG<#ffdd00>+8<#ffffff>　
+61	アイテム名称_EN		Cota de Malha
+61	説明文_EN		DEF<#ffdd00>+15<#ffffff>　⏎Armadura de anéis de metal pequenos e entrelaçados.
+61	説明文ショート_EN		DEF<#ffdd00>+15<#ffffff>　
+62	アイテム名称_EN		Manto da Terra
+62	説明文_EN		DEF<#ffdd00>+10<#ffffff>　RMG<#ffdd00>+12<#ffffff>　HP<#ffdd00>+20<#ffffff>　⏎Manto que reúne o poder da terra para dar vitalidade e resistência mágica a quem o veste.
+62	説明文ショート_EN		DEF<#ffdd00>+10<#ffffff>　RMG<#ffdd00>+12<#ffffff>　HP<#ffdd00>+20<#ffffff>　
+63	アイテム名称_EN		Armadura de Escamas
+63	説明文_EN		DEF<#ffdd00>+12<#ffffff>　RMG<#ffdd00>+10<#ffffff>　⏎Esta armadura leve foi feita soldando pequenas placas de metal para imitar a pele dos dragões.
+63	説明文ショート_EN		DEF<#ffdd00>+12<#ffffff>　RMG<#ffdd00>+10<#ffffff>　
+64	アイテム名称_EN		Brigandina
+64	説明文_EN		DEF<#ffdd00>+20<#ffffff>　⏎Colete com placas de aço rebitadas na frente e nas costas. É resistente e fácil de se mover.
+64	説明文ショート_EN		DEF<#ffdd00>+20<#ffffff>　
+65	アイテム名称_EN		Escudo Redondo
+65	説明文_EN		DEF<#ffdd00>+24<#ffffff>　⏎Escudo circular de formato curvo， que desvia facilmente lâminas e flechas.
+65	説明文ショート_EN		DEF<#ffdd00>+24<#ffffff>　
+66	アイテム名称_EN		Escudo Lanterna
+66	説明文_EN		ATQ<#ffdd00>+10<#ffffff>　DEF<#ffdd00>+15<#ffffff>　⏎Escudo bizarro， com uma lanterna para patrulhas noturnas e uma ponta para perfurar.
+66	説明文ショート_EN		ATQ<#ffdd00>+10<#ffffff>　DEF<#ffdd00>+15<#ffffff>　
+67	アイテム名称_EN		Manto do Mágico
+67	説明文_EN		DEF<#ffdd00>+18<#ffffff>　RMG<#ffdd00>+20<#ffffff>　⏎Manto preto confortável， preferido pelos magos.
+67	説明文ショート_EN		DEF<#ffdd00>+18<#ffffff>　RMG<#ffdd00>+20<#ffffff>　
+68	アイテム名称_EN		Manto do Sacerdote
+68	説明文_EN		Bônus de Área: RMG<#ffdd00>+10%<#ffffff>　RMG<#ffdd00>+25<#ffffff>　⏎Manto cerimonial branco， entregue aos devotos.
+68	説明文ショート_EN		Bônus de Área: RMG<#ffdd00>+10%<#ffffff>　RMG<#ffdd00>+25<#ffffff>　
+69	アイテム名称_EN		Armadura de Placas
+69	説明文_EN		DEF<#ffdd00>+28<#ffffff>　⏎Armadura extremamente pesada e resistente， feita de muitas placas de metal， quase sem pontos vulneráveis.
+69	説明文ショート_EN		DEF<#ffdd00>+28<#ffffff>　
+70	アイテム名称_EN		Cota de Ossos
+70	説明文_EN		DEF<#ffdd00>+36<#ffffff>　⏎Um conjunto de armadura agourento， feito com os ossos de uma besta mítica.
+70	説明文ショート_EN		DEF<#ffdd00>+36<#ffffff>　
+71	アイテム名称_EN		Couraça
+71	説明文_EN		ATQ<#ffdd00>+15<#ffffff>　DEF<#ffdd00>+30<#ffffff>　⏎Esta armadura de aço protege o tronco e as costas de quem a veste， permitindo mais liberdade de movimento.
+71	説明文ショート_EN		ATQ<#ffdd00>+15<#ffffff>　DEF<#ffdd00>+30<#ffffff>　
+72	アイテム名称_EN		Escudo de Pipa
+72	説明文_EN		DEF<#ffdd00>+40<#ffffff>　RMG<#ffdd00>+10<#ffffff>　⏎Escudo grosso e oblongo que protege contra investidas inimigas e saraivadas de flechas.
+72	説明文ショート_EN		DEF<#ffdd00>+40<#ffffff>　RMG<#ffdd00>+10<#ffffff>　
+73	アイテム名称_EN		Manto da Luz
+73	説明文_EN		DEF<#ffdd00>+30<#ffffff>　RMG<#ffdd00>+30<#ffffff>　MP<#ffdd00>+5<#ffffff>　⏎Manto embebido em magia divina que brilha como o sol.
+73	説明文ショート_EN		DEF<#ffdd00>+30<#ffffff>　RMG<#ffdd00>+30<#ffffff>　MP<#ffdd00>+5<#ffffff>　
+74	アイテム名称_EN		Escudo Dourado
+74	説明文_EN		
+74	説明文ショート_EN		DEF<#ffdd00>+45<#ffffff>　
+75	アイテム名称_EN		Armadura Dourada
+75	説明文_EN		DEF<#ffdd00>+50<#ffffff>　AGI<#88aaff>-5<#ffffff>　⏎Conjunto de armadura dourada， de corpo inteiro， que espalha esperança mesmo pelos campos de batalha mais sangrentos.
+75	説明文ショート_EN		DEF<#ffdd00>+50<#ffffff>　AGI<#88aaff>-5<#ffffff>　
+76	アイテム名称_EN		Vestimenta do Assassino
+76	説明文_EN		DEF<#ffdd00>+40<#ffffff>　RMG<#ffdd00>+30<#ffffff>　AGI<#ffdd00>+5<#ffffff>　⏎Roupas extremamente leves que escondem a presença de quem as usa na escuridão.
+76	説明文ショート_EN		DEF<#ffdd00>+40<#ffffff>　RMG<#ffdd00>+30<#ffffff>　AGI<#ffdd00>+5<#ffffff>　
+77	アイテム名称_EN		Vestes de Lucilis
+77	説明文_EN		Bônus de Área: RMG<#ffdd00>+20%<#ffffff>　DEF<#ffdd00>+35<#ffffff>　RMG<#ffdd00>+40<#ffffff>　MP<#ffdd00>+5<#ffffff>　⏎Manto sagrado inspirado nas vestes que a própria Deusa da Luz， Lucilis， usa.
+77	説明文ショート_EN		Bônus de Área: RMG<#ffdd00>+20%<#ffffff>　DEF<#ffdd00>+35<#ffffff>　RMG<#ffdd00>+40<#ffffff>　MP<#ffdd00>+5<#ffffff>　
+78	アイテム名称_EN		Escudo do Dragão
+78	説明文_EN		ATQ<#ffdd00>+10<#ffffff>　DEF<#ffdd00>+50<#ffffff>　RMG<#ffdd00>+10<#ffffff>　⏎Escudo venerável feito das escamas de um dragão morto.
+78	説明文ショート_EN		ATQ<#ffdd00>+10<#ffffff>　DEF<#ffdd00>+50<#ffffff>　RMG<#ffdd00>+10<#ffffff>　
+79	アイテム名称_EN		Armadura de Mithril
+79	説明文_EN		DEF<#ffdd00>+60<#ffffff>　RMG<#ffdd00>+10<#ffffff>　⏎Armadura feita de um metal extremamente raro， muito mais resistente e leve que o aço.
+79	説明文ショート_EN		DEF<#ffdd00>+60<#ffffff>　RMG<#ffdd00>+10<#ffffff>　
+80	アイテム名称_EN		Escudo Mágico
+80	説明文_EN		DEF<#ffdd00>+45<#ffffff>　RMG<#ffdd00>+50<#ffffff>　⏎Escudo com um feitiço protetor lançado sobre ele， que lhe concede maior poder defensivo.
+80	説明文ショート_EN		DEF<#ffdd00>+45<#ffffff>　RMG<#ffdd00>+50<#ffffff>　
+81	アイテム名称_EN		Armadura do Sábio
+81	説明文_EN		DEF<#ffdd00>+50<#ffffff>　RMG<#ffdd00>+30<#ffffff>　MP<#ffdd00>+5<#ffffff>　⏎Esta armadura foi forjada por um sábio que desejava a batalha na linha de frente.
+81	説明文ショート_EN		DEF<#ffdd00>+50<#ffffff>　RMG<#ffdd00>+30<#ffffff>　MP<#ffdd00>+5<#ffffff>　
+82	アイテム名称_EN		Couro de Dragão
+82	説明文_EN		DEF<#ffdd00>+80<#ffffff>　⏎Uma peça de armadura requintada， de alta defesa， forjada com as escamas de um dragão morto.
+82	説明文ショート_EN		DEF<#ffdd00>+80<#ffffff>　
+83	アイテム名称_EN		Traje de Assalto
+83	説明文_EN		ATQ<#ffdd00>+50<#ffffff>　DEF<#ffdd00>+100<#ffffff>　MOV<#ffdd00>+1<#ffffff>　HP<#ffdd00>+50<#ffffff>　AGI<#88aaff>-10<#ffffff>　⏎Uma massa de ferro em forma humana que dizem ter caído do céu???
+83	説明文ショート_EN		ATQ<#ffdd00>+50<#ffffff>　DEF<#ffdd00>+100<#ffffff>　MOV<#ffdd00>+1<#ffffff>　HP<#ffdd00>+50<#ffffff>　AGI<#88aaff>-10<#ffffff>　
+84	アイテム名称_EN		Escudo de Odin
+84	説明文_EN		DEF<#ffdd00>+80<#ffffff>　⏎Escudo multicolorido com a figura de um deus majestoso esculpida em sua face.
+84	説明文ショート_EN		DEF<#ffdd00>+80<#ffffff>　
+85	アイテム名称_EN		Extra
+85	説明文_EN		Nenhum⏎Extra
+85	説明文ショート_EN		Nenhum
+86	アイテム名称_EN		Extra
+86	説明文_EN		Nenhum⏎Extra
+86	説明文ショート_EN		Nenhum
+87	アイテム名称_EN		Extra
+87	説明文_EN		Nenhum⏎Extra
+87	説明文ショート_EN		Nenhum
+88	アイテム名称_EN		Rosário
+88	説明文_EN		RMG<#ffdd00>+10<#ffffff>　⏎Acessório em forma de cruz abençoado por um santo. Emite uma luz cintilante.
+88	説明文ショート_EN		RMG<#ffdd00>+10<#ffffff>　
+89	アイテム名称_EN		Anel Vital
+89	説明文_EN		HP<#ffdd00>+20<#ffffff>　⏎Anel embebido em magia. Aumenta a vitalidade de quem o usa.
+89	説明文ショート_EN		HP<#ffdd00>+20<#ffffff>　
+90	アイテム名称_EN		Anel Mágico
+90	説明文_EN		MP<#ffdd00>+5<#ffffff>　⏎Anel embebido em magia. Aumenta o poder mágico de quem o usa.
+90	説明文ショート_EN		MP<#ffdd00>+5<#ffffff>　
+91	アイテム名称_EN		Anel Crítico
+91	説明文_EN		DES<#ffdd00>+4<#ffffff>　⏎Anel embebido em magia. Aguça os instintos de quem o usa.
+91	説明文ショート_EN		DES<#ffdd00>+4<#ffffff>　
+92	アイテム名称_EN		Anel de Pena
+92	説明文_EN		AGI<#ffdd00>+4<#ffffff>　⏎Anel embebido em magia. Tira o peso dos pés de quem o usa.
+92	説明文ショート_EN		AGI<#ffdd00>+4<#ffffff>　
+93	アイテム名称_EN		Orbe de Cristal
+93	説明文_EN		DEF<#ffdd00>+5<#ffffff>　RMG<#ffdd00>+8<#ffffff>　⏎Pedra de cristal redonda que cintila lindamente. Contém poder mágico em seu interior.
+93	説明文ショート_EN		DEF<#ffdd00>+5<#ffffff>　RMG<#ffdd00>+8<#ffffff>　
+94	アイテム名称_EN		Pulseira Aurora
+94	説明文_EN		HP<#ffdd00>+30<#ffffff>　MP<#ffdd00>+10<#ffffff>　⏎Pulseira mágica que emite um brilho ártico.
+94	説明文ショート_EN		HP<#ffdd00>+30<#ffffff>　MP<#ffdd00>+10<#ffffff>　
+95	アイテム名称_EN		Amuleto da Criação
+95	説明文_EN		Bônus de Área: RMG<#ffdd00>+20%<#ffffff>　⏎Este amuleto é um presente da própria mãe natureza.
+95	説明文ショート_EN		Bônus de Área: RMG<#ffdd00>+20%<#ffffff>　
+96	アイテム名称_EN		Colar de Joias
+96	説明文_EN		Bônus de Área: ATQ<#ffdd00>+10%<#ffffff>　Bônus de Área: DEF<#ffdd00>+10%<#ffffff>　⏎Um belo colar com pedras mágicas enfiadas juntas.
+96	説明文ショート_EN		Bônus de Área: ATQ<#ffdd00>+10%<#ffffff>　⏎Bônus de Área: DEF<#ffdd00>+10%<#ffffff>　
+97	アイテム名称_EN		Botas do Vento
+97	説明文_EN		MOV<#ffdd00>+1<#ffffff>　⏎Este calçado místico， com penas， faz quem o usa correr tão rápido que parece voar.
+97	説明文ショート_EN		MOV<#ffdd00>+1<#ffffff>　
+98	アイテム名称_EN		Pingente de Fada
+98	説明文_EN		ATQ<#ffdd00>+10<#ffffff>　MP<#ffdd00>+15<#ffffff>　⏎Colar mítico que tira poder de uma única grande gema mágica.
+98	説明文ショート_EN		ATQ<#ffdd00>+10<#ffffff>　MP<#ffdd00>+15<#ffffff>　
+99	アイテム名称_EN		Diadema
+99	説明文_EN		MAG<#ffdd00>+10<#ffffff>　RMG<#ffdd00>+10<#ffffff>　⏎Coroa de prata que aumenta o poder mágico de quem for digno de usá-la.
+99	説明文ショート_EN		MAG<#ffdd00>+10<#ffffff>　RMG<#ffdd00>+10<#ffffff>　
+100	アイテム名称_EN		Manopla de Ferro
+100	説明文_EN		ATQ<#ffdd00>+10<#ffffff>　DES<#ffdd00>+8<#ffffff>　⏎Estas luvas de aço protegem seus antebraços e ainda oferecem uma forma extra de ferir os inimigos.
+100	説明文ショート_EN		ATQ<#ffdd00>+10<#ffffff>　DES<#ffdd00>+8<#ffffff>　
+101	アイテム名称_EN		Placa de Identificação
+101	説明文_EN		RMG<#ffdd00>+20<#ffffff>　AGI<#ffdd00>+8<#ffffff>　⏎Junto com o nome e o endereço de quem já a possuiu， há também preces pelo retorno em segurança gravadas nela.
+101	説明文ショート_EN		RMG<#ffdd00>+20<#ffffff>　AGI<#ffdd00>+8<#ffffff>　
+102	アイテム名称_EN		Tornozeleira de Sangue
+102	説明文_EN		ATQ<#88aaff>-20<#ffffff>　MAG<#88aaff>-20<#ffffff>　HP<#ffdd00>+50<#ffffff>　⏎Tornozeleira amaldiçoada， vermelha como sangue， que concede vida demoníaca a quem a usa.
+102	説明文ショート_EN		ATQ<#88aaff>-20<#ffffff>　MAG<#88aaff>-20<#ffffff>　HP<#ffdd00>+50<#ffffff>　
+103	アイテム名称_EN		Chifre do Dragão Demônio
+103	説明文_EN		Bônus de Área: ATQ<#ffdd00>+15%<#ffffff>　ATQ<#ffdd00>+20<#ffffff>　⏎Soprar este chifre arrancado de um dragão do submundo incute medo nos inimigos e inspira os aliados.
+103	説明文ショート_EN		Bônus de Área: ATQ<#ffdd00>+15%<#ffffff>　ATQ<#ffdd00>+20<#ffffff>　
+104	アイテム名称_EN		Pena da Náiade
+104	説明文_EN		Bônus de Área: DEF<#ffdd00>+15%<#ffffff>　DEF<#ffdd00>+20<#ffffff>　⏎Acessório que contém a essência de um espírito da água. Deixa sua armadura ainda mais resistente.
+104	説明文ショート_EN		Bônus de Área: DEF<#ffdd00>+15%<#ffffff>　DEF<#ffdd00>+20<#ffffff>　
+105	アイテム名称_EN		Leque do General Bravo
+105	説明文_EN		Bônus de Área: DEF<#ffdd00>+15%<#ffffff>　ATQ<#ffdd00>+20<#ffffff>　⏎Usado por generais para dar ordens aos exércitos， este belo leque exala elegância e compostura.
+105	説明文ショート_EN		Bônus de Área: DEF<#ffdd00>+15%<#ffffff>　ATQ<#ffdd00>+20<#ffffff>　
+106	アイテム名称_EN		Talismã Consagrado
+106	説明文_EN		Bônus de Área: RMG<#ffdd00>+15%<#ffffff>　DEF<#ffdd00>+20<#ffffff>　⏎Amuleto usado por devotos para trazer boa sorte e afastar espíritos malignos.
+106	説明文ショート_EN		Bônus de Área: RMG<#ffdd00>+15%<#ffffff>　DEF<#ffdd00>+20<#ffffff>　
+107	アイテム名称_EN		Colar da Terra
+107	説明文_EN		Bônus de Área: ATQ<#ffdd00>+15%<#ffffff>　Bônus de Área: RMG<#ffdd00>+15%<#ffffff>　⏎Fadas da floresta criaram esta joia deslumbrante com materiais que os humanos não conseguem encontrar.
+107	説明文ショート_EN		Bônus de Área: ATQ<#ffdd00>+15%<#ffffff>　⏎Bônus de Área: RMG<#ffdd00>+15%<#ffffff>　
+108	アイテム名称_EN		Emblema do Insano
+108	説明文_EN		Bônus de Área: ATQ<#ffdd00>+15%<#ffffff>　Bônus de Área: DEF<#ffdd00>+15%<#ffffff>　DEF<#88aaff>-20<#ffffff>　⏎Esta bugiganga sinistra leva os que estão por perto a uma histeria sanguinária.
+108	説明文ショート_EN		Bônus de Área: ATQ<#ffdd00>+15%<#ffffff>　⏎Bônus de Área: DEF<#ffdd00>+15%<#ffffff>　DEF<#88aaff>-20<#ffffff>　
+109	アイテム名称_EN		Pulseira do Sultão
+109	説明文_EN		DEF<#88aaff>-20<#ffffff>　MAG<#ffdd00>+30<#ffffff>　MOV<#88aaff>-1<#ffffff>　HP<#ffdd00>+70<#ffffff>　⏎Esta pulseira misteriosa consome a alma de quem a usa em troca de vida eterna.
+109	説明文ショート_EN		DEF<#88aaff>-20<#ffffff>　MAG<#ffdd00>+30<#ffffff>　MOV<#88aaff>-1<#ffffff>　HP<#ffdd00>+70<#ffffff>　
+110	アイテム名称_EN		Extra
+110	説明文_EN		Nenhum⏎Acessório
+110	説明文ショート_EN		Nenhum
+111	アイテム名称_EN		Extra
+111	説明文_EN		Nenhum⏎Acessório
+111	説明文ショート_EN		Nenhum
+112	アイテム名称_EN		Haltere
+112	説明文_EN		ATQ<#ffdd00>+30<#ffffff>　DEF<#ffdd00>+30<#ffffff>　MOV<#88aaff>-1<#ffffff>　⏎O equipamento de treino preferido de homens de verdade em busca de resultados de verdade.
+112	説明文ショート_EN		ATQ<#ffdd00>+30<#ffffff>　DEF<#ffdd00>+30<#ffffff>　MOV<#88aaff>-1<#ffffff>　
+113	アイテム名称_EN		Coroa Lunar
+113	説明文_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+15%<#ffffff>　Bônus de Área: DEF<#ffdd00>+15%<#ffffff>　⏎Coroa com segredos indizíveis sob seu brilho polido.
+113	説明文ショート_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+15%<#ffffff>　⏎Bônus de Área: DEF<#ffdd00>+15%<#ffffff>　
+114	アイテム名称_EN		Gleipnir
+114	説明文_EN		DEF<#ffdd00>+30<#ffffff>　RMG<#ffdd00>+30<#ffffff>　⏎Corrente mágica que prendeu o lendário lobo demônio， Fenrir.
+114	説明文ショート_EN		DEF<#ffdd00>+30<#ffffff>　RMG<#ffdd00>+30<#ffffff>　
+115	アイテム名称_EN		Pedaço de Ouro
+115	説明文_EN		Nenhum⏎Um pedaço considerável de ouro， com alto valor de revenda.
+115	説明文ショート_EN		Nenhum
+116	アイテム名称_EN		Gema Brilhante
+116	説明文_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　ATQ<#ffdd00>+30<#ffffff>　⏎Uma gema rara que exala um brilho cintilante. Só mestres de seus ofícios têm chance de obtê-la.
+116	説明文ショート_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　ATQ<#ffdd00>+30<#ffffff>　
+117	アイテム名称_EN		Gema de Diamante
+117	説明文_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　DEF<#ffdd00>+30<#ffffff>　⏎Uma gema rara de luz nobre. Só mestres de seus ofícios têm chance de obtê-la.
+117	説明文ショート_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　DEF<#ffdd00>+30<#ffffff>　
+118	アイテム名称_EN		Gema do Abismo
+118	説明文_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　MAG<#ffdd00>+30<#ffffff>　⏎Uma gema rara que brilha com o brilho sombrio da lua. Só mestres de seus ofícios têm chance de obtê-la.
+118	説明文ショート_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　MAG<#ffdd00>+30<#ffffff>　
+119	アイテム名称_EN		Gema do Caos
+119	説明文_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　AGI<#ffdd00>+12<#ffffff>　⏎Uma gema rara mais negra que a noite. Só mestres de seus ofícios têm chance de obtê-la.
+119	説明文ショート_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　AGI<#ffdd00>+12<#ffffff>　
+120	アイテム名称_EN		Espelho Brilhante
+120	説明文_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　ATQ<#ffdd00>+30<#ffffff>　⏎Um espelho de superfície impecável e moldura cintilante. Só mestres de seus ofícios têm chance de obtê-lo.
+120	説明文ショート_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　ATQ<#ffdd00>+30<#ffffff>　
+121	アイテム名称_EN		Pulseira Brilhante
+121	説明文_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　HP<#ffdd00>+40<#ffffff>　⏎Uma pulseira rara e cintilante. Só mestres de seus ofícios têm chance de obtê-la.
+121	説明文ショート_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　HP<#ffdd00>+40<#ffffff>　
+122	アイテム名称_EN		Gema Inflexível
+122	説明文_EN		Command Range <#ffdd00>+2<#ffffff>　Bônus de Área: DEF<#ffdd00>+20%<#ffffff>　ATQ<#ffdd00>+30<#ffffff>　⏎Uma gema rara moldada à imagem de leões e dragões. Só mestres de seus ofícios têm chance de obtê-la.
+122	説明文ショート_EN		Command Range <#ffdd00>+2<#ffffff>　Bônus de Área: DEF<#ffdd00>+20%<#ffffff>　ATQ<#ffdd00>+30<#ffffff>　
+123	アイテム名称_EN		Cetro de Diamante
+123	説明文_EN		Command Range <#ffdd00>+2<#ffffff>　Bônus de Área: ATQ<#ffdd00>+10%<#ffffff>　DEF<#ffdd00>+30<#ffffff>　⏎Uma varinha mágica de luz nobre. Só mestres de seus ofícios têm chance de obtê-la.
+123	説明文ショート_EN		Command Range <#ffdd00>+2<#ffffff>　Bônus de Área: ATQ<#ffdd00>+10%<#ffffff>　DEF<#ffdd00>+30<#ffffff>　
+124	アイテム名称_EN		Broche do Caos
+124	説明文_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　DEF<#ffdd00>+30<#ffffff>　⏎Um acessório raro， mais escuro que a noite. Só mestres de seus ofícios têm chance de obtê-lo.
+124	説明文ショート_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　DEF<#ffdd00>+30<#ffffff>　
+125	アイテム名称_EN		Coroa do Czar
+125	説明文_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　MAG<#ffdd00>+30<#ffffff>　⏎Uma coroa rara com a figura de uma menina esculpida. Só mestres de seus ofícios têm chance de obtê-la.
+125	説明文ショート_EN		Command Range <#ffdd00>+1<#ffffff>　Bônus de Área: ATQ<#ffdd00>+20%<#ffffff>　MAG<#ffdd00>+30<#ffffff>　
+126	アイテム名称_EN		Medalhão do Czar
+126	説明文_EN		Bônus de Área: ATQ<#ffdd00>+30%<#ffffff>　AGI<#ffdd00>+12<#ffffff>　⏎Um medalhão raro conquistado pela pessoa mais forte do mundo. Só mestres de seus ofícios têm chance de obtê-lo.
+126	説明文ショート_EN		Bônus de Área: ATQ<#ffdd00>+30%<#ffffff>　AGI<#ffdd00>+12<#ffffff>　
+127	アイテム名称_EN		Uivo do Lobo Demônio
+127	説明文_EN		Manuscrito com a incantação para invocar Fenrir.⏎Ao ser equipado， será consumido.⏎A magia de invocação só pode ser usada com Gleipnir equipado.
+127	説明文ショート_EN		Nenhum
+128	アイテム名称_EN		Rédea Celestial
+128	説明文_EN		Manuscrito com a incantação para invocar Sleipnir.⏎Ao ser equipado， será consumido.⏎A magia de invocação só pode ser usada com o Escudo de Odin equipado.
+128	説明文ショート_EN		Nenhum
+129	アイテム名称_EN		Grimório Infernal
+129	説明文_EN		Manuscrito com a incantação para invocar o Lorde Demônio. Ao ser equipado， será consumido.
+129	説明文ショート_EN		Nenhum
+130	アイテム名称_EN		Proteína
+130	説明文_EN		Manuscrito com a incantação para invocar Irmão. Ao ser equipado， será consumido. A magia de invocação só pode ser usada se você estiver musculoso e com o Haltere equipado.
+130	説明文ショート_EN		Nenhum
+131	アイテム名称_EN		Extra
+131	説明文_EN		Nenhum⏎Não necessário
+131	説明文ショート_EN		Nenhum
+132	アイテム名称_EN		Extra
+132	説明文_EN		Nenhum⏎Não necessário
+132	説明文ショート_EN		Nenhum
+133	アイテム名称_EN		Extra
+133	説明文_EN		Nenhum⏎Não necessário
+133	説明文ショート_EN		Nenhum
+134	アイテム名称_EN		Extra
+134	説明文_EN		Nenhum⏎Não necessário
+134	説明文ショート_EN		Nenhum
+135	アイテム名称_EN		Extra
+135	説明文_EN		Nenhum⏎Não necessário
+135	説明文ショート_EN		Nenhum
+136	アイテム名称_EN		Extra
+136	説明文_EN		Nenhum⏎Não necessário
+136	説明文ショート_EN		Nenhum
+137	アイテム名称_EN		Extra
+137	説明文_EN		Nenhum⏎Extra
+137	説明文ショート_EN		Nenhum
+138	アイテム名称_EN		Extra
+138	説明文_EN		Nenhum⏎Extra
+138	説明文ショート_EN		Nenhum
+139	アイテム名称_EN		Extra
+139	説明文_EN		Nenhum⏎Extra
+139	説明文ショート_EN		Nenhum

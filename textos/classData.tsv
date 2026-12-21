@@ -1,0 +1,319 @@
+linha	coluna	ingles	portugues
+14	表示名称EN		Dummy
+14	説明EN		Descrição da classe em breve　【Dummy】
+15	表示名称EN		Civil
+15	説明EN		Descrição da classe em breve　【Civilian】
+16	表示名称EN		Soldado
+16	説明EN		Descrição da classe em breve　【Soldier】
+17	表示名称EN		Berserker
+17	説明EN		Descrição da classe em breve　【Berserker】
+18	表示名称EN		Guarda Sombria
+18	説明EN		Descrição da classe em breve　【Dark Guard】
+19	表示名称EN		Canhão
+19	説明EN		Descrição da classe em breve　【Cannon】
+20	表示名称EN		Ogro
+20	説明EN		Descrição da classe em breve　【Ogre】
+21	表示名称EN		Piqueiro
+21	説明EN		Descrição da classe em breve　【Spearman】
+22	表示名称EN		Falange
+22	説明EN		Descrição da classe em breve　【Phalanx】
+23	表示名称EN		Golem
+23	説明EN		Descrição da classe em breve　【Golem】
+24	表示名称EN		Lanceiro
+24	説明EN		Descrição da classe em breve　【Lancer】
+25	表示名称EN		Tropa
+25	説明EN		Descrição da classe em breve　【Trooper】
+26	表示名称EN		Dragão Cavaleiro
+26	説明EN		Descrição da classe em breve　【Dragoon】
+27	表示名称EN		Lanceiro Real
+27	説明EN		Descrição da classe em breve　【Royal Lancer】
+28	表示名称EN		Homem-Lobo
+28	説明EN		Descrição da classe em breve　【Wolfman】
+29	表示名称EN		Fada
+29	説明EN		Descrição da classe em breve　【Fairy】
+30	表示名称EN		Harpia
+30	説明EN		Descrição da classe em breve　【Harpy】
+31	表示名称EN		Gárgula
+31	説明EN		Descrição da classe em breve　【Gargoyle】
+32	表示名称EN		Anjo
+32	説明EN		Descrição da classe em breve　【Angel】
+33	表示名称EN		Grifo
+33	説明EN		Descrição da classe em breve　【Gryphon】
+34	表示名称EN		Homem-Peixe
+34	説明EN		Descrição da classe em breve　【Merman】
+35	表示名称EN		Homem-Lagarto
+35	説明EN		Descrição da classe em breve　【Lizardman】
+36	表示名称EN		Nix
+36	説明EN		Descrição da classe em breve　【Nix】
+37	表示名称EN		Monge
+37	説明EN		Descrição da classe em breve　【Monk】
+38	表示名称EN		Cruzado
+38	説明EN		Descrição da classe em breve　【Crusader】
+39	表示名称EN		Bárbaro
+39	説明EN		Descrição da classe em breve　【Barbarian】
+40	表示名称EN		Bandido
+40	説明EN		Descrição da classe em breve　【Bandit】
+41	表示名称EN		Elfo
+41	説明EN		Descrição da classe em breve　【Elf】
+42	表示名称EN		Elfo Sombrio
+42	説明EN		Descrição da classe em breve　【Dark Elf】
+43	表示名称EN		Bruxa
+43	説明EN		Descrição da classe em breve　【Witch】
+44	表示名称EN		Alto Elfo
+44	説明EN		Descrição da classe em breve　【High Elf】
+45	表示名称EN		Balista
+45	説明EN		Descrição da classe em breve　【Ballista】
+46	表示名称EN		Demônio
+46	説明EN		Descrição da classe em breve　【Demon】
+47	表示名称EN		Arquidemônio
+47	説明EN		Descrição da classe em breve　【Archdemon】
+48	表示名称EN		Zumbi
+48	説明EN		Descrição da classe em breve　【Zombie】
+49	表示名称EN		Esqueleto
+49	説明EN		Descrição da classe em breve　【Skeleton】
+50	表示名称EN		Slime
+50	説明EN		Descrição da classe em breve　【Slime】
+51	表示名称EN		Cão Infernal
+51	説明EN		Descrição da classe em breve　【Hellhound】
+52	表示名称EN		Formiga Gigante
+52	説明EN		Descrição da classe em breve　【Giant Ant】
+53	表示名称EN		Rastejante
+53	説明EN		Descrição da classe em breve　【Crawler】
+54	表示名称EN		Dino de Osso
+54	説明EN		Descrição da classe em breve　【Bone Dino】
+55	表示名称EN		Leviatã
+55	説明EN		Descrição da classe em breve　【Leviathan】
+56	表示名称EN		Morcego
+56	説明EN		Descrição da classe em breve　【Bat】
+57	表示名称EN		Espectro
+57	説明EN		Descrição da classe em breve　【Wraith】
+58	表示名称EN		Espectro Sombrio
+58	説明EN		Descrição da classe em breve　【Specter】
+59	表示名称EN		Elemental
+59	説明EN		Descrição da classe em breve　【Elemental】
+60	表示名称EN		Calcáspides
+60	説明EN		Descrição da classe em breve　【Chalkaspides】
+61	表示名称EN		Bruxa Suprema
+61	説明EN		Descrição da classe em breve　【High Witch】
+62	表示名称EN		Balista Elite
+62	説明EN		Descrição da classe em breve　【Elite Ballista】
+63	表示名称EN		Dummy
+63	説明EN		Descrição da classe em breve　【Dummy】
+64	表示名称EN		Fenrir
+64	説明EN		Descrição da classe em breve　【Fenrir】
+65	表示名称EN		Valquíria
+65	説明EN		Descrição da classe em breve　【Valkyrie】
+66	表示名称EN		Freya
+66	説明EN		Descrição da classe em breve　【Frejya】
+67	表示名称EN		Lorde Demônio
+67	説明EN		Descrição da classe em breve　【Demon Lord】
+68	表示名称EN		Golem de Ferro
+68	説明EN		Descrição da classe em breve　【Iron Golem】
+69	表示名称EN		Salamandra
+69	説明EN		Descrição da classe em breve　【Salamander】
+70	表示名称EN		Dragão Branco
+70	説明EN		Descrição da classe em breve　【White Dragon】
+71	表示名称EN		Sleipnir
+71	説明EN		Descrição da classe em breve　【Sleipnir】
+72	表示名称EN		Irmão
+72	説明EN		Descrição da classe em breve　【Bröther】
+73	表示名称EN		Dummy
+73	説明EN		Descrição da classe em breve　【Dummy】
+74	表示名称EN		Rastejante do Pântano
+74	説明EN		Não usado
+75	表示名称EN		Armadura Viva
+75	説明EN		<size=100%>Tipo: Morto-vivo <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Armadura sagrada possuída pelos caídos.⏎⏎Possui alta defesa física.
+76	表示名称EN		Golem de Pedra
+76	説明EN		<size=100%>Tipo: Demônio Terrestre <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Magma encantado flui por seu corpo.⏎⏎Resistente， mas com mobilidade limitada.
+77	表示名称EN		Fantasma
+77	説明EN		Não usado
+78	表示名称EN		Lich
+78	説明EN		<size=100%>Tipo: Morto-vivo <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>A imortalidade tem um custo alto.⏎⏎O movimento não é afetado pelo terreno.
+79	表示名称EN		Cérbero
+79	説明EN		<size=100%>Tipo: Demônio Terrestre <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Feras insaciáveis de três cabeças.⏎⏎Possui alto ataque e esquiva.
+80	表示名称EN		Mestre dos Dinos
+80	説明EN		<size=100%>Tipo: Demônio Terrestre <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Reis de uma linhagem de dragões antigos.⏎⏎Possui alto ATQ e PV.
+81	表示名称EN		Lobisomem
+81	説明EN		<size=100%>Tipo: Demônio Terrestre <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Demônios amaldiçoados que foram humanos.⏎⏎Unidades versáteis com poucas fraquezas.
+82	表示名称EN		Serpente
+82	説明EN		<size=100%>Tipo: Demônio Aquático <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Os mares são governados por essas serpentes.⏎⏎Alto ATQ e DEF. Se destaca na água.
+83	表示名称EN		Rainha Formiga
+83	説明EN		Não usado
+84	表示名称EN		Fênix
+84	説明EN		<size=100%>Tipo: Demônio Voador <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Monarcas majestosos do sol.⏎⏎Apoia com magia e possui alta mobilidade.
+85	表示名称EN		Wyvern
+85	説明EN		Não usado
+86	表示名称EN		Roca
+86	説明EN		Não usado
+87	表示名称EN		Dullahan
+87	説明EN		<size=100%>Tipo: Morto-vivo <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Cavaleiros mortos-vivos que caçam vítimas.⏎⏎Alta mobilidade e tão forte quanto a cavalaria.
+88	表示名称EN		Lorde Vampiro
+88	説明EN		<size=100%>Tipo: Morto-vivo Superior <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>A realeza persiste mesmo entre os mortos-vivos.⏎⏎Capaz de usar magia.
+89	表示名称EN		Vampiro
+89	説明EN		Não usado
+90	表示名称EN		Súcubo
+90	説明EN		<size=100%>Tipo: Demônio <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Seduz， depois bebe a alma das vítimas.⏎⏎Apoia com cura e desestabilização.
+91	表示名称EN		Grande Dragão
+91	説明EN		<size=100%>Tipo: Dragão <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Grandes dragões com escamas encantadas.⏎⏎Atributos altos， não afetados pelo terreno.
+92	表示名称EN		Jormungand
+92	説明EN		<size=100%>Tipo: Demônio Aquático <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Nascido de uma antiga deusa-serpente.⏎⏎Alto ATQ e DEF. Mais forte na água.
+93	表示名称EN		Kraken
+93	説明EN		<size=100%>Tipo: Demônio Aquático <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Emerge das profundezas para atacar navios.⏎⏎Unidades ofensivas que se destacam na água.
+94	表示名称EN		Cila
+94	説明EN		<size=100%>Tipo: Demônio Aquático <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Um híbrido entre humano e demônio do mar.⏎⏎Demônios que usam magia e se destacam na água.
+95	表示名称EN		Minotauro
+95	説明EN		<size=100%>Tipo: Demônio Terrestre <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Feras com a força de dez homens.⏎⏎Unidades versáteis com poucas fraquezas.
+96	表示名称EN		Ifrit
+96	説明EN		Não usado
+97	表示名称EN		Basilisco
+97	説明EN		Não usado
+98	表示名称EN		Dummy
+98	説明EN		Não usado
+99	表示名称EN		Dummy
+99	説明EN		Não usado
+100	表示名称EN		Dummy
+100	説明EN		Não usado
+101	表示名称EN		Dummy
+101	説明EN		Não usado
+102	表示名称EN		Dummy
+102	説明EN		Não usado
+103	表示名称EN		Dummy
+103	説明EN		Não usado
+104	表示名称EN		Fenrir
+104	説明EN		Não usado
+105	表示名称EN		Valquíria
+105	説明EN		Não usado
+106	表示名称EN		Freya
+106	説明EN		Não usado
+107	表示名称EN		Lorde Demônio
+107	説明EN		Não usado
+108	表示名称EN		Golem de Ferro
+108	説明EN		Não usado
+109	表示名称EN		Salamandra
+109	説明EN		Não usado
+110	表示名称EN		Dragão Branco
+110	説明EN		Não usado
+111	表示名称EN		Sleipnir
+111	説明EN		Não usado
+112	表示名称EN		Irmão
+112	説明EN		Não usado
+113	表示名称EN		Dummy
+113	説明EN		Não usado
+114	表示名称EN		Civil
+114	説明EN		Não usado
+115	表示名称EN		Lutador
+115	説明EN		<size=100%>Tipo: Infantaria <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Soldados novatos que fazem o melhor possível.⏎⏎Unidades versáteis com poucas fraquezas.
+116	表示名称EN		Gladiador
+116	説明EN		<size=100%>Tipo: Bandido <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Desordeiros que lutam para sobreviver.⏎⏎Poucos， mas com alta esquiva e crítico.
+117	表示名称EN		Paladino
+117	説明EN		<size=100%>Tipo: Infantaria <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Cavalaria que se destaca na defesa.⏎⏎Unidades versáteis com poucas fraquezas.
+118	表示名称EN		Lorde
+118	説明EN		<size=100%>Tipo: Infantaria <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Líderes que reúnem o povo.⏎⏎Unidades versáteis com poucas fraquezas.
+119	表示名称EN		Espadachim
+119	説明EN		<size=100%>Tipo: Infantaria <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Guerreiros que rompem as linhas inimigas.⏎⏎Unidades versáteis com poucas fraquezas.
+120	表示名称EN		Alto Lorde
+120	説明EN		<size=100%>Tipo: Infantaria <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Soldados experientes de alta patente.⏎⏎Unidades versáteis com poucas fraquezas.
+121	表示名称EN		General
+121	説明EN		<size=100%>Tipo: Infantaria <size=100%>Custo: 6<line-height=130%>⏎<line-height=100%>O auge da cavalaria blindada.⏎⏎Unidades versáteis com poucas fraquezas.
+122	表示名称EN		Mestre da Espada
+122	説明EN		<size=100%>Tipo: Infantaria <size=100%>Custo: 6<line-height=130%>⏎<line-height=100%>Empunha uma espada flamejante no combate corpo a corpo.⏎⏎Unidades versáteis com poucas fraquezas.
+123	表示名称EN		Imperador
+123	説明EN		<size=100%>Tipo: Infantaria <size=100%>Custo: 6<line-height=130%>⏎<line-height=100%>Luta pela paz com punho de ferro.⏎⏎Unidades versáteis com poucas fraquezas.
+124	表示名称EN		Rei
+124	説明EN		<size=100%>Tipo: Infantaria <size=100%>Custo: 6<line-height=130%>⏎<line-height=100%>Os escudos firmes do povo.⏎⏎Unidades versáteis com poucas fraquezas.
+125	表示名称EN		Rainha
+125	説明EN		<size=100%>Tipo: Infantaria <size=100%>Custo: 6<line-height=130%>⏎<line-height=100%>Abusa da magia para fins egoístas.⏎⏎Unidades versáteis com poucas fraquezas.
+126	表示名称EN		Princesa Sombria
+126	説明EN		<size=100%>Tipo: Infantaria <size=100%>Custo: 6<line-height=130%>⏎<line-height=100%>Donzelas sombrias a serviço do Deus da Anarquia.⏎⏎Unidades versáteis com poucas fraquezas.
+127	表示名称EN		Herói
+127	説明EN		<size=100%>Tipo: Infantaria <size=100%>Custo: 6<line-height=130%>⏎<line-height=100%>A esperança triunfa sobre todas as provações.⏎⏎Unidades versáteis com poucas fraquezas.
+128	表示名称EN		Princesa
+128	説明EN		<size=100%>Tipo: Infantaria <size=100%>Custo: 6<line-height=130%>⏎<line-height=100%>Almas que brilham com uma luz intensa.⏎⏎Unidades versáteis com poucas fraquezas.
+129	表示名称EN		Cavaleiro Unicórnio
+129	説明EN		<size=100%>Tipo: Cavalaria <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>A graça de um unicórnio， a habilidade de um tigre.⏎⏎Montar um unicórnio concede alta mobilidade.
+130	表示名称EN		Grão-Cavaleiro
+130	説明EN		Não usado
+131	表示名称EN		Cavaleiro
+131	説明EN		<size=100%>Tipo: Cavalaria <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Cavalaria novata que pisoteia a infantaria.⏎⏎Alta mobilidade. Monta cavalos.
+132	表示名称EN		Cavaleiro de Prata
+132	説明EN		<size=100%>Tipo: Cavalaria <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Unidades de alta defesa， hábeis na montaria.⏎⏎Alta mobilidade. Monta cavalos.
+133	表示名称EN		Montanhês
+133	説明EN		<size=100%>Tipo: Cavalaria <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Cavalaria de elite com cargas poderosas.⏎⏎Alta mobilidade. Monta cavalos.
+134	表示名称EN		Mestre Cavaleiro
+134	説明EN		<size=100%>Tipo: Cavalaria <size=100%>Custo: 6<line-height=130%>⏎<line-height=100%>Humano e cavalo em uma só unidade poderosa.⏎⏎Alta mobilidade. Monta cavalos.
+135	表示名称EN		Guarda Real
+135	説明EN		<size=100%>Tipo: Cavalaria <size=100%>Custo: 6<line-height=130%>⏎<line-height=100%>Cavaleiros que carregam o peso de uma nação.⏎⏎Alta mobilidade. Monta cavalos.
+136	表示名称EN		Cavaleiro Dragão
+136	説明EN		<size=100%>Tipo: Cavaleiro Aéreo <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Dragões são mais ferozes que falcões.⏎⏎Alto ATQ， mobilidade， não afetados pelo terreno.
+137	表示名称EN		Lorde Dragão
+137	説明EN		<size=100%>Tipo: Cavaleiro Aéreo <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Desferem golpes mortais do céu.⏎⏎Alto ATQ， mobilidade， não afetados pelo terreno.
+138	表示名称EN		Mestre Dragão
+138	説明EN		<size=100%>Tipo: Cavaleiro Aéreo <size=100%>Custo: 6<line-height=130%>⏎<line-height=100%>Seus rugidos fazem o próprio céu tremer.⏎⏎Alto ATQ， mobilidade， não afetados pelo terreno.
+139	表示名称EN		Cavaleiro Falcão
+139	説明EN		<size=100%>Tipo: Cavaleiro Aéreo <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Segurem firme! Não olhem para baixo!⏎⏎Alto ATQ， mobilidade， não afetados pelo terreno.
+140	表示名称EN		Lorde Falcão
+140	説明EN		<size=100%>Tipo: Cavaleiro Aéreo <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Localiza a presa e mergulha para o abate.⏎⏎Alto ATQ， mobilidade， não afetados pelo terreno.
+141	表示名称EN		Pirata
+141	説明EN		<size=100%>Tipo: Marinha <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Vive de peixes e do butim saqueado.⏎⏎Alta DEF. Se destaca na água.
+142	表示名称EN		Capitão
+142	説明EN		<size=100%>Tipo: Marinha <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Capitães piratas endurecidos pela batalha.⏎⏎Alta DEF. Se destaca em águas rasas.
+143	表示名称EN		Cavaleiro Serpente
+143	説明EN		<size=100%>Tipo: Marinha <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Cavalga uma serpente marinha pelas ondas.⏎⏎Alta DEF. Se destaca na água.
+144	表示名称EN		Lorde Serpente
+144	説明EN		<size=100%>Tipo: Marinha <size=100%>Custo: 6<line-height=130%>⏎<line-height=100%>Oficiais da marinha comandam com disciplina.⏎⏎Alta DEF. Se destaca na água.
+145	表示名称EN		Mestre Serpente
+145	説明EN		<size=100%>Tipo: Marinha <size=100%>Custo: 6<line-height=130%>⏎<line-height=100%>Seus inimigos vivem sob o oceano.⏎⏎Alta DEF. Se destaca na água.
+146	表示名称EN		Bruxo
+146	説明EN		<size=100%>Tipo: Feiticeiro <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Aprendizes com potencial mágico.⏎⏎Fracos fisicamente， mas com magia poderosa.
+147	表示名称EN		Xamã
+147	説明EN		<size=100%>Tipo: Feiticeiro <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Donzelas que canalizam o poder da natureza.⏎⏎Fracos fisicamente， mas com magia poderosa.
+148	表示名称EN		Feiticeiro
+148	説明EN		<size=100%>Tipo: Feiticeiro <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Quem aprende magia prospera.⏎⏎Fracos fisicamente， mas com magia poderosa.
+149	表示名称EN		Necromante
+149	説明EN		<size=100%>Tipo: Feiticeiro <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>A magia da ciência， não da natureza.⏎⏎Fracos fisicamente， mas com magia poderosa.
+150	表示名称EN		Mago
+150	説明EN		<size=100%>Tipo: Feiticeiro <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Entrou para o exército para usar a magia.⏎⏎Fracos fisicamente， mas com magia poderosa.
+151	表示名称EN		Invocador
+151	説明EN		<size=100%>Tipo: Feiticeiro <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Aqueles que praticam magias proibidas...⏎⏎Fracos fisicamente， mas com magia poderosa.
+152	表示名称EN		Mago
+152	説明EN		<size=100%>Tipo: Feiticeiro <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Poder profano em troca da própria alma.⏎⏎Fracos fisicamente， mas com magia poderosa.
+153	表示名称EN		Mago Arcano
+153	説明EN		<size=100%>Tipo: Feiticeiro <size=100%>Custo: 6<line-height=130%>⏎<line-height=100%>Influencia a batalha com vasta sabedoria.⏎⏎Fracos fisicamente， mas com magia poderosa.
+154	表示名称EN		Mestre Sombrio
+154	説明EN		<size=100%>Tipo: Feiticeiro <size=100%>Custo: 6<line-height=130%>⏎<line-height=100%>Senhores do mal imbuídos de magia sombria.⏎⏎Fracos fisicamente， mas com magia poderosa.
+155	表示名称EN		Arquimago
+155	説明EN		<size=100%>Tipo: Feiticeiro <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Mestres da escuridão e da arte da guerra.⏎⏎Fracos fisicamente， mas com magia poderosa.
+156	表示名称EN		Irmã
+156	説明EN		<size=100%>Tipo: Sacerdote <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Sacerdotisas são anjos da batalha.⏎⏎Curam e apoiam da retaguarda.
+157	表示名称EN		Bispo
+157	説明EN		Não usado
+158	表示名称EN		Clérigo
+158	説明EN		<size=100%>Tipo: Sacerdote <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Hábeis em cura e magia de exorcismo.⏎⏎Curam e apoiam da retaguarda.
+159	表示名称EN		Santa
+159	説明EN		<size=100%>Tipo: Sacerdote <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Que a fé seja seu único escudo!⏎⏎Curam e apoiam da retaguarda.
+160	表示名称EN		Sacerdote
+160	説明EN		<size=100%>Tipo: Sacerdote <size=100%>Custo: 4<line-height=130%>⏎<line-height=100%>Magias de alto nível podem invocar anjos.⏎⏎Curam e apoiam da retaguarda.
+161	表示名称EN		Sábio
+161	説明EN		<size=100%>Tipo: Sacerdote <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Uma fé digna de sábios.⏎⏎Curam e apoiam da retaguarda.
+162	表示名称EN		Alto Sacerdote
+162	説明EN		<size=100%>Tipo: Sacerdote <size=100%>Custo: 5<line-height=130%>⏎<line-height=100%>Na guerra， não se pode abster da oração.⏎⏎Curam e apoiam da retaguarda.
+163	表示名称EN		Agente
+163	説明EN		<size=100%>Tipo: Sacerdote <size=100%>Custo: 6<line-height=130%>⏎<line-height=100%>Aqueles que cumprem a vontade de Lucilis.⏎⏎Curam e apoiam da retaguarda.
+164	表示名称EN		Assassino
+164	説明EN		<size=100%>Tipo: Bandido <size=100%>Custo: 2<line-height=130%>⏎<line-height=100%>Assassinos que fazem qualquer trabalho por dinheiro.⏎⏎Poucos， mas com alta esquiva e crítico.
+165	表示名称EN		Grão-Mestre
+165	説明EN		<size=100%>Tipo: Salteador <size=100%>Custo: 2<line-height=130%>⏎<line-height=100%>Aqueles que lutam por poder não aceitam a derrota.⏎⏎Se destaca em combate solitário.
+166	表示名称EN		Patrulheiro
+166	説明EN		<size=100%>Tipo: Salteador <size=100%>Custo: 2<line-height=130%>⏎<line-height=100%>Guerreiros distintos， incomparáveis em combate.⏎⏎Se destaca em combate solitário.
+167	表示名称EN		Fisiculturista
+167	説明EN		Não usado
+168	表示名称EN		Lucilis
+168	説明EN		Não usado
+169	表示名称EN		Caos
+169	説明EN		Não usado
+170	表示名称EN		Guerreiro Shika
+170	説明EN		Não usado
+171	表示名称EN		Faias
+171	説明EN		Não usado
+172	表示名称EN		Irmã
+172	説明EN		Não usado

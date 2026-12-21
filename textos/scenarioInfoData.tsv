@@ -1,0 +1,1496 @@
+linha	coluna	ingles	portugues
+7	シナリタイトルEN		Não usado
+7	シナリオ概要EN		Este cenário é apenas para depuração. Por favor， não use.
+7	敵勢力情報EN		8 Comandantes， 32 Mercenários
+7	マップ名称EN		Castelo Baldea
+7	自軍名称EN		Império Baldea
+7	敵軍名称EN		Império Dalsis
+7	勝利条件１EN		Nenhum
+7	敗北条件１EN		Nenhum
+7	勝利条件２EN		Nenhum
+7	敗北条件２EN		Nenhum
+8	シナリタイトルEN		Fuga do Castelo
+8	シナリオ概要EN		Dizem que a lendária lâmina， Langrisser， concede⏎poder ilimitado a quem a empunha. O Kaiser Digos⏎do Império Dalsis se aproxima do Castelo Baldea，⏎onde a espada é guardada. Um poderoso⏎feiticeiro imperial， Sar Galious， usa sua magia para manchar⏎as muralhas do Castelo Baldea com o sangue de seu povo.
+8	敵勢力情報EN		Enquanto espera a chegada do exército aliado， encontre Narm e escape do castelo.
+8	自軍名称EN		Jogador
+8	敵軍名称EN		Inimigo
+8	勝利条件１EN		Todos os inimigos são derrotados.⏎Ledin alcança Narm.⏎
+8	敗北条件１EN		Ledin é derrotado.⏎Narm é derrotada.⏎
+8	勝利条件２EN		Nenhum
+8	敗北条件２EN		Nenhum
+9	シナリタイトルEN		Rumo a Salrath
+9	シナリオ概要EN		O príncipe Ledin e Volkoff escapam， graças a Narm⏎e seus cavaleiros. Ao viajar para Salrath，⏎um reino aliado， encontram uma garota chamada Chris，⏎uma sacerdotisa em treinamento. Eles decidem escoltá-la.⏎No entanto， bandidos espreitam por perto...
+9	敵勢力情報EN		Recrute o máximo de mercenários possível.⏎Sempre que possível， faça o esquadrão de Ledin dar o golpe final.⏎Isso garantirá que Ledin receba EXP suficiente.
+9	自軍名称EN		Jogador
+9	敵軍名称EN		Inimigo
+9	勝利条件１EN		Todos os inimigos são derrotados.⏎Chris alcança os portões da cidade.⏎
+9	敗北条件１EN		Ledin é derrotado.⏎Chris é derrotada.⏎
+9	勝利条件２EN		Nenhum
+9	敗北条件２EN		Nenhum
+10	シナリタイトルEN		Incursão
+10	シナリオ概要EN		O Duque de Salrath， Hawking， recebeu Ledin e seus⏎amigos， mas mesmo para uma cidade tão pacífica quanto Salrath，⏎a guerra não espera por ninguém. Bandidos lançam um ataque noturno surpresa⏎contra a cidade. Quando Chris descobre isso， ela⏎vai avisar Ledin， que parte com Volkoff para⏎defender a cidade.
+10	敵勢力情報EN		Proteja os aldeões. Use seus mercenários para enfraquecer⏎os oponentes， depois faça Ledin dar o golpe final.
+10	自軍名称EN		Jogador
+10	敵軍名称EN		Inimigo
+10	勝利条件１EN		Todos os inimigos são derrotados.⏎
+10	敗北条件１EN		Ledin é derrotado.⏎Todos os aldeões são derrotados.⏎
+10	勝利条件２EN		Nenhum
+10	敗北条件２EN		Nenhum
+11	シナリタイトルEN		Floresta dos Espíritos
+11	シナリオ概要EN		Narm e seus cavaleiros chegaram antes de Ledin， que⏎estava ocupado derrotando os bandidos. Narm informou a⏎Ledin que o Castelo Baldea havia caído. Ledin agora decide⏎enfrentar os mirecreeps que infestam a Floresta dos Espíritos⏎para apressar seu retorno ao Castelo Baldea.
+11	敵勢力情報EN		Use seus turnos com sabedoria.⏎Recrute o máximo de mercenários possível， e derrote o maior número de inimigos possível.
+11	自軍名称EN		Jogador
+11	敵軍名称EN		Inimigo
+11	勝利条件１EN		Todos os inimigos são derrotados.⏎Ledin sobrevive por 11 turnos.⏎
+11	敗北条件１EN		Ledin é derrotado.⏎
+11	勝利条件２EN		Nenhum
+11	敗北条件２EN		Nenhum
+12	シナリタイトルEN		Impasse Imperial
+12	シナリオ概要EN		Ledin e seu grupo atravessaram a Floresta dos Espíritos，⏎acompanhados por Chris， Thorn e os reforços de⏎Salrath.⏎Porém， Lance， Capitão da Brigada Lance，⏎os aguarda ali. Assim começam as origens de uma lendária rivalidade entre os dois.
+12	敵勢力情報EN		Há duas rotas: uma a leste， e outra ao norte.⏎É melhor escolher uma rota e levar suas tropas com você.⏎Os personagens vão partir， então certifique-se de que Ledin esteja com nível suficiente.
+12	自軍名称EN		Jogador
+12	敵軍名称EN		Inimigo
+12	勝利条件１EN		Lance é derrotado.⏎
+12	敗北条件１EN		Ledin é derrotado.⏎
+12	勝利条件２EN		Nenhum
+12	敗北条件２EN		Nenhum
+13	シナリタイトルEN		Volta para Casa
+13	シナリオ概要EN		Após lutar contra Lance， Volkoff sucumbiu a uma flecha envenenada.⏎Tomados pelo luto， ⏎mas sem desistir da missão，⏎Ledin e seus companheiros finalmente chegam ao Castelo Baldea.No entanto， ⏎o temível General Xeld do Império Dalsis，⏎junto com suas tropas da linha de frente，⏎se interpõe entre Ledin e seu lar.
+13	敵勢力情報EN		Posicione seus mercenários para atrair os inimigos para posições vulneráveis.⏎Uma vez lá dentro， coloque todas as suas forças na ofensiva.
+13	自軍名称EN		Jogador
+13	敵軍名称EN		Inimigo
+13	勝利条件１EN		Xeld é derrotado.⏎
+13	敗北条件１EN		Ledin é derrotado.⏎
+13	勝利条件２EN		Nenhum
+13	敗北条件２EN		Nenhum
+14	シナリタイトルEN		Salvadores de Anzel
+14	シナリオ概要EN		Embora Ledin tenha retomado o castelo e salvadoJessica e Taylor， presos， ⏎Langrisser， uma relíquia de Baldea，⏎foi roubada pelos invasores imperiais.⏎Depois disso， receberam um relatório de que o Forte Anzel，⏎uma das guarnições defensivas de Baldea， ⏎havia sido atacado pelo exército imperial.
+14	敵勢力情報EN		Quanto mais a batalha se prolonga， mais reforços chegarão.⏎Atravesse rápido e provoque o inimigo a dividir suas forças.
+14	自軍名称EN		Jogador
+14	敵軍名称EN		Inimigo
+14	勝利条件１EN		Bernoulli é derrotado.⏎
+14	敗北条件１EN		Ledin é derrotado.⏎Albert é derrotado.⏎
+14	勝利条件２EN		Nenhum
+14	敗北条件２EN		Nenhum
+15	シナリタイトルEN		Perseguição
+15	シナリオ概要EN		As forças de Ledin expulsaram o exército imperial do Forte Anzel.Albert se juntou ao grupo de Ledin， ⏎aumentando seu contingente.⏎Ao saber da derrota de seu grupo avançado，⏎o comandante Dalsis das forças invasoras， Zaldaff，⏎recua com suas tropas enquanto ainda pode salvar as aparências.⏎Ledin decide persegui-lo， ⏎de olho em uma oportunidade para outra vitória decisiva contra o império.
+15	敵勢力情報EN		Você perderá a batalha se Zaldaff escapar. Concentre seus ataques nele.⏎Tente ignorar os mercenários e reforços sempre que possível.
+15	自軍名称EN		Jogador
+15	敵軍名称EN		Inimigo
+15	勝利条件１EN		Zaldaff é derrotado.⏎
+15	敗北条件１EN		Ledin é derrotado.⏎Zaldaff escapa.⏎
+15	勝利条件２EN		Nenhum
+15	敗北条件２EN		Nenhum
+16	シナリタイトルEN		Correntezas do Rall
+16	シナリオ概要EN		Em resposta ao contra-ataque de Ledin，o exército imperial forma uma linha defensiva ao longo do Rio Rall.⏎De repente， ⏎no meio da batalha， ⏎demônios começam a aparecer.⏎O despertar de Langrisser pode ter tido consequências imprevistas.⏎Ledin sabe que está ficando sem tempo para recuperar Langrisser antes que o pior aconteça.
+16	敵勢力情報EN		Atravessar a água leva muito mais tempo do que cruzar por terra.⏎Mantenha suas tropas unidas.
+16	自軍名称EN		Jogador
+16	敵軍名称EN		Inimigo
+16	勝利条件１EN		Todos os inimigos são derrotados.⏎Ledin alcança a estrada.⏎
+16	敗北条件１EN		Ledin é derrotado.⏎
+16	勝利条件２EN		Nenhum
+16	敗北条件２EN		Nenhum
+17	シナリタイトルEN		Castelo à Beira do Lago
+17	シナリオ概要EN		As forças de Ledin continuam atacando e cercam o Castelo Valk， à beira do lago， ⏎defendido por Kirchner.⏎Diz-se que o castelo é impenetrável， ⏎mas tomá-lo daria a Ledin a vantagem estratégicanecessária para enfrentar o próprio Castelo Dalsis.⏎
+17	敵勢力情報EN		Os corredores estreitos da guarnição limitam a mobilidade.⏎Limite o número de tropas que você tem e use magias de apoio.
+17	自軍名称EN		Jogador
+17	敵軍名称EN		Inimigo
+17	勝利条件１EN		Kirchner é derrotado.⏎
+17	敗北条件１EN		Ledin é derrotado.⏎
+17	勝利条件２EN		Nenhum
+17	敗北条件２EN		Nenhum
+18	シナリタイトルEN		Castelo Dalsis
+18	フラグ名Ａ　EN		Lance aparece e não é derrotado
+18	シナリオ概要EN		Após invadir o Castelo Valk， as forças de Ledin continuam avançando.⏎Depois de se reunir com o exército de Salrath， ⏎liderado pelo Duque Hawking，⏎eles agora têm força suficiente para sitiar o Castelo Dalsis，⏎e enfrentar diretamente o Kaiser Digos.
+18	敵勢力情報EN		A história se ramifica aqui， dependendo de você derrotar ou não Lance.⏎Se você não derrotar Lance， Ledin deve alcançar o andar mais alto.
+18	自軍名称EN		Jogador
+18	敵軍名称EN		Inimigo
+18	勝利条件１EN		Todos os inimigos são derrotados.⏎Ledin alcança o andar mais alto.
+18	敗北条件１EN		Ledin é derrotado.⏎
+18	勝利条件２EN		Nenhum
+18	敗北条件２EN		Nenhum
+19	シナリタイトルEN		Castelo Gêmeo
+19	シナリオ概要EN		Depois que as forças de Ledin entraram no Castelo Dalsis，⏎dividiram-se em dois grupos em busca de Digos.⏎A batalha final está logo ali.
+19	敵勢力情報EN		Seu exército está dividido desde o início da batalha.⏎Tente reunir suas forças do lado leste com as do lado oeste.
+19	自軍名称EN		Jogador
+19	敵軍名称EN		Inimigo
+19	勝利条件１EN		Digos é derrotado.⏎
+19	敗北条件１EN		Ledin é derrotado.⏎
+19	勝利条件２EN		Nenhum
+19	敗北条件２EN		Nenhum
+20	シナリタイトルEN		Cidade de Pedra
+20	シナリオ概要EN		Com o Kaiser Digos derrotado e Langrisser recuperada，Ledin descobre que aquilo era apenas um prelúdio para uma ameaça muito maior.⏎Agora que o selo de Langrisser foi quebrado，⏎Ledin deve enfrentar o mal encarnado， ⏎indo a uma cidade que se dizia ter caído em um silêncio estranho.⏎.⏎.
+20	敵勢力情報EN		Os aldeões foram transformados em pedra.⏎Alcance o baú do tesouro para desfazer a maldição， mas cuidado com o momento.
+20	自軍名称EN		Jogador
+20	敵軍名称EN		Inimigo
+20	勝利条件１EN		Todos os inimigos são derrotados.⏎
+20	敗北条件１EN		Ledin é derrotado.⏎Todos os aliados estão incapacitados.⏎
+20	勝利条件２EN		Nenhum
+20	敗北条件２EN		Nenhum
+21	シナリタイトルEN		Matilha de Lobos
+21	シナリオ概要EN		Depois de ser afastado de uma estátua， Lance decide ajudar Ledin a selar o ser maligno. ⏎No entanto， ⏎eles encontram uma cidade infestada de lobisomens controlados por um único mentor. ⏎O antigo mal volta a caminhar pela terra， ⏎trazendo desespero a todos em seu caminho faminto de destruição.⏎
+21	敵勢力情報EN		Atravesse a ponte rapidamente， mas cuidado com o feiticeiro. ⏎Derrotá-lo rápido é a chave para a vitória.
+21	自軍名称EN		Jogador
+21	敵軍名称EN		Inimigo
+21	勝利条件１EN		Todos os inimigos são derrotados.⏎
+21	敗北条件１EN		Ledin é derrotado.⏎Todos os aldeões são derrotados.⏎
+21	勝利条件２EN		Nenhum
+21	敗北条件２EN		Nenhum
+22	シナリタイトルEN		O Rugido do Dragão
+22	シナリオ概要EN		Demônios acorrem ao chamado de seu mestre， agora despertado de seu longo sono. ⏎O Grande Dragão， ⏎predador supremo até entre os demônios， aparece diante de Ledin， ⏎com seus olhos frios fixos em Langrisser. ⏎Ledin deve matar o dragão para garantir a segurança da aldeia.
+22	敵勢力情報EN		Suas unidades são limitadas. Priorize a segurança dos aldeões.⏎Se achar muito difícil， invoque o espírito do fogo.
+22	自軍名称EN		Jogador
+22	敵軍名称EN		Inimigo
+22	勝利条件１EN		O Grande Dragão é derrotado.⏎
+22	敗北条件１EN		Ledin é derrotado.⏎Kossel e todos os aldeões são derrotados.⏎
+22	勝利条件２EN		Nenhum
+22	敗北条件２EN		Nenhum
+23	シナリタイトルEN		Na Escuridão
+23	シナリオ概要EN		Após um combate furioso， Ledin quase derrotou o Grande Dragão， ⏎mas ele conseguiu escapar por pouco. ⏎Para atacar enquanto ele está vulnerável， ⏎Ledin e seus aliados viajam até a caverna onde o dragão descansa. ⏎Lendas dizem que uma espada heroica chamada Matador de Dragões derrotou um dragão semelhante há muito tempo.
+23	敵勢力情報EN		Há algo na caverna que pode ser usado para matar o dragão. Você não precisa dele para vencer， ⏎mas usá-lo tornará a batalha bem mais fácil.
+23	自軍名称EN		Jogador
+23	敵軍名称EN		Inimigo
+23	勝利条件１EN		O Grande Dragão é derrotado.⏎
+23	敗北条件１EN		Ledin é derrotado.⏎
+23	勝利条件２EN		Nenhum
+23	敗北条件２EN		Nenhum
+24	シナリタイトルEN		A Terra Proibida
+24	フラグ名Ａ　EN		Chris não é derrotada
+24	シナリオ概要EN		Em uma tábua antiga， Ledin descobre que o Príncipe das Trevas， Boser， ⏎tem sua base na Terra Proibida， Velzeria. ⏎Com Langrisser em mãos， Ledin e suas forças se tornam o exército da luz profetizado， ⏎e partem para Velzeria para selar as trevas..⏎.
+24	敵勢力情報EN		Você será cercado. Repela os inimigos do leste e do oeste.⏎A história se ramifica aqui， dependendo de Chris sobreviver ou não.
+24	自軍名称EN		Jogador
+24	敵軍名称EN		Inimigo
+24	勝利条件１EN		Todos os inimigos， exceto Boser， são derrotados.⏎
+24	敗北条件１EN		Ledin é derrotado.⏎
+24	勝利条件２EN		Nenhum
+24	敗北条件２EN		Nenhum
+25	シナリタイトルEN		Ruínas Antigas
+25	シナリオ概要EN		As forças de Ledin finalmente pisam na Terra Proibida， Velzeria. ⏎Ficam chocados ao descobrir que todo o continente está em ruínas， ⏎devido à guerra antiga entre as trevas e a luz. ⏎Então Nagya surge diante deles， ⏎enfeitiçada por Nicolis com o poder das trevas.
+25	敵勢力情報EN		Atravesse a ponte o mais rápido possível.⏎Você será cercado por três lados. Enfrente um grupo de cada vez.
+25	自軍名称EN		Jogador
+25	敵軍名称EN		Inimigo
+25	勝利条件１EN		Nagya é derrotada.⏎
+25	敗北条件１EN		Ledin é derrotado.⏎
+25	勝利条件２EN		Nenhum
+25	敗北条件２EN		Nenhum
+26	シナリタイトルEN		Templo Subterrâneo
+26	シナリオ概要EN		Em desespero， Lance faz uma última resistência contra as trevas. ⏎Para que o sacrifício de Lance não seja em vão， Ledin segue para o templo subterrâneo. ⏎No entanto， o mensageiro das trevas， ⏎Nicolis， está à espreita de Ledin， ⏎e rapidamente cerca o exército da luz.
+26	敵勢力情報EN		Você será cercado. Repela os inimigos do leste e do oeste.⏎A resistência à magia é uma boa contramedida contra inimigos que usam magia.
+26	自軍名称EN		Jogador
+26	敵軍名称EN		Inimigo
+26	勝利条件１EN		Nicolis é derrotado.⏎
+26	敗北条件１EN		Ledin é derrotado.⏎
+26	勝利条件２EN		Nenhum
+26	敗北条件２EN		Nenhum
+27	シナリタイトルEN		Selo das Trevas
+27	シナリオ概要EN		Depois de derrotar Nicolis， as forças de Ledin e os Descendentes da Luz entram na parte mais profunda do templo. ⏎No entanto， ⏎o ritual para ressuscitar o Caos já começou. ⏎A batalha final entre as Trevas e a Luz está prestes a começar.⏎
+27	敵勢力情報EN		Derrote primeiro os inimigos que flanqueiam seu exército.⏎Depois disso， você pode enfrentar os demais inimigos.
+27	自軍名称EN		Jogador
+27	敵軍名称EN		Inimigo
+27	勝利条件１EN		Boser é derrotado.⏎
+27	敗北条件１EN		Ledin é derrotado.⏎
+27	勝利条件２EN		Caos é derrotado.⏎
+27	敗北条件２EN		Ledin é derrotado.⏎
+28	シナリタイトルEN		Ruínas Antigas
+28	シナリオ概要EN		As forças de Ledin finalmente pisam na Terra Proibida， Velzeria. ⏎Ficam chocados ao descobrir que todo o continente está em ruínas， ⏎devido à guerra antiga entre as trevas e a luz. ⏎Então Nagya surge diante deles， ⏎enfeitiçada por Nicolis com o poder das trevas.
+28	敵勢力情報EN		Atravesse a ponte o mais rápido possível.⏎Você será cercado por três lados. Enfrente um grupo de cada vez.
+28	自軍名称EN		Jogador
+28	敵軍名称EN		Inimigo
+28	勝利条件１EN		Nagya é derrotada.⏎
+28	敗北条件１EN		Ledin é derrotado.⏎
+28	勝利条件２EN		Nenhum
+28	敗北条件２EN		Nenhum
+29	シナリタイトルEN		Templo Subterrâneo
+29	シナリオ概要EN		Em desespero， Lance faz uma última resistência contra as trevas. ⏎Para que o sacrifício de Lance não seja em vão， Ledin segue para o templo subterrâneo. ⏎No entanto， o mensageiro das trevas， ⏎Nicolis， está à espreita de Ledin， ⏎e rapidamente cerca o exército da luz.
+29	敵勢力情報EN		Você será cercado. Repela os inimigos do leste e do oeste.⏎A resistência à magia é uma boa contramedida contra inimigos que usam magia.
+29	自軍名称EN		Jogador
+29	敵軍名称EN		Inimigo
+29	勝利条件１EN		Nicolis é derrotado.⏎
+29	敗北条件１EN		Ledin é derrotado.⏎
+29	勝利条件２EN		Nenhum
+29	敗北条件２EN		Nenhum
+30	シナリタイトルEN		Selo das Trevas
+30	シナリオ概要EN		Depois de derrotar Nicolis， as forças de Ledin e os Descendentes da Luz entram na parte mais profunda do templo. ⏎No entanto， ⏎o ritual para ressuscitar o Caos já começou. ⏎A batalha final entre as Trevas e a Luz está prestes a começar.⏎
+30	敵勢力情報EN		Derrote primeiro os inimigos que flanqueiam seu exército.⏎Depois disso， você pode enfrentar os demais inimigos.
+30	自軍名称EN		Jogador
+30	敵軍名称EN		Inimigo
+30	勝利条件１EN		Boser é derrotado.⏎
+30	敗北条件１EN		Ledin é derrotado.⏎
+30	勝利条件２EN		Caos é derrotado.⏎
+30	敗北条件２EN		Ledin é derrotado.⏎
+31	シナリタイトルEN		Castelo Gêmeo
+31	フラグ名Ａ　EN		Sar Galious não é derrotado
+31	シナリオ概要EN		Depois que as forças de Ledin entraram no Castelo Dalsis，⏎dividiram-se em dois grupos em busca de Digos.⏎A batalha final está logo ali.
+31	敵勢力情報EN		Reúna suas forças do leste com as do oeste.⏎A história se ramifica aqui， dependendo de você derrotar ou não Sar Galious.
+31	自軍名称EN		Jogador
+31	敵軍名称EN		Inimigo
+31	勝利条件１EN		Digos é derrotado.⏎
+31	敗北条件１EN		Ledin é derrotado.⏎
+31	勝利条件２EN		Nenhum
+31	敗北条件２EN		Nenhum
+32	シナリタイトルEN		Escuridão Rastejante
+32	シナリオ概要EN		Um homem chamado Nicolis roubou Langrisser.Para lutar contra a escuridão que avança，⏎Ledin decide formar uma aliança com o império.⏎No entanto， o exército das trevas começa sua invasão muito antes do esperado.⏎Demônios espreitam além das margens da cidade.⏎.⏎.
+32	敵勢力情報EN		Sua primeira prioridade é proteger os aldeões.⏎Depois， forme uma formação defensiva para eliminar os inimigos conforme avançarem.
+32	自軍名称EN		Jogador
+32	敵軍名称EN		Inimigo
+32	勝利条件１EN		Todos os inimigos são derrotados.⏎
+32	敗北条件１EN		Ledin é derrotado.⏎Todos os aldeões são derrotados.⏎
+32	勝利条件２EN		Nenhum
+32	敗北条件２EN		Nenhum
+33	シナリタイトルEN		Fortaleza Sombria
+33	シナリオ概要EN		As forças de Ledin chegam à fortaleza onde Langrisser foi levada. No entanto， ⏎um comandante do exército das trevas， Nagya， ⏎já está lá， ⏎esperando.As tropas de Lance se uniram às de Ledin para formar o primeiro exército aliado Dalsis-Baldea.⏎Juntos， ⏎lançam um ataque total contra as trevas.
+33	敵勢力情報EN		Divida suas forças em dois grupos: um que entrará na guarnição，⏎e outro que defenderá a entrada por trás.
+33	自軍名称EN		Jogador
+33	敵軍名称EN		Inimigo
+33	勝利条件１EN		Todos os inimigos são derrotados.⏎
+33	敗北条件１EN		Ledin é derrotado.⏎Lance é derrotado.⏎
+33	勝利条件２EN		Nenhum
+33	敗北条件２EN		Nenhum
+34	シナリタイトルEN		Horda Demoníaca
+34	シナリオ概要EN		Ledin consegue retomar Langrisser， mas o exército das trevas responde da mesma forma， ⏎enviando hordas de demônios a Baldea. ⏎Em um ato de desespero， ⏎as forças de Ledin estão prontas para dar a própria vida para deter as trevas que ameaçam seu lar.⏎
+34	敵勢力情報EN		Derrote os inimigos antes que possam reunir suas forças.⏎Evite agrupar suas tropas próximas demais.⏎
+34	自軍名称EN		Jogador
+34	敵軍名称EN		Inimigo
+34	勝利条件１EN		Todos os inimigos são derrotados.⏎
+34	敗北条件１EN		Ledin é derrotado.⏎
+34	勝利条件２EN		Nenhum
+34	敗北条件２EN		Nenhum
+35	シナリタイトルEN		Sombra Ameaçadora
+35	フラグ名Ａ　EN		Lance não é derrotado
+35	シナリオ概要EN		As forças de Ledin conseguiram， de algum modo， ⏎conter a primeira onda do exército das trevas com o apoio do império，⏎mas o número de inimigos aumenta a cada dia，forçando a linha de frente de Ledin a recuar para o Castelo Baldea.⏎Se perderem aqui， ⏎Baldea certamente cairá.
+35	敵勢力情報EN		Posicione suas unidades para resistir aos ataques na entrada do castelo.⏎Apoie-as da retaguarda para deter o avanço inimigo.
+35	自軍名称EN		Jogador
+35	敵軍名称EN		Inimigo
+35	勝利条件１EN		Todos os inimigos são derrotados.⏎
+35	敗北条件１EN		Ledin é derrotado.⏎
+35	勝利条件２EN		Nenhum
+35	敗北条件２EN		Nenhum
+36	シナリタイトルEN		Retaliação
+36	シナリオ概要EN		As forças de Ledin conseguem repelir o exército das trevas， empurrando-o até a fronteira， ⏎mas a vitória ainda não foi conquistada. ⏎O acamado Digos forneceu a Ledin informações valiosas sobre o paradeiro da base do exército das trevas， ⏎a Terra Proibida. ⏎Ledin e suas forças entram na caverna que leva a Velzeria.⏎
+36	敵勢力情報EN		O caminho estreito limita quantas unidades podem passar.⏎Fique atento para garantir a segurança delas.
+36	自軍名称EN		Jogador
+36	敵軍名称EN		Inimigo
+36	勝利条件１EN		Todos os inimigos são derrotados.⏎
+36	敗北条件１EN		Ledin é derrotado.⏎
+36	勝利条件２EN		Nenhum
+36	敗北条件２EN		Nenhum
+37	シナリタイトルEN		A Terra Proibida
+37	シナリオ概要EN		Depois de lutar contra hordas de demônios， as forças de Ledin chegam à Terra Proibida， Velzeria. ⏎O Príncipe das Trevas， Boser， está lá， ⏎esperando por eles. Seus dois generais de confiança， ⏎Nicolis e Nagya， estão ao seu lado.
+37	敵勢力情報EN		Você será cercado. Repela os inimigos do leste e do oeste.⏎Derrote quem lança a magia de controle mental para libertar suas unidades.
+37	自軍名称EN		Jogador
+37	敵軍名称EN		Inimigo
+37	勝利条件１EN		Todos os inimigos são derrotados.⏎
+37	敗北条件１EN		Ledin é derrotado.⏎
+37	勝利条件２EN		Nenhum
+37	敗北条件２EN		Nenhum
+38	シナリタイトルEN		Templo Subterrâneo
+38	シナリオ概要EN		As forças de Ledin， agora com a ajuda do Kaiser Digos， ⏎derrotam Nagya e o exército das trevas. ⏎Ao perseguir Nicolis para dar o golpe final， eles encontram um templo subterrâneo. ⏎Para sua surpresa， ⏎são emboscados por monstros controlados por Boser.
+38	敵勢力情報EN		Sua prioridade é romper as linhas inimigas a leste ou a oeste.⏎Fique de olho no alcance dos usuários de magia inimigos.⏎
+38	自軍名称EN		Jogador
+38	敵軍名称EN		Inimigo
+38	勝利条件１EN		Todos os inimigos são derrotados.⏎
+38	敗北条件１EN		Ledin é derrotado.⏎
+38	勝利条件２EN		Nenhum
+38	敗北条件２EN		Nenhum
+39	シナリタイトルEN		Dois Pilares
+39	シナリオ概要EN		A aliança de Ledin derrotou o exército das trevas， e a paz foi restaurada， ⏎ou assim pensavam.⏎Enquanto marcham triunfantes de volta a Baldea， ⏎uma dupla inesperada se coloca diante deles: Lance e Boser，⏎um antigo aliado e o inimigo que acabavam de derrotar.
+39	敵勢力情報EN		Ledin será o alvo， então concentre suas magias de apoio nele.⏎Contrate mercenários para reforçar suas defesas.
+39	自軍名称EN		Jogador
+39	敵軍名称EN		Inimigo
+39	勝利条件１EN		Todos os inimigos são derrotados.⏎
+39	敗北条件１EN		Ledin é derrotado.⏎
+39	勝利条件２EN		Nenhum
+39	敗北条件２EN		Nenhum
+40	シナリタイトルEN		Retaliação
+40	シナリオ概要EN		As forças de Ledin conseguem repelir o exército das trevas， empurrando-o até a fronteira， ⏎mas a vitória ainda não foi conquistada. ⏎O acamado Digos forneceu a Ledin informações valiosas sobre o paradeiro da base do exército das trevas， ⏎a Terra Proibida. ⏎Ledin e suas forças entram na caverna que leva a Velzeria.⏎
+40	敵勢力情報EN		O caminho estreito limita quantas unidades podem passar.⏎Fique atento para garantir a segurança delas.
+40	自軍名称EN		Jogador
+40	敵軍名称EN		Inimigo
+40	勝利条件１EN		Todos os inimigos são derrotados.⏎
+40	敗北条件１EN		Ledin é derrotado.⏎
+40	勝利条件２EN		Nenhum
+40	敗北条件２EN		Nenhum
+41	シナリタイトルEN		A Terra Proibida
+41	シナリオ概要EN		Depois de lutar contra hordas de demônios com Betty，as forças de Ledin chegam à Terra Proibida， Velzeria. ⏎O Príncipe das Trevas， Boser， está lá， ⏎esperando por eles. Seus dois generais de confiança， ⏎Nicolis e Nagya， estão ao seu lado.
+41	敵勢力情報EN		Você será cercado. Repela os inimigos do leste e do oeste.⏎Derrote quem lança a magia de controle mental para libertar suas unidades.
+41	自軍名称EN		Jogador
+41	敵軍名称EN		Inimigo
+41	勝利条件１EN		Todos os inimigos são derrotados.⏎
+41	敗北条件１EN		Ledin é derrotado.⏎
+41	勝利条件２EN		Nenhum
+41	敗北条件２EN		Nenhum
+42	シナリタイトルEN		Templo Subterrâneo
+42	シナリオ概要EN		Nagya foi derrotado， mas Nicolis escapa para um templo nas profundezas abaixo de Velzeria. ⏎Acreditando que esta batalha é o caminho para a paz， ⏎as forças de Ledin avançam. ⏎Elas são confrontadas por monstros controlados por Boser.
+42	敵勢力情報EN		Sua prioridade é romper as linhas inimigas a leste ou a oeste.⏎Fique de olho no alcance dos usuários de magia inimigos.⏎
+42	自軍名称EN		Jogador
+42	敵軍名称EN		Inimigo
+42	勝利条件１EN		Todos os inimigos são derrotados.⏎
+42	敗北条件１EN		Ledin é derrotado.⏎
+42	勝利条件２EN		Nenhum
+42	敗北条件２EN		Nenhum
+43	シナリタイトルEN		Amigo ou Inimigo
+43	シナリオ概要EN		Depois que Boser foi derrotado e a paz foi restaurada，as forças de Ledin retornaram vitoriosas a Baldea. No entanto，⏎vários meses depois， após incitar uma revolução em Dalsis， ⏎Lance volta a mirar em Baldea..⏎.
+43	敵勢力情報EN		Reforços inimigos aparecerão a cada turno， mas tente não se apressar.⏎Você pode vencer lidando com eles conforme chegarem.
+43	自軍名称EN		Jogador
+43	敵軍名称EN		Inimigo
+43	勝利条件１EN		Todos os inimigos são derrotados.⏎
+43	敗北条件１EN		Ledin é derrotado.⏎
+43	勝利条件２EN		Nenhum
+43	敗北条件２EN		Nenhum
+44	シナリタイトルEN		Escuridão Rastejante
+44	シナリオ概要EN		Mesmo tendo se libertado do controle mental， o Kaiser Digos foi assassinado por Sar Galious. ⏎Sem Digos， o Império Dalsis mergulha no caos， ⏎incitando agitação civil. Com o selo de Langrisser quebrado， ⏎o exército das trevas se prepara para invadir Baldea..⏎.
+44	敵勢力情報EN		Sua primeira prioridade é proteger os aldeões.⏎Depois， forme uma formação defensiva para eliminar os inimigos conforme avançarem.
+44	自軍名称EN		Jogador
+44	敵軍名称EN		Inimigo
+44	勝利条件１EN		Todos os inimigos são derrotados.⏎
+44	敗北条件１EN		Ledin é derrotado.⏎Todos os aldeões são derrotados.⏎
+44	勝利条件２EN		Nenhum
+44	敗北条件２EN		Nenhum
+45	シナリタイトルEN		Fortaleza Sombria
+45	フラグ名Ａ　EN		Falha em salvar Betty
+45	シナリオ概要EN		As forças de Ledin chegam à fortaleza onde Langrisser foi levada. No entanto， ⏎os comandantes do exército das trevas， ⏎Nagya e Sar Galious， os aguardam ali.⏎Para recuperar Langrisser， ⏎as forças de Ledin precisam coordenar um plano de ataque.
+45	敵勢力情報EN		Envie uma equipe para entrar na fortaleza， e outra para defender o exterior.⏎A história se ramifica aqui， dependendo de você salvar ou não a garota.
+45	自軍名称EN		Jogador
+45	敵軍名称EN		Inimigo
+45	勝利条件１EN		Todos os inimigos são derrotados.⏎
+45	敗北条件１EN		Ledin é derrotado.⏎
+45	勝利条件２EN		Nenhum
+45	敗北条件２EN		Nenhum
+46	シナリタイトルEN		Desespero
+46	シナリオ概要EN		Depois que Ledin recupera Langrisser， uma garota aparece diante dele. Ela é Betty， ⏎irmã de Lance. Ela implora que ele salve Lance， ⏎que se envolveu na discórdia que atormenta o império. Para atender ao pedido aparentemente impossível， ⏎Taylor elabora um plano astuto..⏎.
+46	敵勢力情報EN		Corra para a entrada da fortaleza para deter os invasores.⏎Derrote os inimigos que avançarem conforme chegarem.
+46	自軍名称EN		Jogador
+46	敵軍名称EN		Inimigo
+46	勝利条件１EN		Todos os inimigos são derrotados.⏎
+46	敗北条件１EN		Ledin é derrotado.⏎
+46	勝利条件２EN		Nenhum
+46	敗北条件２EN		Nenhum
+47	シナリタイトルEN		Dúvida Crescente
+47	シナリオ概要EN		As últimas palavras de Lance para Ledin foram: \\\"Você deve salvar o povo de Dalsis.⏎\\\" Ledin ficou chocado ao saber que foi um nobre de Baldea quem incitou a guerra civil em Dalsis， ⏎e que as forças das trevas puxam os fios em Baldea.⏎Ledin parte sozinho para o Castelo Baldea， ⏎mas é interceptado por um bando de bandidos gananciosos.⏎
+47	敵勢力情報EN		Esta é uma batalha difícil， já que você tem apenas dois comandantes.⏎Entre os dois， Ledin é o único com capacidade ofensiva.
+47	自軍名称EN		Jogador
+47	敵軍名称EN		Inimigo
+47	勝利条件１EN		Todos os inimigos são derrotados.⏎
+47	敗北条件１EN		Ledin é derrotado.⏎
+47	勝利条件２EN		Nenhum
+47	敗北条件２EN		Nenhum
+48	シナリタイトルEN		Caminho Destinado
+48	フラグ名Ａ　EN		Derrotar Chris
+48	シナリオ概要EN		A decisão de Ledin mudaria tudo. Ledin， ⏎Rei de Baldea， ⏎deve destruir o próprio reino se for preciso para eliminar o mal sob suas ruas. ⏎Com o poder de Langrisser e da Tribo Shika， ⏎ele busca eliminar o obstáculo que o impede de cercar Baldea e Salrath.
+48	敵勢力情報EN		Você começará a batalha em desvantagem tática.⏎A história se ramifica aqui， dependendo de você derrotar ou não Chris.
+48	自軍名称EN		Jogador
+48	敵軍名称EN		Inimigo
+48	勝利条件１EN		Todos os inimigos são derrotados.⏎
+48	敗北条件１EN		Ledin é derrotado.⏎
+48	勝利条件２EN		Nenhum
+48	敗北条件２EN		Nenhum
+49	シナリタイトルEN		Pôr do Sol em Baldea
+49	シナリオ概要EN		Ledin， agora um homem diferente daquele que seus antigos amigos conheceram， ⏎destrói Baldea e executa seus nobres， ⏎criando um novo governo em que só ele tem poder para governar. ⏎Depois da criação de seu novo país，⏎Ledin conduz suas tropas em direção a Dalsis.
+49	敵勢力情報EN		Você tem poucos aliados， mas também há poucos inimigos.⏎Derrotar todos os inimigos dispara um evento da história. Aja rápido.
+49	自軍名称EN		Jogador
+49	敵軍名称EN		Inimigo
+49	勝利条件１EN		Todos os inimigos são derrotados.⏎
+49	敗北条件１EN		Qualquer um dos seus comandantes é derrotado.⏎
+49	勝利条件２EN		Nenhum
+49	敗北条件２EN		Nenhum
+50	シナリタイトルEN		A Espada Caída
+50	シナリオ概要EN		Ledin， o conquistador de Baldea e Dalsis， executa a nobreza， ⏎agora obsoleta. Agora， ⏎o governo de Ledin é puro， sem qualquer imoralidade. Para espalhar seu regime por todo o continente， ⏎Ledin usa seu poder para desafiar o exército das trevas. Ele se aproxima do Príncipe das Trevas， ⏎Boser， sem hesitar.⏎..
+50	敵勢力情報EN		A batalha será difícil se o nível de Betty não for tão alto quanto o de Ledin.⏎Repita batalhas anteriores para elevar o nível dela, quando necessário.
+50	自軍名称EN		Jogador
+50	敵軍名称EN		Inimigo
+50	勝利条件１EN		Todos os inimigos são derrotados.⏎
+50	敗北条件１EN		Ledin é derrotado.⏎
+50	勝利条件２EN		Nenhum
+50	敗北条件２EN		Nenhum
+51	シナリタイトルEN		Flagelo da Vida
+51	シナリオ概要EN		Ledin erradicou o exército das trevas. Antes de morrer， ⏎Boser disse: \\\"Você é a encarnação do Caos， ⏎seu filho bastardo.\\\" Com tudo de acordo com o plano de Ledin， ⏎ele purifica seu reino daqueles que desafiam seu governo com Langrisser. ⏎Ainda assim， há quem se una， ⏎pegando em armas para derrotar o tirano implacável.⏎A batalha final começa.
+51	敵勢力情報EN		Esta batalha não será fácil. Reforços inimigos cercarão suas unidades.⏎Enfraqueça as forças inimigas derrotando primeiro as mais fracas.
+51	自軍名称EN		Jogador
+51	敵軍名称EN		Inimigo
+51	勝利条件１EN		Todos os inimigos são derrotados.⏎
+51	敗北条件１EN		Ledin é derrotado.⏎
+51	勝利条件２EN		Nenhum
+51	敗北条件２EN		Nenhum
+52	シナリタイトルEN		Pôr do Sol em Baldea
+52	シナリオ概要EN		Ledin， agora um homem diferente daquele que seus antigos amigos conheceram， ⏎destrói Baldea e executa seus nobres， ⏎criando um novo governo em que só ele tem poder para governar. ⏎Depois da criação de seu novo país，⏎Ledin conduz suas tropas em direção a Dalsis.
+52	敵勢力情報EN		Você tem poucos aliados， mas também há poucos inimigos.⏎Derrotar todos os inimigos dispara um evento da história. Aja rápido.
+52	自軍名称EN		Jogador
+52	敵軍名称EN		Inimigo
+52	勝利条件１EN		Todos os inimigos são derrotados.⏎
+52	敗北条件１EN		Qualquer um dos seus comandantes é derrotado.⏎
+52	勝利条件２EN		Nenhum
+52	敗北条件２EN		Nenhum
+53	シナリタイトルEN		A Espada Caída
+53	シナリオ概要EN		Ledin， o conquistador de Baldea e Dalsis， executa a nobreza， ⏎agora obsoleta. Agora， ⏎o governo de Ledin é puro， sem qualquer imoralidade. Para espalhar seu regime por todo o continente， ⏎Ledin usa seu poder para desafiar o exército das trevas. Ele se aproxima do Príncipe das Trevas， ⏎Boser， sem hesitar.⏎..
+53	敵勢力情報EN		A batalha será difícil se o nível de Betty não for tão alto quanto o de Ledin.⏎Repita batalhas anteriores para elevar o nível dela, quando necessário.
+53	自軍名称EN		Jogador
+53	敵軍名称EN		Inimigo
+53	勝利条件１EN		Todos os inimigos são derrotados.⏎
+53	敗北条件１EN		Ledin é derrotado.⏎
+53	勝利条件２EN		Nenhum
+53	敗北条件２EN		Nenhum
+54	シナリタイトルEN		Flagelo da Vida
+54	シナリオ概要EN		Ledin erradicou o exército das trevas. Antes de morrer， ⏎Boser disse: \\\"Você é a encarnação do Caos， ⏎seu filho bastardo.\\\" Com tudo de acordo com o plano de Ledin， ⏎ele purifica seu reino daqueles que desafiam seu governo com Langrisser. ⏎Ainda assim， há quem se una， ⏎pegando em armas para derrotar o tirano implacável.⏎A batalha final começa.
+54	敵勢力情報EN		Esta é a batalha mais difícil.⏎No final， você enfrentará dois inimigos poderosos. Eleve seu nível de acordo.
+54	自軍名称EN		Jogador
+54	敵軍名称EN		Inimigo
+54	勝利条件１EN		Todos os inimigos são derrotados.⏎
+54	敗北条件１EN		Ledin é derrotado.⏎
+54	勝利条件２EN		Nenhum
+54	敗北条件２EN		Nenhum
+55	シナリタイトルEN		Cidade da Harmonia
+55	シナリオ概要EN		Para salvar Chris， que foi sequestrada， ⏎Ledin vai sozinho a Velzeria para encontrar o Príncipe das Trevas， conforme exigido. ⏎Depois de revelar a verdade sobre o exército das trevas， Boser leva Ledin para conhecer sua cidade， ⏎onde os excluídos de Dalsis e Baldea convivem com demônios..⏎.
+55	敵勢力情報EN		Você comanda muitos aliados， mas eles não são particularmente úteis.⏎Considere que Ledin precisa carregar o próprio peso nesta batalha.
+55	自軍名称EN		Jogador
+55	敵軍名称EN		Inimigo
+55	勝利条件１EN		Todos os inimigos são derrotados.⏎
+55	敗北条件１EN		Ledin é derrotado.⏎
+55	勝利条件２EN		Nenhum
+55	敗北条件２EN		Nenhum
+56	シナリタイトルEN		Antigos Amigos
+56	フラグ名Ａ　EN		Tornar Jessica aliada
+56	シナリオ概要EN		Ledin ficou triste e enfurecido ao ver pessoas que queriam matar aqueles cujo único crime era ser amigo de demônios. Foi então que Ledin jurou lutar ao lado de Boser， ⏎tornando-se comandante do exército das trevas. ⏎Logo ele descobre， ⏎durante a batalha， ⏎que seu inimigo é o exército aliado de Baldea e Dalsis. ⏎Entre eles estão seus antigos amigos e rivais， ⏎unidos contra ele.
+56	敵勢力情報EN		Esta batalha exige que você maximize o uso de magias.⏎A história se ramifica aqui， dependendo de você derrotar ou não Jessica.
+56	自軍名称EN		Jogador
+56	敵軍名称EN		Inimigo
+56	勝利条件１EN		Todos os inimigos são derrotados.⏎
+56	敗北条件１EN		Ledin é derrotado.⏎
+56	勝利条件２EN		Nenhum
+56	敗北条件２EN		Nenhum
+57	シナリタイトルEN		Batalha na Caverna
+57	シナリオ概要EN		As forças de Ledin conseguiram vencer o exército aliado， mas ele não teve escolha senão recorrer à magia para forçar seus antigos aliados a voltarem ao seu lado. ⏎Porém， ⏎seus inimigos descobrem a caverna secreta que liga Velzeria ao resto do mundo. Se Ledin não a assegurar， ⏎Velzeria estará em perigo. ⏎Sob as ordens de Boser， ⏎Ledin vai selar a caverna.
+57	敵勢力情報EN		Cada vez que um inimigo escapar， ele chamará reforços.⏎Impeça o máximo de fugas possível.
+57	自軍名称EN		Jogador
+57	敵軍名称EN		Inimigo
+57	勝利条件１EN		Todos os inimigos são derrotados.⏎
+57	敗北条件１EN		Ledin é derrotado.⏎
+57	勝利条件２EN		Nenhum
+57	敗北条件２EN		Nenhum
+58	シナリタイトルEN		Anti-Invasão
+58	シナリオ概要EN		A caverna foi selada， e o próximo movimento do exército aliado já foi colocado em ação. ⏎Para impedir que invasões em larga escala se aproximem de Velzeria e de seu povo，⏎Ledin vai interceptar as forças de Baldea， ⏎enquanto Boser enfrenta as forças de Dalsis.⏎
+58	敵勢力情報EN		Esta batalha não deve ser um grande desafio.⏎É um bom lugar para subir de nível suas unidades mais fracas.
+58	自軍名称EN		Jogador
+58	敵軍名称EN		Inimigo
+58	勝利条件１EN		Todos os inimigos são derrotados.⏎
+58	敗北条件１EN		Ledin é derrotado.⏎
+58	勝利条件２EN		Nenhum
+58	敗北条件２EN		Nenhum
+59	シナリタイトルEN		Assassinato
+59	シナリオ概要EN		Ledin agora segue um caminho que seus antigos amigos não conseguem compreender — um ideal com o qual ele e Boser concordam. Em segredo， ⏎a verdadeira intenção do exército aliado era assassinar Boser， ⏎usando a invasão como distração. ⏎Reconhecendo o perigo， ⏎Ledin corre para salvar Boser， ⏎mas seu destino é incerto.
+59	敵勢力情報EN		Esta batalha não deve ser um grande desafio.⏎É um bom lugar para subir de nível suas unidades mais fracas.
+59	自軍名称EN		Jogador
+59	敵軍名称EN		Inimigo
+59	勝利条件１EN		Todos os inimigos são derrotados.⏎
+59	敗北条件１EN		Ledin é derrotado.⏎
+59	勝利条件２EN		Nenhum
+59	敗北条件２EN		Nenhum
+60	シナリタイトルEN		Eu sou Boser
+60	シナリオ概要EN		Boser foi assassinado， e Ledin herdou sua máscara e seus ideais， ⏎tornando-se o novo Boser. ⏎O exército aliado está diante dele， buscando destruir o exército das trevas e Velzeria. ⏎Como Príncipe das Trevas， ⏎Ledin conduz os demônios na luta final pela sobrevivência.
+60	敵勢力情報EN		Reforce suas tropas com magias de apoio.⏎Explore as fraquezas dos inimigos com magias ofensivas.
+60	自軍名称EN		Jogador
+60	敵軍名称EN		Inimigo
+60	勝利条件１EN		Todos os inimigos são derrotados.⏎
+60	敗北条件１EN		Ledin é derrotado.⏎
+60	勝利条件２EN		Nenhum
+60	敗北条件２EN		Nenhum
+61	シナリタイトルEN		Batalha na Caverna
+61	シナリオ概要EN		As forças de Ledin conseguiram vencer o exército aliado， mas ele não teve escolha senão recorrer à magia para forçar seus antigos aliados a voltarem ao seu lado. ⏎Porém， ⏎seus inimigos descobrem a caverna secreta que liga Velzeria ao resto do mundo. Se Ledin não a assegurar， ⏎Velzeria estará em perigo. ⏎Sob as ordens de Boser， ⏎Ledin vai selar a caverna.
+61	敵勢力情報EN		Cada vez que um inimigo escapar， ele chamará reforços.⏎Impeça o máximo de fugas possível.
+61	自軍名称EN		Jogador
+61	敵軍名称EN		Inimigo
+61	勝利条件１EN		Todos os inimigos são derrotados.⏎
+61	敗北条件１EN		Ledin é derrotado.⏎
+61	勝利条件２EN		Nenhum
+61	敗北条件２EN		Nenhum
+62	シナリタイトルEN		Anti-Invasão
+62	シナリオ概要EN		A caverna foi selada， e o próximo movimento do exército aliado já foi colocado em ação. ⏎Para impedir que invasões em larga escala se aproximem de Velzeria e de seu povo， ⏎Ledin vai interceptar as forças de Baldea， ⏎enquanto Boser enfrenta as forças de Dalsis.⏎
+62	敵勢力情報EN		Esta batalha não deve ser um grande desafio.⏎É um bom lugar para subir de nível suas unidades mais fracas.
+62	自軍名称EN		Jogador
+62	敵軍名称EN		Inimigo
+62	勝利条件１EN		Todos os inimigos são derrotados.⏎
+62	敗北条件１EN		Ledin é derrotado.⏎
+62	勝利条件２EN		Nenhum
+62	敗北条件２EN		Nenhum
+63	シナリタイトルEN		Assassinato
+63	シナリオ概要EN		Ledin agora segue um caminho que seus antigos amigos não conseguem compreender — um ideal com o qual ele e Boser concordam. Em segredo， ⏎a verdadeira intenção do exército aliado era assassinar Boser， ⏎usando a invasão como distração. ⏎Reconhecendo o perigo， ⏎Ledin corre para salvar Boser， ⏎mas seu destino é incerto.
+63	敵勢力情報EN		Esta batalha não deve ser um grande desafio.⏎É um bom lugar para subir de nível suas unidades mais fracas.
+63	自軍名称EN		Jogador
+63	敵軍名称EN		Inimigo
+63	勝利条件１EN		Todos os inimigos são derrotados.⏎
+63	敗北条件１EN		Ledin é derrotado.⏎
+63	勝利条件２EN		Nenhum
+63	敗北条件２EN		Nenhum
+64	シナリタイトルEN		Eu sou Boser
+64	シナリオ概要EN		Boser foi assassinado， e Ledin herdou sua máscara e seus ideais， ⏎tornando-se o novo Boser. ⏎O exército aliado está diante dele， buscando destruir o exército das trevas e Velzeria. ⏎Como Príncipe das Trevas， ⏎Ledin conduz os demônios na luta final pela sobrevivência.
+64	敵勢力情報EN		Reforce suas tropas com magias de apoio.⏎Explore as fraquezas dos inimigos com magias ofensivas.
+64	自軍名称EN		Jogador
+64	敵軍名称EN		Inimigo
+64	勝利条件１EN		Todos os inimigos são derrotados.⏎
+64	敗北条件１EN		Ledin é derrotado.⏎
+64	勝利条件２EN		Nenhum
+64	敗北条件２EN		Nenhum
+65	シナリタイトルEN		Não usado 58
+65	シナリオ概要EN		Resumo: Cenário 58
+65	敵勢力情報EN		Para depuração 58
+65	自軍名称EN		Jogador
+65	敵軍名称EN		Inimigo
+65	勝利条件１EN		Todos os inimigos são derrotados.⏎Ledin alcança Narm.⏎
+65	敗北条件１EN		Ledin é derrotado.⏎Narm é derrotada.⏎
+65	勝利条件２EN		Nenhum
+65	敗北条件２EN		Nenhum
+66	シナリタイトルEN		Não usado 59
+66	シナリオ概要EN		Resumo: Cenário 59
+66	敵勢力情報EN		Para depuração 59
+66	自軍名称EN		Jogador
+66	敵軍名称EN		Inimigo
+66	勝利条件１EN		Todos os inimigos são derrotados.⏎Ledin alcança Narm.⏎
+66	敗北条件１EN		Ledin é derrotado.⏎Narm é derrotada.⏎
+66	勝利条件２EN		Nenhum
+66	敗北条件２EN		Nenhum
+67	シナリタイトルEN		Fuga do Castelo
+67	シナリオ概要EN		Dizem que a lendária lâmina， Langrisser， concede⏎poder ilimitado a quem a empunha. O Kaiser Digos⏎do Império Dalsis se aproxima do Castelo Baldea，⏎onde a espada é guardada. Um poderoso⏎feiticeiro imperial， Sar Galious， usa sua magia para manchar⏎as muralhas do Castelo Baldea com o sangue de seu povo.
+67	敵勢力情報EN		O inimigo é composto por quatro esquadrões， vinte e quatro mercenários， em sua maioria infantaria.⏎Encontre-se com Narm e escape.
+67	自軍名称EN		Jogador
+67	敵軍名称EN		Inimigo
+67	勝利条件１EN		Todos os inimigos são derrotados.⏎Ledin alcança Narm.⏎
+67	敗北条件１EN		Ledin é derrotado.⏎Narm é derrotada.⏎
+67	勝利条件２EN		Nenhum
+67	敗北条件２EN		Nenhum
+68	シナリタイトルEN		0
+68	シナリオ概要EN		Resumo： Cenário de depuração
+68	敵勢力情報EN		Fictício
+68	自軍名称EN		Jovem Viajante
+68	敵軍名称EN		Império Rayguard， Cavaleiros do Dragão Azul
+68	勝利条件１EN		Todos os inimigos são derrotados.⏎
+68	敗北条件１EN		Elwin é derrotado.⏎
+68	勝利条件２EN		Nenhum
+68	敗北条件２EN		Nenhum
+69	シナリタイトルEN		Prólogo
+69	シナリオ概要EN		É uma era em que conflitos incessantes queimam por todo o⏎continente， sem fim à vista. Um jovem⏎viajante chamado Elwin está na estrada， acompanhado por seu amigo， um aprendiz de mago chamado Hein， que ele⏎conheceu em suas viagens. Após atravessarem uma pequena cidade em⏎Salrath， Hein sugere que fiquem numa hospedaria ali， pois é o vilarejo onde ele cresceu. Hein comenta que⏎lá é tão pacífico que quase se esquece da guerra.⏎Mas esse devaneio logo é interrompido pelo temível⏎Império Rayguard， que procura uma garota chamada Liana. Elwin e Hein correm até onde ela⏎mora， na periferia da cidade， para salvá-la.
+69	敵勢力情報EN		Os Cavaleiros do Dragão Azul， liderados por Leon e Laird， são extremamente poderosos.⏎Evite enfrentá-los diretamente e ataque Baldo em vez disso.
+69	自軍名称EN		Jogador
+69	敵軍名称EN		Inimigo
+69	勝利条件１EN		Todos os inimigos são derrotados.⏎Baldo é derrotado.⏎
+69	敗北条件１EN		Elwin é derrotado.⏎Baldo escapa.⏎
+69	勝利条件２EN		Nenhum
+69	敗北条件２EN		Nenhum
+70	シナリタイトルEN		Partida
+70	フラグ名Ａ　EN		Fugir sem derrotar Laird
+70	シナリオ概要EN		Depois de salvar Liana das garras do império， Elwin⏎e Hein seguem para a mansão do Duque de Salrath，⏎Loren， que lhes oferece apoio. No entanto，⏎devido aos recursos limitados de Salrath， ele não pode⏎garantir a segurança de Liana. Para impedir que o império⏎a capture no futuro， decidem levar⏎Liana， a Sacerdotisa da Luz， ao Templo da⏎Luz em Estol. Pela manhã， partem.
+70	敵勢力情報EN		Tente fugir com Liana sem enfrentar diretamente o esquadrão de Laird.⏎Esteja preparado para uma emboscada. Aproveite ao máximo seus feitiços.
+70	自軍名称EN		Jogador
+70	敵軍名称EN		Inimigo
+70	勝利条件１EN		Todos os inimigos são derrotados.⏎Liana escapa em segurança.⏎
+70	敗北条件１EN		Elwin é derrotado.⏎Liana é derrotada.⏎
+70	勝利条件２EN		Nenhum
+70	敗北条件２EN		Nenhum
+71	シナリタイトルEN		Templo da Luz
+71	シナリオ概要EN		Mal conseguindo escapar da perseguição dos Cavaleiros do Dragão Azul，⏎as forças de Elwin chegaram ao Templo da Luz⏎em Estol， famoso por seus monges guerreiros. O grupo⏎passa a noite ali e， na manhã seguinte， pede ao sumo⏎sacerdote que acolha Liana para protegê-la de perigos.⏎Antes que cheguem a um acordo， Zolm e⏎o Exército do Dragão Flamejante， além de Morgan e os Feiticeiros do Dragão Negro， atacam o mosteiro...
+71	敵勢力情報EN		Zolm e Morgan começam a batalha em meio a uma disputa.⏎Aproveite isso e encerre a batalha rapidamente.⏎Use Cherie e Rohga ao máximo.
+71	自軍名称EN		Jogador
+71	敵軍名称EN		Inimigo
+71	勝利条件１EN		Todos os inimigos são derrotados.⏎
+71	敗北条件１EN		Elwin ou Liana são derrotados.⏎Os sacerdotes são derrotados.⏎
+71	勝利条件２EN		Nenhum
+71	敗北条件２EN		Nenhum
+72	シナリタイトルEN		Ataque a Kalxath
+72	フラグ名Ａ　EN		Morgan escapa
+72	シナリオ概要EN		O Templo da Luz sofreu mais danos do que as forças de Elwin⏎previam， e perceberam que não era um lugar adequado para manter Liana segura， caso o império lançasse⏎outro ataque. Cherie， uma garota de Kalxath que os ajudou⏎a repelir o império， sugeriu que buscassem refúgio em seu reino， um dos poucos capazes de⏎resistir aos ataques do império. Ao se aproximarem do Castelo de Kalxath， descobrem que ele já está sob cerco do⏎Exército do Dragão Flamejante. Por mais poderoso que seja， Vargas e seus guerreiros de elite⏎vão corroendo rapidamente as defesas do castelo. O tempo é essencial， e Elwin entra na luta.
+72	敵勢力情報EN		Além dos outros mercenários， Zolm e Morgan se aproximam por trás.⏎Encontre toda vantagem que puder aproveitar.
+72	自軍名称EN		Jogador
+72	敵軍名称EN		Inimigo
+72	勝利条件１EN		Todos os inimigos são derrotados.⏎
+72	敗北条件１EN		Elwin é derrotado.⏎Todas as unidades neutras são derrotadas.⏎
+72	勝利条件２EN		Nenhum
+72	敗北条件２EN		Nenhum
+73	シナリタイトルEN		Entre as Chamas
+73	フラグ名Ａ　EN		Não derrote Zolm
+73	シナリオ概要EN		As forças de Elwin deixam Kalxath para visitar Jessica， a própria Grande Sábia， que sabe tudo o que há para saber⏎sobre o Bastão Sombrio. Dizem que ela vive há centenas de anos. Agora， pesquisa magia na⏎floresta às margens do Rio Rall. Mas， assim que Elwin e seus amigos⏎desembarcam， problemas os aguardam. Enquanto isso， o general dos Feiticeiros do Dragão Negro， Egbert， arquiteta um plano para⏎pôr as mãos no Bastão Sombrio antes de qualquer outro.
+73	敵勢力情報EN		Quem for pego pelo fogo， amigo ou inimigo， será forçado a recuar.⏎Evite as chamas e os comandantes inimigos enquanto mira em Camilla.
+73	自軍名称EN		Jogador
+73	敵軍名称EN		Inimigo
+73	勝利条件１EN		Camilla é derrotada.⏎
+73	敗北条件１EN		Elwin é derrotado.⏎Jessica é derrotada.⏎
+73	勝利条件２EN		Nenhum
+73	敗北条件２EN		Nenhum
+74	シナリタイトルEN		Terra Sagrada
+74	シナリオ概要EN		Acredita-se que o Bastão Sombrio esteja escondido em um templo da⏎Terra Sagrada de Reitel， em uma floresta no topo de uma montanha.⏎Ao chegar ao templo， não há sinal de presença humana，⏎nem mesmo de Egbert， que se supunha ter chegado antes deles. Agora， os antigos guardiões que vigiam⏎o Bastão Sombrio se erguem contra os intrusos do templo...
+74	敵勢力情報EN		A vitória está no uso de ataques físicos e mágicos.⏎Além disso， parece haver uma estátua incomum com uma alavanca suspeita...
+74	自軍名称EN		Jogador
+74	敵軍名称EN		Inimigo
+74	勝利条件１EN		Todos os inimigos são derrotados.⏎
+74	敗北条件１EN		Elwin é derrotado.⏎
+74	勝利条件２EN		Nenhum
+74	敗北条件２EN		Nenhum
+75	シナリタイトルEN		Garota Demônio
+75	フラグ名Ａ　EN		Recusar a proposta de Leon
+75	フラグ名Ｂ　EN		Aceitar a proposta de Leon
+75	フラグ名Ｃ　EN		Convencer Sonya (1ª vez)
+75	シナリオ概要EN		Assim que o Bastão Sombrio estava ao alcance de Elwin， Egbert⏎o arrebatou para si e desapareceu. Jessica deixou⏎o grupo de Elwin para formar uma aliança anti-imperial. Com o⏎bastão em mãos， o império poderia ganhar ânimo⏎em sua agressão contra as nações rebeldes. Enquanto procuravam⏎Langrisser， o grupo de Elwin encontra um vilarejo que⏎está sendo atacado por demônios. Eles correm para ajudar.
+75	敵勢力情報EN		Se Rohga alcançar Sonya sem atacar， ela pode ser convencida a recuar.⏎A história se ramifica aqui， dependendo de você fazer isso ou não.
+75	自軍名称EN		Jogador
+75	敵軍名称EN		Inimigo
+75	勝利条件１EN		Todos os inimigos são derrotados.⏎
+75	敗北条件１EN		Elwin é derrotado.⏎Todos os aldeões são derrotados.⏎
+75	勝利条件２EN		Nenhum
+75	敗北条件２EN		Nenhum
+76	シナリタイトルEN		Ponte no Céu
+76	シナリオ概要EN		Embora tivesse， por um momento， um inimigo em comum com⏎os Cavaleiros do Dragão Azul de Leon， do Império Rayguard， Elwin decidiu⏎lutar contra o império. Ao ir buscar Langrisser， eles⏎são confrontados pelo exército imperial numa ponte sobre⏎um vale profundo. Kramer tenta destruir a ponte para⏎deter as forças de Elwin de imediato. Sem a ponte，⏎perderão um tempo considerável. Eles precisam⏎forçar a passagem pela ponte.
+76	敵勢力情報EN		Mire nos comandantes antes dos mercenários.⏎Além disso， parece haver uma caverna que leva a... algum lugar...
+76	自軍名称EN		Jogador
+76	敵軍名称EN		Inimigo
+76	勝利条件１EN		Kramer é derrotado.⏎
+76	敗北条件１EN		Elwin é derrotado.⏎12 turnos se passaram.⏎
+76	勝利条件２EN		Nenhum
+76	敗北条件２EN		Nenhum
+77	シナリタイトルEN		A Resistência do Veterano
+77	シナリオ概要EN		Depois de derrotar Kramer e a Marinha do Dragão de Gelo，⏎as forças de Elwin atravessam a ponte. Ao chegarem à guarnição do outro lado， encontram a implacável General Imelda， da Marinha do Dragão de Gelo do Império Rayguard， disposta a reduzi-la a pó. Felizmente， um veterano espadachim chamado Aaron defende a guarnição， mas os civis inocentes lá dentro continuam em perigo. Elwin precisa deter a Marinha do Dragão de Gelo antes que eles se firam.
+77	敵勢力情報EN		A ponte do norte é estreita demais， então use a ponte do sul.⏎Vá rápido para proteger os aldeões.
+77	自軍名称EN		Jogador
+77	敵軍名称EN		Inimigo
+77	勝利条件１EN		Imelda é derrotada.⏎
+77	敗北条件１EN		Elwin é derrotado.⏎Todos os aldeões são derrotados.⏎
+77	勝利条件２EN		Nenhum
+77	敗北条件２EN		Nenhum
+78	シナリタイトルEN		O General Besta
+78	フラグ名Ａ　EN		Acabar com a guerra é o mais importante.
+78	フラグ名Ｂ　EN		A compaixão é o mais importante.
+78	シナリオ概要EN		Ao se aproximarem do Castelo de Baldea， onde Langrisser⏎é guardada， deparam-se com uma guarnição desconhecida que nunca tinham visto antes. Decidindo que contorná-la causaria um atraso excessivo， resolvem atacar a⏎guarnição， onde o General Vargas， do Exército do Dragão Flamejante， os aguarda.
+78	敵勢力情報EN		Contrate mercenários. Se entrar na guarnição， reforços virão.⏎Evite ser cercado.
+78	自軍名称EN		Jogador
+78	敵軍名称EN		Inimigo
+78	勝利条件１EN		Todos os inimigos são derrotados.⏎
+78	敗北条件１EN		Elwin é derrotado.⏎
+78	勝利条件２EN		Vargas é derrotado.⏎
+78	敗北条件２EN		Elwin é derrotado.⏎
+79	シナリタイトルEN		A Espada Sagrada
+79	フラグ名Ａ　EN		Obter Langrisser após cumprir certas condições
+79	シナリオ概要EN		O antigo castelo espiava por entre a densa⏎floresta. Apesar de ter centenas de anos， suas paredes brancas como pérola brilhavam intensamente ao sol. Baldea⏎era o lendário lar da família real que guardava a Espada Sagrada， Langrisser. Diz-se que ela repousa⏎sobre um altar nas profundezas das muralhas do Castelo de Baldea.⏎Enquanto as forças de Elwin chegam， outra pessoa também procura por ela: Laird， capitão dos Cavaleiros do Dragão Azul.⏎Palco de uma grande guerra no passado， outro conflito pelo⏎Langrisser está prestes a se desenrolar.
+79	敵勢力情報EN		Em vez de lutar diretamente， use unidades com alta mobilidade.⏎Apenas certos personagens são capazes de empunhar Langrisser.
+79	自軍名称EN		Jogador
+79	敵軍名称EN		Inimigo
+79	勝利条件１EN		Todos os inimigos são derrotados.⏎Você recupera Langrisser.⏎
+79	敗北条件１EN		Elwin é derrotado.⏎
+79	勝利条件２EN		Todos os inimigos são derrotados.⏎Você recupera Langrisser.⏎
+79	敗北条件２EN		Elwin é derrotado.⏎Leon pega Langrisser.⏎
+80	シナリタイトルEN		Cavaleiros Inabaláveis
+80	シナリオ概要EN		Elwin obtém Langrisser， e suas forças ganham um⏎grande impulso de moral. Seguem marchando em direção aos portões do Castelo Rayguard. Ao chegarem， a nova aliança de Jessica já está sitiando o⏎castelo. Com as forças inimigas defendendo contra ataques vindos de duas direções， Elwin aproveita a oportunidade para atacar.⏎Se conseguirem romper os portões， chegarão facilmente à sala do trono. Isso， se antes conseguirem vencer⏎o General Leon e seus Cavaleiros do Dragão Azul...
+80	敵勢力情報EN		São poucos inimigos， mas cada um é formidável.⏎Enfrente-os um a um. Use feitiços de apoio em seus atacantes.
+80	自軍名称EN		Jogador
+80	敵軍名称EN		Inimigo
+80	勝利条件１EN		Leon é derrotado.⏎
+80	敗北条件１EN		Elwin é derrotado.⏎
+80	勝利条件２EN		Nenhum
+80	敗北条件２EN		Nenhum
+81	シナリタイトルEN		Kaiser do Império Rayguard
+81	フラグ名Ａ　EN		Derrotar Boser
+81	フラグ名Ｂ　EN		Derrotar Bernhardt
+81	シナリオ概要EN		Após triunfar sobre os Cavaleiros do Dragão Azul de Leon，⏎as forças de Elwin invadem o Castelo Rayguard e seguem para a sala do trono. Ali， enfrentam o homem sentado no trono. Exibindo a compostura de um governante estoico， a força de um minotauro e o carisma de um tirano， o Kaiser Bernhardt ergueu o Império Rayguard em apenas uma geração. A batalha contra o Kaiser⏎e seu misterioso parceiro de preto está começando.
+81	敵勢力情報EN		A história se ramifica aqui， dependendo de você derrotar Boser ou Bernhardt.⏎Use magia para lidar com os arqueiros inimigos.
+81	自軍名称EN		Jogador
+81	敵軍名称EN		Inimigo
+81	勝利条件１EN		Bernhardt ou Boser são derrotados.⏎
+81	敗北条件１EN		Elwin é derrotado.⏎
+81	勝利条件２EN		Nenhum
+81	敗北条件２EN		Nenhum
+82	シナリタイトルEN		No Porto
+82	シナリオ概要EN		Depois de derrotar o Príncipe das Trevas Boser， Elwin e seus companheiros perseguem Bernhardt até Velzeria. Para isso， vão ao porto， na esperança de que viajar por mar seja mais rápido do que por terra. Porém， por coincidência， encontram a General Imelda， da Marinha do Dragão de Gelo， que se apressava para embarcar em seu próprio navio， presumivelmente também rumo a Velzeria. Sabendo que seria mais rápido usar o dela， o grupo de Elwin pega em armas para tomar o navio de Imelda para si.
+82	敵勢力情報EN		Comande unidades de mobilidade limitada para cercar o navio.⏎Comande unidades de maior mobilidade para abordar o navio diretamente.⏎Eles vão escapar se você demorar， então termine a batalha rapidamente.
+82	自軍名称EN		Jogador
+82	敵軍名称EN		Inimigo
+82	勝利条件１EN		Imelda é derrotada.⏎
+82	敗北条件１EN		Elwin é derrotado.⏎15 turnos se passaram.⏎
+82	勝利条件２EN		Nenhum
+82	敗北条件２EN		Nenhum
+83	シナリタイトルEN		Marionete
+83	シナリオ概要EN		A Terra Proibida， Velzeria...⏎Séculos atrás， os Descendentes da Luz derrotaram Boser nestas montanhas. Esta terra， onde se diz que o Caos está selado， fervilha de um mal agourento. Elwin e seus companheiros veem a terra surgir no horizonte e se preparam para desembarcar. Na praia， à espera deles， uma garota acompanhada de uma horda de monstros pretende detê-los.
+83	敵勢力情報EN		Cuide de como gasta seus turnos. Desembarque e derrote o inimigo.⏎Reforços surgirão por terra e por mar.⏎Deixe as forças navais com Lester， ou atraia-as para a terra.
+83	自軍名称EN		Jogador
+83	敵軍名称EN		Inimigo
+83	勝利条件１EN		Todos os inimigos são derrotados.⏎
+83	敗北条件１EN		Elwin é derrotado.⏎12 turnos se passaram.⏎
+83	勝利条件２EN		Nenhum
+83	敗北条件２EN		Nenhum
+84	シナリタイトルEN		Trevas Liberadas
+84	シナリオ概要EN		Nos salões cavernosos e iluminados por tochas da Velzeria subterrânea， um altar repousa no canto mais distante. Como se envolto por um poder de outro mundo， Egbert recita， em voz baixa e bem articulada， um encantamento numa língua antiga. A espada negra diante dele pulsa uma onda de energia sombria em resposta às suas palavras， e o chão treme ao redor. O selo da Espada Amaldiçoada finalmente foi rompido.
+84	敵勢力情報EN		Os magos inimigos estão acompanhados de arqueiros， criando uma situação difícil.⏎Se você não os derrotar rapidamente， seus aliados serão aniquilados.
+84	自軍名称EN		Jogador
+84	敵軍名称EN		Inimigo
+84	勝利条件１EN		Todos os inimigos são derrotados.⏎
+84	敗北条件１EN		Elwin é derrotado.⏎
+84	勝利条件２EN		Nenhum
+84	敗北条件２EN		Nenhum
+85	シナリタイトルEN		A Chave do Selo
+85	シナリオ概要EN		Em posse de Egbert， dos Feiticeiros do Dragão Negro， o selo de Alhazard finalmente foi rompido， e os poderes completos das trevas lhe foram restaurados. Como se as coisas não pudessem piorar para Elwin， a Espada Amaldiçoada foi entregue ao Kaiser Bernhardt， concedendo ao império um poder insondável. No entanto， Liana e Lana， que acabaram de ser libertas do feitiço de Boser， afirmaram que o poder de Langrisser ainda estava incompleto， e que era o único poder capaz de rivalizar com o de Alhazard.⏎Para desbloquear todo o potencial de Langrisser， Elwin e seus companheiros vão às ruínas de Elrad， onde o Bastão da Luz era guardado.
+85	敵勢力情報EN		Se o Bastão da Luz for roubado， recupere-o derrotando o inimigo que o roubou.⏎Você pode esperar que um inimigo o pegue e depois roubá-lo dele.⏎Assim， evita ter que correr para reclamar o bastão por conta própria.
+85	自軍名称EN		Jogador
+85	敵軍名称EN		Inimigo
+85	勝利条件１EN		Todos os inimigos são derrotados.⏎
+85	敗北条件１EN		Elwin é derrotado.⏎
+85	勝利条件２EN		Todos os inimigos são derrotados.⏎
+85	敗北条件２EN		Elwin é derrotado.⏎Os inimigos escapam com o Bastão da Luz.⏎
+86	シナリタイトルEN		Vingança
+86	フラグ名Ａ　EN		Seguir Sonya
+86	フラグ名Ｂ　EN		Ir a Velzeria
+86	シナリオ概要EN		Depois que o grupo de Elwin obteve o Bastão da Luz， a chave para despertar o poder adormecido em Langrisser， iniciam imediatamente o ritual de selagem. Com ele， teriam um poder igual ao da Espada Amaldiçoada， já libertada. Quando estavam prestes a partir para Velzeria， Sonya surge diante deles. Tendo perdido Alhazard， o Príncipe das Trevas Boser e até seu irmão， uma raiva implacável queima dentro dela. Com uma horda de monstros ao seu lado， ela estava pronta para exigir vingança.
+86	敵勢力情報EN		Ao atingir certo ponto da batalha， reforços inimigos vão surgir， mas também vão lutar entre si.⏎A história se ramifica aqui， dependendo da escolha que você fizer após a batalha.
+86	自軍名称EN		Jogador
+86	敵軍名称EN		Inimigo
+86	勝利条件１EN		Sonya é derrotada.⏎
+86	敗北条件１EN		Elwin é derrotado.⏎
+86	勝利条件２EN		Nenhum
+86	敗北条件２EN		Nenhum
+87	シナリタイトルEN		O General Azul
+87	シナリオ概要EN		Castelo de Velzeria， uma fortaleza amaldiçoada e lar do mal...⏎Com Alhazard em mãos， Bernhardt aguarda Elwin nas profundezas mais sombrias do castelo. O General Leon， dos Cavaleiros do Dragão Azul， e Egbert， dos Feiticeiros do Dragão Negro， montam guarda do lado de fora. Com Egbert estava Jessica， que havia sido capturada. Ambos os lados pretendem fazer sua última resistência， sem concessões. Uma tempestade se formava.
+87	敵勢力情報EN		Haverá muitas unidades montadas. Contrate mercenários eficientes contra cavalaria.⏎Elimine os magos inimigos o mais rápido possível， antes de acabar⏎com o resto dos inimigos com feitiços de apoio.
+87	自軍名称EN		Jogador
+87	敵軍名称EN		Inimigo
+87	勝利条件１EN		Todos os inimigos são derrotados.⏎
+87	敗北条件１EN		Elwin é derrotado.⏎
+87	勝利条件２EN		Nenhum
+87	敗北条件２EN		Nenhum
+88	シナリタイトルEN		Duas Espadas
+88	シナリオ概要EN		Depois de derrotar Leon em combate， Elwin e seus amigos invadem com sucesso o Castelo de Velzeria， avançando por corredores sinistros até a sala do trono.⏎Cada parede e pilar pulsava e latejava com uma malignidade repugnante. No lugar de Boser， o antigo governante de Velzeria， Bernhardt se postou diante de Elwin， comandando um exército de demônios e empunhando a Espada Amaldiçoada Alhazard. As duas lendárias espadas se encontram e estão prestes a se chocar mais uma vez em um combate predestinado.
+88	敵勢力情報EN		Você será cercado pelos quatro lados desde o início da batalha.⏎Tente reduzir as forças inimigas eliminando-as uma a uma.⏎Depois， ataque Bernhardt usando feitiços de apoio em seus atacantes.
+88	自軍名称EN		Jogador
+88	敵軍名称EN		Inimigo
+88	勝利条件１EN		Bernhardt é derrotado.⏎
+88	敗北条件１EN		Elwin é derrotado.⏎
+88	勝利条件２EN		Nenhum
+88	敗北条件２EN		Nenhum
+89	シナリタイトルEN		Transcender a História
+89	シナリオ概要EN		Bernhardt， antigo inimigo dos Descendentes da Luz，⏎encontrou um fim valoroso para pôr um ponto final na guerra que ele mesmo havia provocado. Quando Elwin e seus companheiros podiam finalmente respirar aliviados， a miasma maligna que impregnava o Castelo de Velzeria se adensou， pois uma garota deu início a um ritual no templo subterrâneo de Velzeria， numa tentativa de trazer à existência um ser aterrorizante...
+89	敵勢力情報EN		Use ataques físicos contra inimigos fortes contra magia.⏎Use magia contra inimigos fortes contra ataques físicos.⏎Os reforços inimigos são formidáveis， então mantenha suas defesas altas.
+89	自軍名称EN		Jogador
+89	敵軍名称EN		Inimigo
+89	勝利条件１EN		Todos os inimigos são derrotados.⏎
+89	敗北条件１EN		Elwin é derrotado.⏎
+89	勝利条件２EN		Caos é derrotado.⏎
+89	敗北条件２EN		Elwin é derrotado.⏎
+90	シナリタイトルEN		Desejo de Destruição
+90	シナリオ概要EN		Sonya， meio demônio e meio humana， nutria um rancor incorrigível contra os humanos. Para compensar a própria falta de força， ela tenta invocar o deus Caos.⏎Se Caos aparecesse， toda a ordem do mundo seria aniquilada， e Elwin não teria mais poder para deter o império. Sonya precisava ser detida. Elwin e seus companheiros decidem perseguir Sonya em vez do império， acreditando que Caos era a ameaça mais imediata.⏎Por fim， Sonya foi encurralada no templo subterrâneo da Terra Proibida de Velzeria.
+90	敵勢力情報EN		Embora o inimigo esteja ao alcance， um ataque frontal seria insensato.⏎Use balistas para causar dano à distância enquanto reagrupa suas forças.⏎Quando fizer isso， avance suas linhas de frente rumo à vitória.
+90	自軍名称EN		Jogador
+90	敵軍名称EN		Inimigo
+90	勝利条件１EN		Sonya é derrotada.⏎
+90	敗北条件１EN		Elwin é derrotado.⏎
+90	勝利条件２EN		Nenhum
+90	敗北条件２EN		Nenhum
+91	シナリタイトルEN		O General Azul
+91	シナリオ概要EN		Castelo de Velzeria， uma fortaleza amaldiçoada e lar do mal...⏎Com Alhazard em mãos， Bernhardt aguarda Elwin nas profundezas mais sombrias do castelo. O General Leon， dos Cavaleiros do Dragão Azul， e Egbert， dos Feiticeiros do Dragão Negro， montam guarda do lado de fora. Com Egbert estava Jessica， que havia sido capturada. Ambos os lados pretendem fazer sua última resistência， sem concessões. Uma tempestade se formava.
+91	敵勢力情報EN		Haverá muitas unidades montadas. Contrate mercenários eficientes contra cavalaria.⏎Elimine os magos inimigos o mais rápido possível， antes de acabar⏎com o resto dos inimigos com feitiços de apoio.
+91	自軍名称EN		Jogador
+91	敵軍名称EN		Inimigo
+91	勝利条件１EN		Todos os inimigos são derrotados.⏎
+91	敗北条件１EN		Elwin é derrotado.⏎
+91	勝利条件２EN		Nenhum
+91	敗北条件２EN		Nenhum
+92	シナリタイトルEN		O Final do Legado
+92	シナリオ概要EN		Depois de derrotar Leon em combate， Elwin e seus amigos invadem com sucesso o Castelo de Velzeria， avançando por corredores sinistros até a sala do trono.⏎Cada parede e pilar pulsava e latejava com uma malignidade repugnante. No lugar de Boser， o antigo governante de Velzeria， Bernhardt se postou diante de Elwin， comandando um exército de demônios e empunhando a Espada Amaldiçoada Alhazard. As duas lendárias espadas se encontram e estão prestes a se chocar mais uma vez em um combate predestinado.
+92	敵勢力情報EN		Elimine os magos inimigos o mais rápido possível.⏎Depois， lance feitiços de apoio nos personagens que usam ataques físicos.
+92	自軍名称EN		Jogador
+92	敵軍名称EN		Inimigo
+92	勝利条件１EN		Bernhardt é derrotado.⏎
+92	敗北条件１EN		Elwin é derrotado.⏎
+92	勝利条件２EN		Nenhum
+92	敗北条件２EN		Nenhum
+93	シナリタイトルEN		No Porto
+93	フラグ名Ａ　EN		Vença após um número determinado de turnos
+93	シナリオ概要EN		O Kaiser Bernhardt， do Império Rayguard， caiu.⏎Mas o Príncipe das Trevas Boser， que manipulava Bernhardt nas sombras num plano para invocar o deus Caos， escapou para Velzeria. Elwin e seus companheiros correm rapidamente ao porto para persegui-lo.⏎Para retardar o avanço dos Descendentes da Luz， Boser convocou monstros para tomar os navios antes deles.
+93	敵勢力情報EN		Se você demorar demais， o inimigo vai escapar.⏎No entanto， você ainda sairá vitorioso.⏎Se não estiver confiante na vitória， pode deixá-los escapar.
+93	自軍名称EN		Jogador
+93	敵軍名称EN		Inimigo
+93	勝利条件１EN		O Senhor Vampiro é derrotado.⏎
+93	敗北条件１EN		Elwin é derrotado.⏎
+93	勝利条件２EN		Est， Ost e o Senhor Vampiro são derrotados.⏎
+93	敗北条件２EN		Elwin é derrotado.⏎
+94	シナリタイトルEN		A Rainha de Gelo
+94	シナリオ概要EN		Elwin e seus companheiros derrotaram os monstros e embarcam nos navios rumo a Velzeria. Seguir por mar lhes pouparia o tempo de que tanto precisavam. No entanto，⏎enquanto navegam， uma única embarcação se aproxima--é a General Imelda， da Marinha do Dragão de Gelo， que busca deter a viagem de Elwin a Velzeria.
+94	敵勢力情報EN		Sua mobilidade será muito limitada， e você enfrentará muitas unidades aéreas.⏎Para contrapô-las， contrate arqueiros. Não se apresse para abordar o navio inimigo.
+94	自軍名称EN		Jogador
+94	敵軍名称EN		Inimigo
+94	勝利条件１EN		Imelda é derrotada.⏎
+94	敗北条件１EN		Elwin é derrotado.⏎
+94	勝利条件２EN		Nenhum
+94	敗北条件２EN		Nenhum
+95	シナリタイトルEN		Marionete
+95	シナリオ概要EN		A Terra Proibida， Velzeria...⏎Séculos atrás， os Descendentes da Luz derrotaram Boser nestas montanhas. Esta terra， onde se diz que o Caos está selado， fervilha de um mal agourento. Elwin e seus companheiros veem a terra emergir⏎no horizonte e se preparam para desembarcar. Na praia， a Princesa das Trevas aguarda， seu julgamento obscurecido pelo feitiço de controle mental de Boser.
+95	敵勢力情報EN		Cuide de como gasta seus turnos. Desembarque e derrote o inimigo.⏎Reforços surgirão por terra e por mar.⏎Deixe as forças navais com Lester， ou atraia-as para a terra.
+95	自軍名称EN		Jogador
+95	敵軍名称EN		Inimigo
+95	勝利条件１EN		Todos os inimigos são derrotados.⏎
+95	敗北条件１EN		Elwin é derrotado.⏎12 turnos se passaram.⏎
+95	勝利条件２EN		Nenhum
+95	敗北条件２EN		Nenhum
+96	シナリタイトルEN		Chamas Congeladas
+96	シナリオ概要EN		Após fracassar em tomar um navio， Elwin e seus companheiros⏎seguem para Velzeria a pé， ao longo do rio. Se a sorte lhes sorrisse， haveria barcos no caminho para tomar emprestado. O tempo estava se esgotando， e Alhazard estava prestes a ser libertada.⏎A cada momento que passava， ficavam mais desesperados. Foi então que toparam com um vilarejo， de onde subia uma fumaça agourenta.
+96	敵勢力情報EN		Use unidades de alta mobilidade para derrotar rapidamente os inimigos que atacam os aldeões.⏎Depois， use feitiços de apoio em suas unidades para dar o golpe final.
+96	自軍名称EN		Jogador
+96	敵軍名称EN		Inimigo
+96	勝利条件１EN		Imelda é derrotada.⏎
+96	敗北条件１EN		Elwin é derrotado.⏎Todos os aldeões são derrotados.⏎
+96	勝利条件２EN		Nenhum
+96	敗北条件２EN		Nenhum
+97	シナリタイトルEN		Beco Sem Saída
+97	シナリオ概要EN		Elwin e seus companheiros， em barcos emprestados do vilarejo， navegam rumo a Velzeria， mas são atacados no mar. As numerosas tentativas de deter seu avanço exigiram mais tempo para libertar Alhazard.⏎Ainda havia tempo. Eles estão determinados a enfrentar os atacantes e seguir para Velzeria.
+97	敵勢力情報EN		A chave da vitória está no uso que você fizer de Lester， Cherie e Keith.⏎Apoie os três da melhor forma possível.
+97	自軍名称EN		Jogador
+97	敵軍名称EN		Inimigo
+97	勝利条件１EN		Todos os inimigos são derrotados.⏎
+97	敗北条件１EN		Elwin é derrotado.⏎
+97	勝利条件２EN		Nenhum
+97	敗北条件２EN		Nenhum
+98	シナリタイトルEN		Trevas Liberadas
+98	フラグ名Ａ　EN		Torne Lana uma aliada
+98	フラグ名Ｂ　EN		Torne Aaron um aliado
+98	シナリオ概要EN		Elwin e seus companheiros chegam ao Templo das Trevas para impedir que a Espada Amaldiçoada Alhazard seja libertada.⏎Uma estátua imponente do deus das trevas se ergue， ameaçadora， na sala sombria. Diante dela há um altar com a espada posicionada sobre ele. De cada lado do altar estão Liana e Lana.⏎À frente， o Boser encapuzado recita um encantamento para um feitiço. Este é o momento em que o selo de Alhazard seria rompido.
+98	敵勢力情報EN		Derrote rapidamente os magos e seus arqueiros. Após a vitória，⏎a história se ramifica dependendo de quem você escolher como aliado.
+98	自軍名称EN		Jogador
+98	敵軍名称EN		Inimigo
+98	勝利条件１EN		Todos os inimigos são derrotados.⏎
+98	敗北条件１EN		Elwin é derrotado.⏎Jessica é derrotada.⏎
+98	勝利条件２EN		Bernhardt é derrotado.⏎Jessica alcança Bernhardt.
+98	敗北条件２EN		Elwin é derrotado.⏎Jessica é derrotada.⏎
+99	シナリタイトルEN		A Chave do Selo
+99	シナリオ概要EN		Alhazard havia sido libertada. No entanto， naquele momento，⏎Bernhardt， que se acreditava morto， surgiu e a arrancou de Boser. Com Alhazard libertada em suas mãos， o império se tornaria imparável. Contudo， Liana e Lana， que acabaram de ser libertas do feitiço de Boser， afirmaram que o poder de Langrisser ainda estava incompleto， e que era o único poder capaz de rivalizar com o de Alhazard.⏎Para desbloquear todo o potencial de Langrisser， Elwin e seus companheiros vão às ruínas de Elrad， onde o Bastão da Luz era guardado.
+99	敵勢力情報EN		Se o Bastão da Luz for roubado， recupere-o derrotando o inimigo que o roubou.⏎Você pode esperar que um inimigo o pegue e depois roubá-lo dele.⏎Assim， evita ter que correr para reclamar o bastão por conta própria.
+99	自軍名称EN		Jogador
+99	敵軍名称EN		Inimigo
+99	勝利条件１EN		Todos os inimigos são derrotados.⏎
+99	敗北条件１EN		Elwin é derrotado.⏎
+99	勝利条件２EN		Todos os inimigos são derrotados.⏎
+99	敗北条件２EN		Elwin é derrotado.⏎Os inimigos escapam com o Bastão da Luz.⏎
+100	シナリタイトルEN		Vingança
+100	シナリオ概要EN		Depois que o grupo de Elwin obteve o Bastão da Luz， a chave para despertar o poder adormecido em Langrisser， iniciam imediatamente o ritual de selagem. Com ele， teriam um poder igual ao da Espada Amaldiçoada， já libertada. Quando estavam prestes a partir para Velzeria， Sonya surge diante deles. Tendo perdido Alhazard， o Príncipe das Trevas Boser e até seu irmão， uma raiva implacável queima dentro dela. Com uma horda de monstros ao seu lado， ela estava pronta para exigir vingança.
+100	敵勢力情報EN		Ao atingir certo ponto da batalha， reforços inimigos vão surgir， mas também lutarão entre si. Você pode deixá-los lutar，⏎ou derrotá-los quando estiverem enfraquecidos para ganhar EXP.
+100	自軍名称EN		Jogador
+100	敵軍名称EN		Inimigo
+100	勝利条件１EN		Sonya é derrotada.⏎
+100	敗北条件１EN		Elwin é derrotado.⏎
+100	勝利条件２EN		Nenhum
+100	敗北条件２EN		Nenhum
+101	シナリタイトルEN		A Chave do Selo
+101	シナリオ概要EN		Alhazard havia sido libertada. No entanto， naquele momento，⏎Bernhardt， que se acreditava morto， surgiu e a arrancou de Boser. Com Alhazard libertada em suas mãos， o império se tornaria imparável. Contudo， Liana e Lana， que acabaram de ser libertas do feitiço de Boser， afirmaram que o poder de Langrisser ainda estava incompleto， e que era o único poder capaz de rivalizar com o de Alhazard.⏎Para desbloquear todo o potencial de Langrisser， Elwin e seus companheiros vão às ruínas de Elrad， onde o Bastão da Luz era guardado.
+101	敵勢力情報EN		Se o Bastão da Luz for roubado， recupere-o derrotando o inimigo que o roubou.⏎Você pode esperar que um inimigo o pegue e depois roubá-lo dele.⏎Assim， evita ter que correr para reclamar o bastão por conta própria.
+101	自軍名称EN		Jogador
+101	敵軍名称EN		Inimigo
+101	勝利条件１EN		Todos os inimigos são derrotados.⏎
+101	敗北条件１EN		Elwin é derrotado.⏎
+101	勝利条件２EN		Todos os inimigos são derrotados.⏎
+101	敗北条件２EN		Elwin é derrotado.⏎Os inimigos escapam com o Bastão da Luz.⏎
+102	シナリタイトルEN		Vingança
+102	シナリオ概要EN		Depois que o grupo de Elwin obteve o Bastão da Luz， a chave para despertar o poder adormecido em Langrisser， iniciam imediatamente o ritual de selagem. Com ele， teriam um poder igual ao da Espada Amaldiçoada， já libertada. Quando estavam prestes a partir para Velzeria， Sonya surge diante deles. Tendo perdido Alhazard， o Príncipe das Trevas Boser e até seu irmão， uma raiva implacável queima dentro dela. Com uma horda de monstros ao seu lado， ela estava pronta para exigir vingança.
+102	敵勢力情報EN		Ao atingir certo ponto da batalha， reforços inimigos vão surgir， mas também lutarão entre si. Você pode deixá-los lutar，⏎ou derrotá-los quando estiverem enfraquecidos para ganhar EXP.
+102	自軍名称EN		Jogador
+102	敵軍名称EN		Inimigo
+102	勝利条件１EN		Sonya é derrotada.⏎
+102	敗北条件１EN		Elwin é derrotado.⏎
+102	勝利条件２EN		Nenhum
+102	敗北条件２EN		Nenhum
+103	シナリタイトルEN		O General Azul
+103	シナリオ概要EN		Castelo de Velzeria， uma fortaleza amaldiçoada e lar do mal...⏎Com Alhazard em mãos， Bernhardt aguarda Elwin nas profundezas mais sombrias do castelo. O General Leon， dos Cavaleiros do Dragão Azul， e Egbert， dos Feiticeiros do Dragão Negro， montam guarda do lado de fora. Com Egbert estava Jessica， que havia sido capturada. Ambos os lados pretendem fazer sua última resistência， sem concessões. Uma tempestade se formava.
+103	敵勢力情報EN		Haverá muitas unidades montadas. Contrate mercenários eficientes contra cavalaria.⏎Elimine os magos inimigos o mais rápido possível， antes de acabar⏎com o resto dos inimigos com feitiços de apoio.
+103	自軍名称EN		Jogador
+103	敵軍名称EN		Inimigo
+103	勝利条件１EN		Todos os inimigos são derrotados.⏎
+103	敗北条件１EN		Elwin é derrotado.⏎
+103	勝利条件２EN		Nenhum
+103	敗北条件２EN		Nenhum
+104	シナリタイトルEN		O Final do Legado
+104	シナリオ概要EN		Depois de derrotar Leon em combate， Elwin e seus amigos invadem com sucesso o Castelo de Velzeria， avançando por corredores sinistros até a sala do trono.⏎Cada parede e pilar pulsava e latejava com uma malignidade repugnante. No lugar de Boser， o antigo governante de Velzeria， Bernhardt se postou diante de Elwin， comandando um exército de demônios e empunhando a Espada Amaldiçoada Alhazard. As duas lendárias espadas se encontram e estão prestes a se chocar mais uma vez em um combate predestinado.
+104	敵勢力情報EN		Elimine os magos inimigos o mais rápido possível.⏎Depois， lance feitiços de apoio nos personagens que usam ataques físicos.
+104	自軍名称EN		Jogador
+104	敵軍名称EN		Inimigo
+104	勝利条件１EN		Bernhardt é derrotado.⏎
+104	敗北条件１EN		Elwin é derrotado.⏎
+104	勝利条件２EN		Nenhum
+104	敗北条件２EN		Nenhum
+105	シナリタイトルEN		Sem Arrependimentos
+105	フラグ名Ａ　EN		Para acabar com a guerra.
+105	フラグ名Ｂ　EN		Para ganhar poder.
+105	シナリオ概要EN		Em resposta à proposta do General Leon， Elwin， Hein⏎e Rohga decidem se juntar ao império. Seu objetivo agora é unificar o continente sob uma única bandeira，⏎acreditando que isso acabaria com a guerra mais rapidamente.⏎Elwin ofereceu sua ajuda ao império na esperança de realizar seu próprio sonho de paz， mas a um alto custo.⏎Seus antigos aliados e amigos agora se opunham a ele.⏎Enquanto buscam Langrisser no Reino de Baldea， encontram Lester， um antigo aliado， numa ponte que atravessa um grande desfiladeiro.
+105	敵勢力情報EN		Mire nos comandantes antes dos mercenários.⏎Além disso， parece haver uma caverna que leva a... algum lugar...
+105	自軍名称EN		Jogador
+105	敵軍名称EN		Inimigo
+105	勝利条件１EN		Lester é derrotado.⏎
+105	敗北条件１EN		Elwin é derrotado.⏎12 turnos se passaram.⏎
+105	勝利条件２EN		Nenhum
+105	敗北条件２EN		Nenhum
+106	シナリタイトルEN		Relíquia Sagrada
+106	シナリオ概要EN		Diz-se que a Espada Sagrada Langrisser concede poder ilimitado⏎a quem a empunha. Mesmo agora， sua existência era conhecida apenas por lendas. Se o império pusesse as mãos num artefato tão místico， o destino do continente também cairia nas mãos imperiais.⏎Os Descendentes da Luz， cujo dever é proteger Langrisser， se interpõem entre o império e a Espada⏎Sagrada. A Princesa de Kalxath， Cherie， aguarda o império para impedi-los de tomar a espada.
+106	敵勢力情報EN		Os inimigos atacarão por mar e por terra.⏎Monitore sua posição com cuidado para evitar ser cercado.⏎Não se esqueça de usar seus feitiços de fortalecimento e cura.
+106	自軍名称EN		Jogador
+106	敵軍名称EN		Inimigo
+106	勝利条件１EN		Cherie é derrotada.⏎
+106	敗北条件１EN		Elwin é derrotado.⏎
+106	勝利条件２EN		Nenhum
+106	敗北条件２EN		Nenhum
+107	シナリタイトルEN		Espadachim Idoso
+107	フラグ名Ａ　EN		Não sei.
+107	フラグ名Ｂ　EN		Claro que sei.
+107	シナリオ概要EN		O capitão do esquadrão de busca imperial em Baldea，⏎Laird， recebeu um relatório de seu mensageiro informando que a localização do Castelo de Baldea havia sido descoberta. No entanto， um rio imenso se estendia até onde a vista alcançava， em ambos os lados， tornando impossível atravessá-lo， exceto por uma única ponte. Ao cruzarem， um velho espadachim solitário detém seus soldados para bloquear a passagem.
+107	敵勢力情報EN		Na ponte estreita， suas unidades defensivas e de apoio são fundamentais.⏎Se vencer for difícil， considere voltar a fases anteriores para subir de nível.
+107	自軍名称EN		Jogador
+107	敵軍名称EN		Inimigo
+107	勝利条件１EN		Todos os inimigos são derrotados.⏎
+107	敗北条件１EN		Elwin é derrotado.⏎
+107	勝利条件２EN		Nenhum
+107	敗北条件２EN		Nenhum
+108	シナリタイトルEN		Espada da Luz
+108	フラグ名Ａ　EN		Entregar Langrisser ao império
+108	フラグ名Ｂ　EN		Não entregar Langrisser ao império
+108	シナリオ概要EN		Séculos atrás， os Descendentes da Luz governavam a⏎terra de Baldea. Seu antigo castelo era lendário，⏎mas agora repousava serenamente no fundo do lago.⏎As paredes desgastadas do Castelo de Baldea mantiveram Langrisser⏎segura por muitos anos， mas para que os Descendentes da Luz de hoje⏎lutem contra o império， precisam dela⏎mais uma vez. Langrisser em breve verá o dia em que será⏎ressuscitada dos anais da história.
+108	敵勢力情報EN		Elimine primeiro os inimigos de maior mobilidade.⏎Você pode fazer com que Elwin ou Leon obtenham Langrisser.
+108	自軍名称EN		Jogador
+108	敵軍名称EN		Inimigo
+108	勝利条件１EN		Todos os inimigos são derrotados.⏎Você recupera Langrisser.⏎
+108	敗北条件１EN		Elwin é derrotado.⏎Jessica toma Langrisser.⏎
+108	勝利条件２EN		Todos os inimigos são derrotados.⏎Você recupera Langrisser.⏎
+108	敗北条件２EN		Elwin é derrotado.⏎Jessica ou Cherie pegam Langrisser primeiro.⏎
+109	シナリタイトルEN		O Lamento da Luz
+109	シナリオ概要EN		Os Descendentes da Luz， protetores da⏎Espada Sagrada， foram derrotados， e Langrisser agora pertencia ao império. Eles então retornam ao Castelo Rayguard para entregar a espada ao Kaiser Bernhardt.⏎No entanto， Jessica continua perseguindo o império，⏎temendo as consequências de o império possuir as duas espadas lendárias. Os Descendentes da Luz arriscarão suas vidas⏎para desafiar o exército imperial.
+109	敵勢力情報EN		Uma massa de inimigos cercará seu exército aos poucos，⏎então a capacidade individual de cada tropa será posta à prova.⏎Use classes que tenham vantagens， e não se esqueça de equipar Langrisser.
+109	自軍名称EN		Jogador
+109	敵軍名称EN		Inimigo
+109	勝利条件１EN		Todos os inimigos são derrotados.⏎
+109	敗北条件１EN		Elwin é derrotado.⏎
+109	勝利条件２EN		Nenhum
+109	敗北条件２EN		Nenhum
+110	シナリタイトルEN		Extermínio
+110	シナリオ概要EN		Ao retornar ao Castelo Rayguard， Elwin e seus⏎novos companheiros recebem ordens de conquistar Salrath. Salrath foi o primeiro passo para unificar o continente.⏎Embora fosse estreitamente aliada a Kalxath， Salrath⏎tinha um número mínimo de soldados. Não seria páreo para o império， mas havia o risco de reforços de Kalxath⏎chegarem se a vitória não fosse decisiva.⏎Para isso， Elwin preparou um ataque rápido que sufocaria qualquer tentativa de alertar Kalxath.
+110	敵勢力情報EN		Você deve dividir suas forças em dois grupos.⏎Escolha com cuidado as duas unidades que enviar ao norte.⏎Tente enviar seus dois personagens mais fortes para interceptar os inimigos que tentarem fugir.
+110	自軍名称EN		Jogador
+110	敵軍名称EN		Inimigo
+110	勝利条件１EN		Todos os inimigos são derrotados.⏎
+110	敗北条件１EN		Elwin é derrotado.⏎
+110	勝利条件２EN		Todos os inimigos são derrotados.⏎
+110	敗北条件２EN		Elwin é derrotado.⏎Os inimigos escapam.⏎
+111	シナリタイトルEN		Guarnição de Aço
+111	シナリオ概要EN		O grupo imperial de Elwin conseguiu subjugar o⏎Ducado de Salrath. Agora podiam voltar suas espadas para Kalxath sem temer um ataque pelas costas. Restava apenas encontrar quem enviara reforços a Salrath durante a invasão.⏎Começaram pela cidade mais próxima. No caminho， toparam com uma guarnição， onde o veterano espadachim Aaron⏎aguardava o avanço do império， com as defesas prontas.
+111	敵勢力情報EN		Esta é outra missão em que você deve dividir suas forças em dois grupos.⏎Mantenha suas unidades de apoio perto das defensivas.⏎Mantenha a formação compacta e rompa as linhas inimigas.
+111	自軍名称EN		Jogador
+111	敵軍名称EN		Inimigo
+111	勝利条件１EN		Aaron é derrotado.⏎
+111	敗北条件１EN		Elwin é derrotado.⏎
+111	勝利条件２EN		Nenhum
+111	敗北条件２EN		Nenhum
+112	シナリタイトルEN		A Queda de Kalxath
+112	シナリオ概要EN		Elwin e o exército imperial finalmente se aproximam de Kalxath，⏎e se preparam para um cerco em larga escala. Do outro lado⏎das muralhas de Kalxath estavam os Descendentes da Luz，⏎sem nenhuma intenção de se render. Se o império conseguisse desferir um golpe decisivo contra Kalxath aqui， os Descendentes da Luz ficariam paralisados. Mas eles tinham⏎outro objetivo em mente--a chave para libertar a Espada Amaldiçoada.
+112	敵勢力情報EN		Você falhará na fase se levar turnos demais para invadir o castelo.⏎Não poupe esforços para lutar até as profundezas do castelo.⏎Garanta que Egbert esteja protegido durante todo o caminho.
+112	自軍名称EN		Jogador
+112	敵軍名称EN		Inimigo
+112	勝利条件１EN		Todos， exceto Liana， são derrotados.⏎Egbert alcança Liana.⏎
+112	敗北条件１EN		Elwin é derrotado.⏎Liana é derrotada.⏎
+112	勝利条件２EN		Todos， exceto Liana， são derrotados.⏎Egbert alcança Liana.⏎
+112	敗北条件２EN		Elwin é derrotado.⏎Liana é derrotada ou escapa.⏎
+113	シナリタイトルEN		Três Frentes
+113	フラグ名Ａ　EN		Perseguir Boser
+113	フラグ名Ｂ　EN		Perseguir Jessica
+113	フラグ名Ｃ　EN		Convencer Sonya com sucesso (2ª vez)
+113	シナリオ概要EN		A Terra Proibida， Velzeria. Um lugar onde， segundo as lendas， demônios tentaram mergulhar o mundo inteiro⏎nas trevas há muito tempo. No Templo das Trevas，⏎estátuas de pedra sinistras cercam um imenso altar， erguidas como se pelas mãos invisíveis do próprio deus Caos.⏎Sobre o altar， iluminada por algumas tochas fracas， repousava uma espada. Duas garotas estavam de cada lado do altar--⏎Liana， e uma garota muito parecida com ela. Diante do altar， um homem de manto negro entoava um⏎encantamento， saudando a restauração de Alhazard.
+113	敵勢力情報EN		A história se ramifica aqui， dependendo de você conseguir ou não convencer Sonya.⏎Após vencer esta batalha， você será convidado a tomar uma decisão.⏎Escolha sua resposta com sabedoria.
+113	自軍名称EN		Jogador
+113	敵軍名称EN		Inimigo
+113	勝利条件１EN		Boser é derrotado.⏎
+113	敗北条件１EN		Elwin é derrotado.⏎
+113	勝利条件２EN		Nenhum
+113	敗北条件２EN		Nenhum
+114	シナリタイトルEN		Querida Irmã
+114	フラグ名Ａ　EN		Convencer Sonya com sucesso (última vez)
+114	シナリオ概要EN		O império era apenas uma ferramenta usada pelo Príncipe das Trevas⏎Boser para libertar a Espada Amaldiçoada， mas a intuição de Egbert⏎o levou a prever esse desfecho. Numa⏎batalha em três frentes entre Boser， o império⏎e os Descendentes da Luz， o império sairia vitorioso. No entanto， Boser ainda possuía Alhazard， então o império retira o selo de⏎Langrisser antes de partir para Velzeria， onde se presumia que Boser estivesse escondido. Quando estavam se aproximando⏎do Castelo de Velzeria， Sonya， irmã mais nova de Rohga，⏎está de guarda diante do castelo.
+114	敵勢力情報EN		Mantenha uma formação defensiva de mercenários contra o ataque em três frentes.⏎Ataque os comandantes inimigos no momento mais oportuno.⏎A história se ramifica aqui， dependendo de você conseguir ou não convencer Sonya.
+114	自軍名称EN		Jogador
+114	敵軍名称EN		Inimigo
+114	勝利条件１EN		Sonya é derrotada.⏎
+114	敗北条件１EN		Elwin é derrotado.⏎
+114	勝利条件２EN		Sonya é derrotada ou convencida.⏎
+114	敗北条件２EN		Elwin é derrotado.⏎
+115	シナリタイトルEN		Rumo à Luz
+115	シナリオ概要EN		A garota de coração gélido havia sido aquecida⏎pelo amor de seu irmão. Ela poderia se tornar a ponte entre demônios e humanos， mas para que isso se tornasse⏎realidade， precisavam derrotar Boser， que vinha usando humanos e demônios⏎para seus próprios fins egoístas. Os portões do Castelo de Velzeria finalmente⏎se abriram. Com Sonya como nova companheira，⏎Elwin e seu grupo entram no castelo para pôr um⏎fim às transgressões de Boser， de uma vez por todas.
+115	敵勢力情報EN		Todos os monstros aqui serão fortes. Use a recuperação ao subir de nível a seu favor.⏎A vitória será decidida pela quantidade de vida que você mantiver antes de enfrentar Boser.
+115	自軍名称EN		Jogador
+115	敵軍名称EN		Inimigo
+115	勝利条件１EN		Boser é derrotado.⏎
+115	敗北条件１EN		Elwin é derrotado.⏎
+115	勝利条件２EN		Nenhum
+115	敗北条件２EN		Nenhum
+116	シナリタイトルEN		Estrelas no Mar
+116	シナリオ概要EN		O Príncipe das Trevas Boser havia sido derrotado， e a luz⏎rompeu， pela primeira vez em anos， a escuridão que envolvia o céu. Ainda assim， os Descendentes da Luz⏎recusam-se a ceder. Nesse ritmo， sua interferência se tornaria um grande entrave à unificação⏎do continente. O império retorna de Velzeria para Rayguard com a esperança de lidar com os Descendentes da Luz，⏎mas no porto são recebidos por Lester e seu bando de marinheiros， que aguardavam seu retorno.
+116	敵勢力情報EN		Você se verá sobrecarregado se desembarcar rápido demais.⏎Primeiro， lute no navio e， depois de derrotar os inimigos ali，⏎contorne para um ataque de pinça e termine o resto.
+116	自軍名称EN		Jogador
+116	敵軍名称EN		Inimigo
+116	勝利条件１EN		Lester é derrotado.⏎
+116	敗北条件１EN		Elwin é derrotado.⏎
+116	勝利条件２EN		Nenhum
+116	敗北条件２EN		Nenhum
+117	シナリタイトルEN		Castelo de Duas Cabeças
+117	シナリオ概要EN		Castelo Gêmeo， o novo posto de defesa dos Descendentes da Luz... Era um castelo projetado⏎para ser fácil de defender e impossível de sitiar， e fazia jus ao título de Castelo do Belicista.⏎Há muito tempo， o rei que governava este castelo foi consumido⏎por seu desejo por Langrisser. Agora， os Descendentes da⏎Luz， liderados por Cherie， aguardam os invasores que buscam⏎capturá-lo.
+117	敵勢力情報EN		Assim que avançar suas tropas o suficiente，⏎reforços inimigos emboscarão você pela retaguarda.⏎Prepare-se para esse ataque para não ser pego de surpresa.
+117	自軍名称EN		Jogador
+117	敵軍名称EN		Inimigo
+117	勝利条件１EN		Cherie é derrotada.⏎
+117	敗北条件１EN		Elwin é derrotado.⏎
+117	勝利条件２EN		Nenhum
+117	敗北条件２EN		Nenhum
+118	シナリタイトルEN		Confronto Final
+118	シナリオ概要EN		Elwin e as tropas imperiais derrotam Cherie e entram no⏎Castelo Gêmeo. Ao fazê-lo， deparam-se com duas passagens que levam a duas torres， sem qualquer indício de em qual delas Jessica estava presa. Após muita reflexão，⏎decidem se separar e seguir para o andar mais alto.⏎Era o último teste do castelo--um desafio para saber se ambos os lados poderiam confiar nas habilidades， crenças e determinação⏎uns dos outros para se reencontrar. Este é o amanhecer de uma nova era.
+118	敵勢力情報EN		Você começará a batalha com seu grupo dividido em dois.⏎Vá devagar e reúna suas forças antes de tentar revidar.
+118	自軍名称EN		Jogador
+118	敵軍名称EN		Inimigo
+118	勝利条件１EN		Jessica é derrotada.⏎
+118	敗北条件１EN		Elwin é derrotado.⏎
+118	勝利条件２EN		Nenhum
+118	敗北条件２EN		Nenhum
+119	シナリタイトルEN		Rio do Desespero
+119	シナリオ概要EN		O império era apenas uma ferramenta usada pelo Príncipe das Trevas⏎Boser para libertar a Espada Amaldiçoada， mas a intuição de Egbert⏎o levou a prever esse desfecho. Numa batalha em três frentes entre Boser， o império e os Descendentes da Luz， o império sairia vitorioso. Boser havia sofrido um golpe pesado， e os Descendentes da Luz estavam à beira da aniquilação. O império decide acabar primeiro com o exército da luz. O caminho até a guarnição onde o exército da luz se prepara para sua última resistência estava bloqueado⏎por um rio. Ali， as forças navais de Lester aguardam.
+119	敵勢力情報EN		Os inimigos atacarão quando você tentar cruzar a ponte.⏎Use uma isca para atraí-los， depois ataque com todas as suas forças.⏎Arqueiros e usuários de magia serão especialmente úteis nesta batalha.
+119	自軍名称EN		Jogador
+119	敵軍名称EN		Inimigo
+119	勝利条件１EN		Lester é derrotado.⏎
+119	敗北条件１EN		Elwin é derrotado.⏎
+119	勝利条件２EN		Nenhum
+119	敗北条件２EN		Nenhum
+120	シナリタイトルEN		Luz Extinta
+120	シナリオ概要EN		O império finalmente viu o exército da luz fugindo⏎com uma flecha na perna. Em um último ato de desespero，⏎ergueram rapidamente uma guarnição numa única noite. Embora pequena， foi construída com perfeição sobre o mar para resistir a um ataque naval. Na praia， onde antes inimigos eram aliados，⏎ideais seriam debatidos com aço.
+120	敵勢力情報EN		Derrote todos os inimigos do lado de fora antes de entrar na guarnição.⏎Lá dentro， ataque com o poderio combinado de todas as suas forças.⏎Cuidado com a magia destrutiva de Jessica.
+120	自軍名称EN		Jogador
+120	敵軍名称EN		Inimigo
+120	勝利条件１EN		Jessica é derrotada.⏎
+120	敗北条件１EN		Elwin é derrotado.⏎
+120	勝利条件２EN		Nenhum
+120	敗北条件２EN		Nenhum
+121	シナリタイトルEN		Exército das Trevas
+121	フラグ名Ａ　EN		Convencer Sonya com sucesso (3ª vez)
+121	シナリオ概要EN		Elwin e o império haviam reduzido o exército da luz⏎a ponto de não representar mais ameaça. Agora， o único obstáculo restante era o exército das trevas⏎liderado por Boser. Mas， enquanto estavam longe lutando contra o exército da luz， Sonya e seu exército de monstros⏎haviam sitiado o Castelo Rayguard， já que os Quatro Grandes Generais⏎estavam todos ausentes. O próprio Kaiser Bernhardt estava na linha de frente para defender seu castelo， mas， largamente⏎em desvantagem numérica， não conseguia conter o cansaço. Sabendo que Rayguard não resistiria por muito tempo sem⏎sua ajuda， o grupo de Elwin correu em direção ao castelo.
+121	敵勢力情報EN		Leve seu tempo para entrar na guarnição e enfrente primeiro todos os inimigos do lado de fora.⏎O que acontecerá se Rohga e Sonya se encontrarem...?
+121	自軍名称EN		Jogador
+121	敵軍名称EN		Inimigo
+121	勝利条件１EN		Sonya é convencida ou derrotada.⏎
+121	敗北条件１EN		Elwin é derrotado.⏎Bernhardt é derrotado.
+121	勝利条件２EN		Nenhum
+121	敗北条件２EN		Nenhum
+122	シナリタイトルEN		Castelo Demoníaco
+122	フラグ名Ａ　EN		Convencer Sonya com sucesso (última vez)
+122	シナリオ概要EN		A Terra Proibida de Velzeria é o lar de tudo o que⏎chama as trevas de lar. Como o Exército do Dragão Flamejante e a Marinha do Dragão de Gelo fizeram o reconhecimento à frente， a maioria dos demônios foi exterminada. Ao se aproximarem da fortaleza no centro da terra dos demônios， o céu escurece como se devorasse o próprio sol.⏎Diante dela está uma garota da tribo dos demônios， Sonya，⏎cujo ódio incorrigível pelos humanos a leva a liderar a batalha contra o exército imperial.
+122	敵勢力情報EN		Não subestime a magia de um Senhor Vampiro. Derrote-os rapidamente.⏎A história se ramifica aqui se você já tiver três convencimentos bem-sucedidos，⏎e então convencer mais uma vez.⏎
+122	自軍名称EN		Jogador
+122	敵軍名称EN		Inimigo
+122	勝利条件１EN		Sonya é derrotada.⏎
+122	敗北条件１EN		Elwin é derrotado.⏎
+122	勝利条件２EN		Sonya é derrotada ou convencida.⏎
+122	敗北条件２EN		Elwin é derrotado.⏎
+123	シナリタイトルEN		Elegia
+123	シナリオ概要EN		A jovem Sonya， nascida demônio e humana，⏎nunca pertenceu a nenhum dos dois mundos. Sua vida terminou numa trágica⏎batalha entre irmãos， sem nunca ter tido a chance⏎de curar seu coração partido. Há apenas silêncio， exceto pelo rangido dos portões que se abrem no Castelo de Velzeria.⏎Em consolo ao seu bom amigo Rohga，⏎Elwin jura derrotar Boser.
+123	敵勢力情報EN		Derrote rapidamente os usuários de magia próximos. Os reforços inimigos são fortes.⏎Enfrente-os com seus próprios mercenários poderosos.
+123	自軍名称EN		Jogador
+123	敵軍名称EN		Inimigo
+123	勝利条件１EN		Boser é derrotado.⏎
+123	敗北条件１EN		Elwin é derrotado.⏎
+123	勝利条件２EN		Caos é derrotado.⏎
+123	敗北条件２EN		Elwin é derrotado.⏎
+124	シナリタイトルEN		Conquista
+124	シナリオ概要EN		Depois de obter a Espada Sagrada Langrisser， que dizem possuir poder ilimitado， Elwin tem uma revelação⏎de unificar o continente por meio do governo absoluto.⏎Após romper laços com os Descendentes da Luz e com o império， ele lança um ataque frontal direto ao⏎Castelo Rayguard， mas o exército imperial está preparado.⏎Todos os Quatro Grandes Generais se unem⏎em defesa de seu grande império.
+124	敵勢力情報EN		A capacidade de luta de seus aliados não pode ser confiável.⏎Faça o possível para evitar combate direto. Se conseguir esperar turnos suficientes，⏎receberá reforços aliados. Até lá， priorize a defesa.
+124	自軍名称EN		Jogador
+124	敵軍名称EN		Inimigo
+124	勝利条件１EN		Todos os inimigos são derrotados.⏎
+124	敗北条件１EN		Elwin é derrotado.⏎
+124	勝利条件２EN		Nenhum
+124	敗北条件２EN		Nenhum
+125	シナリタイトルEN		Kaiser do Império Rayguard
+125	シナリオ概要EN		Depois de derrotar os quatro generais， Elwin entra no Castelo Rayguard e segue para a sala do trono. O homem sentado⏎nele era estoico， majestoso e poderoso， com olhos severos⏎como os de um falcão que observa sua presa do céu. Sua⏎postura exalava uma confiança e dignidade diante da qual as pessoas não conseguiam deixar de se sentir inferiores. Este era o homem que havia construído o império com as próprias mãos， o Kaiser Bernhardt.⏎Era certo que uma batalha explosiva aconteceria entre Elwin e o homem sentado diante dele.
+125	敵勢力情報EN		Agora você tem mais aliados， então suas forças estão muito mais fortes do que antes.⏎No entanto， aproxime-se com cuidado， ataque primeiro os comandantes inimigos，⏎e avalie a força do adversário antes de começar o ataque.
+125	自軍名称EN		Jogador
+125	敵軍名称EN		Inimigo
+125	勝利条件１EN		Bernhardt e Egbert são derrotados.⏎
+125	敗北条件１EN		Elwin é derrotado.⏎
+125	勝利条件２EN		Nenhum
+125	敗北条件２EN		Nenhum
+126	シナリタイトルEN		Extermínio
+126	シナリオ概要EN		O grupo descobre com Boser que Alhazard tem o⏎poder de controlar demônios， e que Liana é necessária para romper o selo. Liana está atualmente com os Descendentes da Luz no Castelo de Kalxath. Enquanto Elwin e seu grupo avançam em direção a Kalxath， encontram⏎Salrath. Se alguém descobrisse a estratégia deles， e um mensageiro chegasse a Kalxath， Kalxath poderia⏎preparar defesas para a invasão. O grupo decide eliminar Salrath para que isso não aconteça.
+126	敵勢力情報EN		Impeça o inimigo de escapar para a extremidade norte do mapa.⏎Considerando seus aliados limitados， use unidades de alta mobilidade.
+126	自軍名称EN		Jogador
+126	敵軍名称EN		Inimigo
+126	勝利条件１EN		Scott e Loren são derrotados.⏎
+126	敗北条件１EN		Elwin é derrotado.⏎
+126	勝利条件２EN		Scott e Loren são derrotados.⏎
+126	敗北条件２EN		Elwin é derrotado.⏎Scott ou Loren escapam.⏎
+127	シナリタイトルEN		A Queda de Kalxath
+127	シナリオ概要EN		A conquista de Salrath foi bem-sucedida sem que Kalxath⏎soubesse da invasão. Sua tática de ataque surpresa segue sem entraves. Afinal， Kalxath protegia a única pessoa capaz de desfazer o selo de Alhazard--⏎Liana. Agora， eles devem executar o ataque ao exército da luz para capturar Liana.
+127	敵勢力情報EN		Em vez de derrotar todos os inimigos， faça Sonya alcançar Liana.⏎Mas se Sonya recuar， a vitória será difícil de alcançar.⏎Proteja Sonya durante toda a batalha.
+127	自軍名称EN		Jogador
+127	敵軍名称EN		Inimigo
+127	勝利条件１EN		Todos， exceto Liana， são derrotados.⏎Sonya alcança Liana.⏎
+127	敗北条件１EN		Elwin é derrotado.⏎Liana é derrotada.⏎
+127	勝利条件２EN		Todos， exceto Liana， são derrotados.⏎Sonya alcança Liana.⏎
+127	敗北条件２EN		Elwin é derrotado.⏎Liana é derrotada ou escapa.⏎
+128	シナリタイトルEN		A Ira de Alhazard
+128	フラグ名Ａ　EN		Tornar-se aliado de Boser
+128	フラグ名Ｂ　EN		Tornar-se inimigo de Boser
+128	シナリオ概要EN		Elwin finalmente reunia todos os elementos necessários para libertar Alhazard: o catalisador para canalizar o poder das trevas，⏎o Bastão Sombrio， e a Sacerdotisa da Luz， Liana.⏎No altar guardado por estátuas intimidadoras de divindades malignas， os ecos de cânticos amaldiçoados enchem o templo subterrâneo. São sinais de que o renascimento da espada demoníaca estava próximo. No entanto， convidados indesejados surgem com a intenção de perturbar o ritual.
+128	敵勢力情報EN		A história se ramifica aqui， dependendo de você trair Boser ou não.⏎Se o trair， a batalha se tornará mais difícil.⏎Avalie as limitações do seu exército antes de decidir.
+128	自軍名称EN		Jogador
+128	敵軍名称EN		Inimigo
+128	勝利条件１EN		Bernhardt é derrotado.⏎
+128	敗北条件１EN		Elwin é derrotado.⏎
+128	勝利条件２EN		Boser e Bernhardt são derrotados.⏎
+128	敗北条件２EN		Elwin é derrotado.⏎
+129	シナリタイトルEN		Emissário do Abismo
+129	シナリオ概要EN		O selo da espada demoníaca foi rompido，⏎e o poder das trevas， capaz de controlar demônios， foi restaurado. O exército imperial foi forçado a recuar após tentar roubar a espada de Elwin. O grupo de Elwin decidiu aproveitar esse impulso para destruir o exército imperial de uma vez por todas.⏎Eles deixam Velzeria e seguem em direção ao Império Rayguard.
+129	敵勢力情報EN		Todos os inimigos， exceto alguns， vão fugir. Em vez de persegui-los，⏎concentre-se nos inimigos que restarem. Como os inimigos estarão agrupados na maior parte，⏎avance com uma linha defensiva enquanto ataca com feitiços de área.
+129	自軍名称EN		Jogador
+129	敵軍名称EN		Inimigo
+129	勝利条件１EN		Vargas é derrotado.⏎
+129	敗北条件１EN		Elwin é derrotado.⏎14 turnos se passaram.⏎
+129	勝利条件２EN		Nenhum
+129	敗北条件２EN		Nenhum
+130	シナリタイトルEN		Ondas Quebradas
+130	シナリオ概要EN		Elwin e seus companheiros derrotaram o feroz General Vargas， que os atrasou para permitir que o Kaiser⏎Bernhardt escapasse， e continuaram a perseguição ao exército imperial， que havia fugido de navio. Agora， a única coisa entre os navios das duas forças era⏎uma única tábua de madeira.
+130	敵勢力情報EN		Não tente abordar o navio inimigo. Derrote os inimigos que vierem até você.⏎Mesmo com uma estratégia conservadora， você pode eliminar os inimigos aos poucos.
+130	自軍名称EN		Jogador
+130	敵軍名称EN		Inimigo
+130	勝利条件１EN		Imelda é derrotada.⏎
+130	敗北条件１EN		Elwin é derrotado.⏎14 turnos se passaram.⏎
+130	勝利条件２EN		Nenhum
+130	敗北条件２EN		Nenhum
+131	シナリタイトルEN		Castelo Gêmeo
+131	シナリオ概要EN		Dois dos Quatro Grandes Generais são forçados a⏎recuar--o General Vargas， do Exército do Dragão Flamejante， e a General Imelda， da Marinha do Dragão de Gelo. O Kaiser⏎escapa em segurança para o Castelo Gêmeo， graças ao feitiço de Egbert， para poder recuperar suas forças. O Castelo Gêmeo já foi⏎o lar de um rei que se encantou com o poder de Langrisser durante a lendária Guerra da Espada Sagrada. Agora， diante daqueles mesmos portões， uma batalha entre Elwin e o General Leon， dos Cavaleiros do Dragão Azul， se avizinha.
+131	敵勢力情報EN		Esta batalha será difícil. Reforços surgirão sempre que você atacar.⏎Divida suas forças em dois grupos e intercepte os reforços inimigos.
+131	自軍名称EN		Jogador
+131	敵軍名称EN		Inimigo
+131	勝利条件１EN		Todos os inimigos são derrotados.⏎
+131	敗北条件１EN		Elwin é derrotado.⏎
+131	勝利条件２EN		Nenhum
+131	敗北条件２EN		Nenhum
+132	シナリタイトルEN		Funeral Imperial
+132	シナリオ概要EN		As duas torres do Castelo Gêmeo estão ligadas apenas⏎pelos seus dois andares superiores. A ponte é estreita e difícil⏎de invadir， o que a torna fácil de defender. O Kaiser Bernhardt⏎estabeleceu sua formação defensiva no andar superior， e Egbert， dos Feiticeiros do Dragão Negro， os aguarda.⏎Esta seria a batalha final entre o império e Elwin.
+132	敵勢力情報EN		Use suas unidades mais fortes para proteger a passagem estreita.⏎Depois disso， use magia para enfraquecer o inimigo antes de lançar o ataque.
+132	自軍名称EN		Jogador
+132	敵軍名称EN		Inimigo
+132	勝利条件１EN		Bernhardt é derrotado.⏎
+132	敗北条件１EN		Elwin é derrotado.⏎
+132	勝利条件２EN		Nenhum
+132	敗北条件２EN		Nenhum
+133	シナリタイトルEN		Lenda das Trevas
+133	シナリオ概要EN		Ninguém sabe quando esta fortaleza solitária， erguida sozinha sobre o oceano， foi construída. Mas agora， os Descendentes⏎da Luz dependiam dela como posto de defesa， como marinheiros perdidos esperando pacientemente a tempestade passar. Vigiavam as trevas， debatendo se deveriam usar sua estratégia derradeira. Antes que pudessem fazê-lo， Elwin os encontrou， não como aliado， mas como inimigo. O desfecho entre luz e trevas estava finalmente se aproximando.
+133	敵勢力情報EN		Derrote todos os inimigos do lado de fora antes de entrar na fortaleza.⏎Um inimigo inesperado aparecerá lá dentro.⏎Use todos os recursos que tiver para derrotá-lo.
+133	自軍名称EN		Jogador
+133	敵軍名称EN		Inimigo
+133	勝利条件１EN		Todos os inimigos são derrotados.⏎
+133	敗北条件１EN		Elwin é derrotado.⏎
+133	勝利条件２EN		Nenhum
+133	敗北条件２EN		Nenhum
+134	シナリタイトルEN		Tirano de Todos
+134	フラグ名Ａ　EN		Derrote Bernhardt antes que ele recue
+134	シナリオ概要EN		Elwin havia escolhido um caminho que se afastava da luz，⏎do império e até das próprias trevas--era o caminho de um tirano. Ele busca a aniquilação de todos que se opõem a ele， e， ao fazê-lo， inicia sua perseguição ao exército imperial em fuga. Enquanto marchavam， protegendo⏎o Kaiser Bernhardt， que havia sido ferido na batalha，⏎Elwin os encontrou. Esta seria a primeira batalha⏎do tirano que a história jamais esqueceria.
+134	敵勢力情報EN		Todos os inimigos， exceto alguns， vão fugir. Em vez de persegui-los，⏎concentre-se nos inimigos que restarem. Como os inimigos estarão agrupados na maior parte，⏎avance com uma linha defensiva enquanto ataca com feitiços de área.
+134	自軍名称EN		Jogador
+134	敵軍名称EN		Inimigo
+134	勝利条件１EN		Vargas é derrotado.⏎
+134	敗北条件１EN		Elwin é derrotado.⏎14 turnos se passaram.⏎
+134	勝利条件２EN		Vargas e Imelda são derrotados.⏎
+134	敗北条件２EN		Elwin é derrotado.⏎14 turnos se passaram.⏎
+135	シナリタイトルEN		Chama do Dragão Azul
+135	シナリオ概要EN		O exército imperial havia encontrado refúgio no Castelo de Velzeria，⏎lar do falecido Príncipe das Trevas Boser. O grupo de Elwin chegara depois de derrotar o General Vargas， do Exército do Dragão Flamejante， e a General Imelda， da Marinha do Dragão de Gelo. Diante dos portões do castelo estava o General Leon， dos Cavaleiros do Dragão Azul.
+135	敵勢力情報EN		O inimigo é composto por muitas unidades de cavalaria. Contrate lanceiros para contra-atacá-las.⏎Use Est e Ost para atacar unidades que não sejam de cavalaria.
+135	自軍名称EN		Jogador
+135	敵軍名称EN		Inimigo
+135	勝利条件１EN		Todos os inimigos são derrotados.⏎
+135	敗北条件１EN		Elwin é derrotado.⏎
+135	勝利条件２EN		Nenhum
+135	敗北条件２EN		Nenhum
+136	シナリタイトルEN		Kaiser do Império Rayguard
+136	フラグ名Ａ　EN		Para libertar o povo da opressão do império.
+136	フラグ名Ｂ　EN		Para trazer paz ao mundo.
+136	フラグ名Ｃ　EN		Para conquistar o mundo.
+136	シナリオ概要EN		Leon， que guardava os portões do castelo， foi⏎derrotado， e Elwin consegue entrar no Castelo de Velzeria，⏎abrindo caminho até a sala do trono no andar superior.⏎Sentado no trono， como se sempre lhe tivesse pertencido，⏎está o Kaiser Bernhardt， aguardando Elwin. O futuro do⏎continente e do império depende deste momento.⏎Não havia sequer um pingo de arrependimento por ter começado⏎a guerra que levou a este momento.
+136	敵勢力情報EN		Você terá mais escolhas se derrotar Leon，⏎que chegará como reforço， antes de derrotar Egbert e Bernhardt.⏎A história se ramifica aqui， dependendo da sua decisão.
+136	自軍名称EN		Jogador
+136	敵軍名称EN		Inimigo
+136	勝利条件１EN		Bernhardt é derrotado.⏎
+136	敗北条件１EN		Elwin é derrotado.⏎
+136	勝利条件２EN		Nenhum
+136	敗北条件２EN		Nenhum
+137	シナリタイトルEN		Ruínas Divinas
+137	シナリオ概要EN		A morte do Kaiser Bernhardt foi o último pilar a levar⏎ao colapso do grandioso Império Rayguard. Elwin，⏎que havia apagado seu inimigo da face da terra，⏎então voltou sua atenção para o exército da luz.⏎O exército da luz havia se entrincheirado nas⏎ruínas dos deuses， nas profundezas das montanhas， esperando proteger Jessica， a mensageira de Lucilis， a Deusa da Luz. Ali， Cherie e o exército da luz desejavam⏎deter a magia das ruínas， que permitiria a Elwin⏎ascender ao reino dos deuses.
+137	敵勢力情報EN		Em vez de reativar os três pontos das ruínas，⏎talvez seja mais fácil simplesmente derrotar todos os inimigos.⏎Contrate mercenários resistentes aos inimigos para Est e Ost.
+137	自軍名称EN		Jogador
+137	敵軍名称EN		Inimigo
+137	勝利条件１EN		Todos os inimigos são derrotados.⏎As ruínas são restauradas.⏎
+137	敗北条件１EN		Elwin é derrotado.⏎20 turnos se passaram.⏎
+137	勝利条件２EN		Nenhum
+137	敗北条件２EN		Nenhum
+138	シナリタイトルEN		Ascensão
+138	シナリオ概要EN		Este era o reino dos deuses--o lar da Deusa da Luz， Lucilis. Era um lugar ao mesmo tempo assustador e humilhante， cheio de grandiosidade e mistério.⏎Elwin chega antes que a deusa pudesse drenar o⏎poder de Langrisser. Diante dele estava a própria Deusa⏎da Luz. A luta por Langrisser já não era apenas uma batalha entre mortais， mas também uma que envolvia⏎os deuses.
+138	敵勢力情報EN		Ao atingir certo ponto， um inimigo inesperado aparecerá.⏎Não tente passar por eles sem lutar.⏎Fique de olho nos PV de todos os seus aliados.
+138	自軍名称EN		Jogador
+138	敵軍名称EN		Inimigo
+138	勝利条件１EN		????⏎
+138	敗北条件１EN		Elwin é derrotado.⏎
+138	勝利条件２EN		Lucilis é derrotada.⏎
+138	敗北条件２EN		Elwin é derrotado.⏎
+139	シナリタイトルEN		Templo do Músculo
+139	シナリオ概要EN		Elwin descobre uma passagem escondida nas ruínas onde o Bastão Sombrio era guardado e decide explorá-la.⏎Lá dentro， aguardavam homens estranhos， untados de óleo，⏎com cada músculo reluzindo à luz.
+139	敵勢力情報EN		O que aguardava Elwin e seus companheiros neste lugar estranho?⏎Pode haver pistas sobre como treinar o corpo. Investigue com cuidado.
+139	自軍名称EN		Jogador
+139	敵軍名称EN		Inimigo
+139	勝利条件１EN		Todos os inimigos são derrotados.⏎
+139	敗北条件１EN		Elwin é derrotado.⏎
+139	勝利条件２EN		Nenhum
+139	敗北条件２EN		Nenhum
+140	シナリタイトルEN		Vamos lá! Hora do Quiz!
+140	シナリオ概要EN		Os Descendentes da Luz continuaram a busca por⏎Langrisser， mas encontraram uma entrada secreta perto da⏎ponte， e decidiram explorá-la. Lá dentro havia um apresentador carismático e um bando de soldados，⏎ansiosos para submetê-los a uma provação emocionante.
+140	敵勢力情報EN		O que aguardava Elwin e seus companheiros neste lugar estranho?⏎Talvez， se passarem no quiz， haja algum tipo de recompensa.
+140	自軍名称EN		Jogador
+140	敵軍名称EN		Inimigo
+140	勝利条件１EN		Ukkii é derrotado.⏎
+140	敗北条件１EN		Elwin é derrotado.⏎
+140	勝利条件２EN		Nenhum
+140	敗北条件２EN		Nenhum
+141	シナリタイトルEN		Rosto Familiar
+141	シナリオ概要EN		O exército imperial prosseguiu na busca por Langrisser，⏎mas， após descobrir uma entrada secreta perto da ponte，⏎decidiu explorá-la. Lá dentro havia uma bruxa de aparência estranhamente familiar. Ela era protegida por homens que estavam⏎mais do que um pouco motivados.
+141	敵勢力情報EN		O que aguardava Elwin e seus companheiros neste lugar estranho?⏎A bruxa parece estar escondendo algo perto dela. Não perca sua chance!
+141	自軍名称EN		Jogador
+141	敵軍名称EN		Inimigo
+141	勝利条件１EN		A bruxa é derrotada.⏎
+141	敗北条件１EN		Elwin é derrotado.⏎
+141	勝利条件２EN		Nenhum
+141	敗北条件２EN		Nenhum
+142	シナリタイトルEN		Elegia
+142	シナリオ概要EN		A jovem Sonya， nascida demônio e humana，⏎nunca pertenceu a nenhum dos dois mundos. Sua vida terminou numa trágica⏎batalha entre irmãos， sem nunca ter tido a chance⏎de curar seu coração partido. Havia apenas silêncio， exceto pelo rangido dos portões que se abriam no Castelo de⏎Velzeria. Em consolo ao seu bom amigo Rohga，⏎Elwin jura derrotar Boser.
+142	敵勢力情報EN		Todos os monstros aqui serão fortes. Use a recuperação ao subir de nível a seu favor.⏎A vitória será decidida pela quantidade de vida que você mantiver antes de enfrentar Boser.
+142	自軍名称EN		Jogador
+142	敵軍名称EN		Inimigo
+142	勝利条件１EN		Boser é derrotado.⏎
+142	敗北条件１EN		Elwin é derrotado.⏎
+142	勝利条件２EN		Nenhum
+142	敗北条件２EN		Nenhum
+143	シナリタイトルEN		Estrelas no Mar
+143	シナリオ概要EN		O Príncipe das Trevas Boser havia sido derrotado， e a luz⏎rompeu， pela primeira vez em anos， a escuridão que envolvia o céu. Ainda assim， os Descendentes da Luz⏎recusam-se a ceder. Nesse ritmo， sua interferência se tornaria um grande entrave à unificação⏎do continente. O império retorna de Velzeria para Rayguard com a esperança de lidar com os Descendentes da Luz，⏎mas no porto são recebidos por Lester e seu bando de marinheiros， que aguardavam seu retorno.
+143	敵勢力情報EN		Você se verá sobrecarregado se desembarcar rápido demais.⏎Primeiro， lute no navio e， depois de derrotar os inimigos ali，⏎contorne para um ataque de pinça e termine o resto.
+143	自軍名称EN		Jogador
+143	敵軍名称EN		Inimigo
+143	勝利条件１EN		Lester é derrotado.⏎
+143	敗北条件１EN		Elwin é derrotado.⏎
+143	勝利条件２EN		Nenhum
+143	敗北条件２EN		Nenhum
+144	シナリタイトルEN		Castelo de Duas Cabeças
+144	シナリオ概要EN		Castelo Gêmeo， o novo posto de defesa dos Descendentes da Luz... Era um castelo projetado⏎para ser fácil de defender e impossível de sitiar， e fazia jus ao título de Castelo do Belicista.⏎Há muito tempo， o rei que governava este castelo foi consumido⏎por seu desejo por Langrisser. Agora， os Descendentes da⏎Luz， liderados por Cherie， aguardam os invasores que buscam⏎capturá-lo.
+144	敵勢力情報EN		Assim que avançar suas tropas o suficiente，⏎reforços inimigos emboscarão você pela retaguarda.⏎Prepare-se para esse ataque para não ser pego de surpresa.
+144	自軍名称EN		Jogador
+144	敵軍名称EN		Inimigo
+144	勝利条件１EN		Cherie é derrotada.⏎
+144	敗北条件１EN		Elwin é derrotado.⏎
+144	勝利条件２EN		Nenhum
+144	敗北条件２EN		Nenhum
+145	シナリタイトルEN		Confronto Final
+145	シナリオ概要EN		Elwin e as tropas imperiais derrotam Cherie e entram no⏎Castelo Gêmeo. Ao fazê-lo， deparam-se com duas passagens que levam a duas torres， sem qualquer indício de em qual delas Jessica estava presa. Após muita reflexão，⏎decidem se separar e seguir para o andar mais alto.⏎Era o último teste do castelo--um desafio para saber se ambos os lados poderiam confiar nas habilidades， crenças e determinação⏎uns dos outros para se reencontrar. Este é o amanhecer de uma nova era.
+145	敵勢力情報EN		Você começará a batalha com seu grupo dividido em dois.⏎Vá devagar e reúna suas forças antes de tentar revidar.
+145	自軍名称EN		Jogador
+145	敵軍名称EN		Inimigo
+145	勝利条件１EN		Jessica é derrotada.⏎
+145	敗北条件１EN		Elwin é derrotado.⏎
+145	勝利条件２EN		Nenhum
+145	敗北条件２EN		Nenhum
+146	シナリタイトルEN		O Vencedor da História
+146	シナリオ概要EN		O castelo erguia-se solenemente， despertando inquietação em quem o via. A escuridão apodrecia em seu interior，⏎rejeitando toda luz. No último andar aguarda⏎o Príncipe das Trevas Boser， que mantinha seu trunfo pronto.⏎A batalha final entre humanos e demônios sob o comando⏎do Príncipe das Trevas Boser se aproxima.
+146	敵勢力情報EN		Derrote rapidamente os usuários de magia próximos. Os reforços inimigos são fortes.⏎Enfrente-os com seus próprios mercenários poderosos.
+146	自軍名称EN		Jogador
+146	敵軍名称EN		Inimigo
+146	勝利条件１EN		Boser é derrotado.⏎
+146	敗北条件１EN		Elwin é derrotado.⏎
+146	勝利条件２EN		Caos é derrotado.⏎
+146	敗北条件２EN		Elwin é derrotado.⏎
+147	シナリタイトルEN		Extermínio
+147	シナリオ概要EN		Após a vitória de Elwin contra o Kaiser Bernhardt，⏎Est e Ost são enviados para procurar o último obstáculo de Elwin，⏎os Descendentes da Luz. Eles descobrem Jessica⏎numa pequena guarnição à beira de um lago. Elwin se prepara⏎para eliminar os Descendentes da Luz da história，⏎de uma vez por todas.
+147	敵勢力情報EN		Nesta batalha， um personagem que você acredita ser seu aliado vai traí-lo.⏎Não deixe que isso seja um grande revés. Derrote-o junto com seus inimigos.⏎Mantenha seu exército com muita vida antes de entrar na guarnição.
+147	自軍名称EN		Jogador
+147	敵軍名称EN		Inimigo
+147	勝利条件１EN		Todos os inimigos são derrotados.⏎
+147	敗北条件１EN		Elwin é derrotado.⏎
+147	勝利条件２EN		Nenhum
+147	敗北条件２EN		Nenhum
+148	シナリタイトルEN		Rei Solitário
+148	シナリオ概要EN		A traição de Est e Ost--a morte de Sonya e⏎Rohga--o vigor nos olhos de Elwin afundou nas⏎profundezas de seu desespero após perder tantos de seus amigos.⏎\"Você que caminha descalço por um caminho sem fim de espinhos...\"⏎Estas palavras deixadas por Caos， o Deus da Anarquia，⏎queimaram um buraco no coração de Elwin. Mesmo assim， aqueles que desconheciam as verdadeiras intenções de Elwin buscaram vingança⏎pelas ações dele， tirando-lhe a vida.
+148	敵勢力情報EN		Você deve lutar com apenas dois comandantes em seu exército.⏎A vitória não será fácil， então considere quais inimigos atacar primeiro.
+148	自軍名称EN		Jogador
+148	敵軍名称EN		Inimigo
+148	勝利条件１EN		Todos os inimigos são derrotados.⏎
+148	敗北条件１EN		Elwin é derrotado.⏎
+148	勝利条件２EN		Nenhum
+148	敗北条件２EN		Nenhum
+149	シナリタイトルEN		Não usado
+149	シナリオ概要EN		■Cenário ausente
+149	敵勢力情報EN		Nenhum
+149	自軍名称EN		Jogador
+149	敵軍名称EN		Inimigo
+149	勝利条件１EN		Todos os inimigos são derrotados.⏎
+149	敗北条件１EN		Elwin é derrotado.⏎
+149	勝利条件２EN		Nenhum
+149	敗北条件２EN		Nenhum
+150	シナリタイトルEN		Usurpador
+150	シナリオ概要EN		Depois de obter a Espada Sagrada Langrisser， Elwin⏎viaja para a capital， buscando um tratado com o⏎Império Rayguard. Caso concordem com um pacto⏎de paz， poderiam trabalhar juntos para eliminar a guerra⏎da terra. No entanto， um homem surge diante deles⏎com um desafio. Era um velho amigo que havia partido para o império， Rohga.
+150	敵勢力情報EN		Divida suas forças em duas: uma para atacar a força principal，⏎e outra para interceptar os reforços inimigos.⏎A vitória depende de quão rapidamente você derrotar os inimigos antes que os reforços cheguem.
+150	自軍名称EN		Jogador
+150	敵軍名称EN		Inimigo
+150	勝利条件１EN		Rohga é derrotado.⏎
+150	敗北条件１EN		Elwin é derrotado.⏎Liana é derrotada.⏎
+150	勝利条件２EN		Nenhum
+150	敗北条件２EN		Nenhum
+151	シナリタイトルEN		Filha dos Demônios
+151	シナリオ概要EN		Após uma feroz batalha que terminou com a derrota de Rohga，⏎Elwin e seus companheiros seguem em direção à capital.⏎Quando estavam prestes a alcançar o império， são⏎emboscados por uma horda de demônios. Liderando-a⏎está a irmã mais nova de Rohga， Sonya.
+151	敵勢力情報EN		Sonya não pode ser convencida pela razão.⏎Reforce sua defesa para ganhar tempo até a chegada de reforços.
+151	自軍名称EN		Jogador
+151	敵軍名称EN		Inimigo
+151	勝利条件１EN		Sonya é derrotada.⏎
+151	敗北条件１EN		Elwin é derrotado.⏎
+151	勝利条件２EN		Nenhum
+151	敗北条件２EN		Nenhum
+152	シナリタイトルEN		A Queda de um Conquistador
+152	シナリオ概要EN		Enquanto Elwin inicia a discussão de um tratado com Egbert，⏎chegam à capital. No entanto， a cena que encontram ao entrar no castelo não é um lugar pacífico de⏎conversa， mas uma cena de assassinato. O Kaiser Bernhardt⏎foi morto por Boser por sua traição ao exército das trevas， e a desordem se espalha por todo o império.
+152	敵勢力情報EN		Proteja seu exército contra a magia inimiga de forma adequada.⏎Se seus aliados caírem， você falhará na missão. Defenda-os a qualquer custo.
+152	自軍名称EN		Jogador
+152	敵軍名称EN		Inimigo
+152	勝利条件１EN		Todos os inimigos são derrotados.⏎
+152	敗北条件１EN		Elwin é derrotado.⏎Leon， Laird ou Egbert são derrotados.⏎
+152	勝利条件２EN		Nenhum
+152	敗北条件２EN		Nenhum
+153	シナリタイトルEN		Linhagem Negra
+153	シナリオ概要EN		Depois de expulsar os demônios， Elwin e seus companheiros⏎firmam um pacto com o império， prometendo que matariam Boser. Essa decisão se justificava pela⏎possibilidade de Boser se tornar uma ameaça ainda maior se⏎fosse deixado livre para fazer o que quisesse. Ao chegarem a⏎Velzeria， demônios os aguardam.
+153	敵勢力情報EN		Ordene que os aldeões se movam para a segurança do seu exército.⏎Unidades de alta mobilidade podem encontrá-los mais rápido.⏎Organize seus mercenários em uma muralha de proteção para defendê-los.
+153	自軍名称EN		Jogador
+153	敵軍名称EN		Inimigo
+153	勝利条件１EN		Todos os inimigos são derrotados.⏎
+153	敗北条件１EN		Elwin é derrotado.⏎Todos os aldeões são derrotados.⏎
+153	勝利条件２EN		Nenhum
+153	敗北条件２EN		Nenhum
+154	シナリタイトルEN		Linhas Turvas
+154	シナリオ概要EN		A caminho de Velzeria， Elwin e seus companheiros⏎passam a noite numa pequena guarnição à beira de um⏎lago， esperando não serem atacados em um local tão discreto. Como se soubesse， a antiga General da Marinha do Dragão de Gelo， Imelda， aparece， desafiando-os para uma batalha. Elwin descobre que o plano de Imelda era usar a desordem no império para forçar a independência de seu país natal， que foi uma das muitas vítimas do reinado de dominação do império.
+154	敵勢力情報EN		Use guerrilha com unidades de alta mobilidade perto da saída，⏎ou estabeleça uma formação defensiva centrada na entrada da guarnição.⏎Descubra a estratégia inimiga e ajuste a sua em resposta.
+154	自軍名称EN		Jogador
+154	敵軍名称EN		Inimigo
+154	勝利条件１EN		Imelda e Morgan são derrotados.⏎
+154	敗北条件１EN		Elwin é derrotado.⏎
+154	勝利条件２EN		Nenhum
+154	敗北条件２EN		Nenhum
+155	シナリタイトルEN		Mulher Desprezada
+155	フラグ名Ａ　EN		Convencer Imelda com sucesso
+155	シナリオ概要EN		Elwin decide convencer Imelda a desistir de seu plano antes de⏎retomar a busca por Boser. Se conseguisse fazê-la ouvir a razão， suas conexões se mostrariam inestimáveis para⏎conter a desordem no império. Após irem atrás de Imelda， deparam-se com o castelo dela， guardado por Imelda e Morgan. Restaurar a ordem no império dependia do desfecho desta batalha.
+155	敵勢力情報EN		Convencer Imelda é difícil， mas possível em certas circunstâncias.⏎Você precisará poupar todos os outros comandantes， mas Imelda não vai facilitar as coisas.
+155	自軍名称EN		Jogador
+155	敵軍名称EN		Inimigo
+155	勝利条件１EN		Imelda é convencida ou derrotada.⏎
+155	敗北条件１EN		Elwin é derrotado.⏎
+155	勝利条件２EN		Nenhum
+155	敗北条件２EN		Nenhum
+156	シナリタイトルEN		Portões das Trevas
+156	フラグ名Ａ　EN		Convencer Sonya
+156	シナリオ概要EN		A insurreição de Imelda foi sufocada， e a discórdia dentro do império seria resolvida， então Elwin retoma sua marcha em direção a Velzeria. Ao chegarem ao local que Lester lhes informara， veem um castelo demoníaco， com a essência das trevas emanando dele.⏎Guardando seus portões principais estão a irmã de um antigo camarada de Elwin， Sonya， e Faias. Esta era uma batalha pessoal， e não terminaria com uma resolução pacífica.
+156	敵勢力情報EN		Se você conseguiu convencer Sonya no Capítulo 7，⏎terá a opção de fazê-lo novamente neste capítulo，⏎mas enfrentará Rohga e Sonya ao mesmo tempo. Tente convencê-los com Elwin.
+156	自軍名称EN		Jogador
+156	敵軍名称EN		Inimigo
+156	勝利条件１EN		Todos os inimigos são derrotados.⏎
+156	敗北条件１EN		Elwin é derrotado.⏎
+156	勝利条件２EN		Nenhum
+156	敗北条件２EN		Nenhum
+157	シナリタイトルEN		Nova Luz
+157	シナリオ概要EN		Por fim， Elwin e seus companheiros chegam ao castelo amaldiçoado de Velzeria， e entram em seus portões. Lá dentro， Boser，⏎acompanhado de um imenso exército de demônios， aguarda sua chegada. O selamento da Espada Amaldiçoada Alhazard⏎não poderia ser feito a menos que o Príncipe das Trevas Boser fosse derrotado aqui.
+157	敵勢力情報EN		Se você já tiver duas persuasões bem-sucedidas com Sonya até agora，⏎pode convencer Rohga a se aliar a você novamente.⏎Isso pode virar o jogo numa batalha perdida. Vale a pena tentar!
+157	自軍名称EN		Jogador
+157	敵軍名称EN		Inimigo
+157	勝利条件１EN		Boser é derrotado.⏎
+157	敗北条件１EN		Elwin é derrotado.⏎
+157	勝利条件２EN		Nenhum
+157	敗北条件２EN		Nenhum
+158	シナリタイトルEN		Lâminas Amargas
+158	フラグ名Ａ　EN		Convencer Laird com sucesso
+158	シナリオ概要EN		Depois de derrotar Boser， Elwin decide convencer o⏎império， que havia voltado suas lâminas contra o exército da luz.⏎Ao se aproximar， porém， é bloqueado pelo capitão de Leon， Laird. De um jeito ou de outro， precisariam forçar ou convencer Laird a sair do caminho para chegar à capital.
+158	敵勢力情報EN		As escolhas futuras serão afetadas por você convencer ou derrotar Laird.⏎Para convencê-lo， tanto Elwin quanto Lana precisam alcançá-lo.⏎Laird é razoável， mas precisará de um turno para refletir.
+158	自軍名称EN		Jogador
+158	敵軍名称EN		Inimigo
+158	勝利条件１EN		Laird é convencido ou derrotado.⏎
+158	敗北条件１EN		Elwin é derrotado.⏎
+158	勝利条件２EN		Laird é derrotado.⏎
+158	敗北条件２EN		Elwin é derrotado.⏎
+159	シナリタイトルEN		Salvação
+159	フラグ名Ａ　EN		Convencer Leon com sucesso
+159	シナリオ概要EN		Depois de convencer Laird e Egbert de sua missão，⏎Elwin segue para o Castelo Rayguard， onde Leon aguarda.⏎Lá， encontram o jovem comandante que assumiu para si a tarefa de restabelecer a ordem em um império que havia perdido⏎seu Kaiser. Em nome de estabelecer um mundo pacífico⏎de forma pacífica， Elwin e seus companheiros， junto com Laird e Egbert， tentam convencer Leon.
+159	敵勢力情報EN		Leon é teimoso， então só pode ser convencido sob condições específicas.⏎Aproxime-se dele protegendo Laird e Egbert.⏎Ter convencido Imelda antes desta batalha também desempenhará um papel crucial.
+159	自軍名称EN		Jogador
+159	敵軍名称EN		Inimigo
+159	勝利条件１EN		Leon é convencido ou derrotado.⏎
+159	敗北条件１EN		Elwin é derrotado.⏎Laird ou Egbert são derrotados.
+159	勝利条件２EN		Leon é derrotado.⏎
+159	敗北条件２EN		Elwin é derrotado.⏎Laird ou Egbert são derrotados.
+160	シナリタイトルEN		Salvação
+160	シナリオ概要EN		Elwin e seus companheiros derrotam Laird， sem conseguir convencê-lo. Egbert jura vingança， e depois desaparece do campo de batalha. Com o coração pesado， o grupo avança em direção à capital. Leon os aguarda no Castelo Rayguard. Lá， encontram o jovem comandante que assumiu para si a tarefa de restabelecer a ordem em um império que havia perdido seu Kaiser. Em nome de estabelecer um mundo pacífico de forma pacífica， Elwin e seus companheiros tentam convencer Leon.
+160	敵勢力情報EN		Se você convenceu Laird em vez de derrotá-lo numa batalha anterior，⏎terá a opção de convencer Leon nesta.⏎Avance suas forças mantendo os danos no mínimo.
+160	自軍名称EN		Jogador
+160	敵軍名称EN		Inimigo
+160	勝利条件１EN		Leon é convencido ou derrotado.⏎
+160	敗北条件１EN		Elwin é derrotado.⏎
+160	勝利条件２EN		Leon é derrotado.⏎
+160	敗北条件２EN		Elwin é derrotado.⏎
+161	シナリタイトルEN		O General Azul
+161	シナリオ概要EN		Castelo de Velzeria， uma fortaleza amaldiçoada e lar do mal...⏎Com Alhazard em mãos， Bernhardt aguarda Elwin nas profundezas mais sombrias do castelo. O General Leon， dos Cavaleiros do Dragão Azul， e Egbert， dos Feiticeiros do Dragão Negro， montam guarda do lado de fora. Com Egbert estava Jessica， que havia sido capturada. Ambos os lados pretendem fazer sua última resistência， sem concessões. Uma tempestade se formava.
+161	敵勢力情報EN		Haverá muitas unidades montadas. Contrate mercenários eficientes contra cavalaria.⏎Elimine os magos inimigos o mais rápido possível， antes de acabar⏎com o resto dos inimigos com feitiços de apoio.
+161	自軍名称EN		Jogador
+161	敵軍名称EN		Inimigo
+161	勝利条件１EN		Todos os inimigos são derrotados.⏎
+161	敗北条件１EN		Elwin é derrotado.⏎
+161	勝利条件２EN		Nenhum
+161	敗北条件２EN		Nenhum
+162	シナリタイトルEN		O Final do Legado
+162	シナリオ概要EN		Depois de derrotar Leon em combate， Elwin e seus amigos invadem com sucesso o Castelo de Velzeria， avançando por corredores sinistros até a sala do trono.⏎Cada parede e pilar pulsava e latejava com uma malignidade repugnante. No lugar de Boser， o antigo governante de Velzeria， Bernhardt se postou diante de Elwin， comandando um exército de demônios e empunhando a Espada Amaldiçoada Alhazard. As duas lendárias espadas se encontram e estão prestes a se chocar mais uma vez em um combate predestinado.
+162	敵勢力情報EN		Elimine os magos inimigos o mais rápido possível.⏎Depois， lance feitiços de apoio nos personagens que usam ataques físicos.
+162	自軍名称EN		Jogador
+162	敵軍名称EN		Inimigo
+162	勝利条件１EN		Bernhardt é derrotado.⏎
+162	敗北条件１EN		Elwin é derrotado.⏎
+162	勝利条件２EN		Nenhum
+162	敗北条件２EN		Nenhum
+163	シナリタイトルEN		Não usado 95
+163	シナリオ概要EN		Resumo: Cenário 95
+163	敵勢力情報EN		8 Comandantes， 32 Mercenários
+163	自軍名称EN		Jogador
+163	敵軍名称EN		Inimigo
+163	勝利条件１EN		Todos os inimigos são derrotados.⏎
+163	敗北条件１EN		Elwin é derrotado.⏎
+163	勝利条件２EN		Nenhum
+163	敗北条件２EN		Nenhum
+164	シナリタイトルEN		Não usado 96
+164	シナリオ概要EN		Resumo: Cenário 96
+164	敵勢力情報EN		8 Comandantes， 32 Mercenários
+164	自軍名称EN		Jogador
+164	敵軍名称EN		Inimigo
+164	勝利条件１EN		Todos os inimigos são derrotados.⏎
+164	敗北条件１EN		Elwin é derrotado.⏎
+164	勝利条件２EN		Nenhum
+164	敗北条件２EN		Nenhum
+165	シナリタイトルEN		Não usado 97
+165	シナリオ概要EN		Resumo: Cenário 97
+165	敵勢力情報EN		8 Comandantes， 32 Mercenários
+165	自軍名称EN		Jogador
+165	敵軍名称EN		Inimigo
+165	勝利条件１EN		Todos os inimigos são derrotados.⏎
+165	敗北条件１EN		Elwin é derrotado.⏎
+165	勝利条件２EN		Nenhum
+165	敗北条件２EN		Nenhum
+166	シナリタイトルEN		Não usado 98
+166	シナリオ概要EN		Resumo: Cenário 98
+166	敵勢力情報EN		8 Comandantes， 32 Mercenários
+166	自軍名称EN		Jogador
+166	敵軍名称EN		Inimigo
+166	勝利条件１EN		Todos os inimigos são derrotados.⏎
+166	敗北条件１EN		Elwin é derrotado.⏎
+166	勝利条件２EN		Nenhum
+166	敗北条件２EN		Nenhum
+167	シナリタイトルEN		Não usado 99
+167	シナリオ概要EN		Resumo: Teste de Escolha
+167	敵勢力情報EN		8 Comandantes， 32 Mercenários
+167	自軍名称EN		Jogador
+167	敵軍名称EN		Inimigo
+167	勝利条件１EN		Todos os inimigos são derrotados.⏎
+167	敗北条件１EN		Elwin é derrotado.⏎
+167	勝利条件２EN		Nenhum
+167	敗北条件２EN		Nenhum

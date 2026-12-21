@@ -1,0 +1,127 @@
+linha	coluna	ingles	portugues
+13	魔法名称_en		Flecha Fantasma
+13	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: 4　Área: 1　<line-height=110%><size=90%>⏎Dispara uma flecha encantada.<line-height=100%>⏎<line-height=100%>
+14	魔法名称_en		Explosão de Chamas
+14	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: 3　Área: 1　<line-height=110%><size=90%>⏎Um golpe mágico poderoso.<line-height=100%>⏎<line-height=100%>
+15	魔法名称_en		Meteoro
+15	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: 4　Área: Especial<line-height=110%><size=90%>⏎Invoca um meteoro.<line-height=100%>⏎<line-height=100%>
+16	魔法名称_en		Bola de Fogo
+16	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: 4　Área: 1　<line-height=110%><size=90%>⏎Lança uma bola de fogo.<line-height=100%>⏎<#ffffdd>Maior potência contra mortos-vivos， slimes e fantasmas.<line-height=100%>
+17	魔法名称_en		Tempestade de Lanças
+17	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: 3　Área: 2　<line-height=110%><size=90%>⏎Empala inimigos com uma chuva de lanças flamejantes.<line-height=100%>⏎<#ffffdd>Maior potência contra mortos-vivos， slimes e fantasmas.<line-height=100%>
+18	魔法名称_en		Maré Carmesim
+18	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: Especial　Área: Direcional<line-height=110%><size=90%>⏎Incinera tudo em seu caminho.<line-height=100%>⏎<#ffffdd>Maior potência contra mortos-vivos， slimes e fantasmas.<line-height=100%>
+19	魔法名称_en		Relâmpago
+19	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: 5　Área: 1　<line-height=110%><size=90%>⏎Invoca um golpe de relâmpago.<line-height=100%>⏎<#ffffdd>Maior potência contra marinheiros e demônios aquáticos.<line-height=100%>
+20	魔法名称_en		Tempestade de Raios
+20	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: 0　Área: 5　<line-height=110%><size=90%>⏎Uma saraivada implacável de relâmpagos.<line-height=100%>⏎<#ffffdd>Maior potência contra marinheiros e demônios aquáticos.<line-height=100%>
+21	魔法名称_en		Raio de Energia
+21	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: Especial　Área: Direcional<line-height=110%><size=90%>⏎Libera relâmpagos em trajetória para frente.<line-height=100%>⏎<#ffffdd>Maior potência contra marinheiros e demônios aquáticos.<line-height=100%>
+22	魔法名称_en		Sabre de Vento
+22	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: 6　Área: 1　<line-height=110%><size=90%>⏎Corta o ar com lâminas de vácuo.<line-height=100%>⏎<#ffffdd>Maior potência contra cavaleiros aéreos e demônios voadores.<line-height=100%>
+23	魔法名称_en		Ciclone
+23	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: 1　Área: 4　<line-height=110%><size=90%>⏎Engole tudo em um tornado vingativo.<line-height=100%>⏎<#ffffdd>Maior potência contra cavaleiros aéreos e demônios voadores.<line-height=100%>
+24	魔法名称_en		Tempestade
+24	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: 4　Área: 3　<line-height=110%><size=90%>⏎Invoca uma tempestade aterrorizante.<line-height=100%>⏎<#ffffdd>Maior potência contra cavaleiros aéreos e demônios voadores.<line-height=100%>
+25	魔法名称_en		Mordida Gélida
+25	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: 3　Área: 2　<line-height=110%><size=90%>⏎Açoita inimigos com uma rajada congelante.<line-height=100%>⏎<#ffffdd>Maior potência contra demônios aquáticos.<line-height=100%>
+26	魔法名称_en		Nevasca
+26	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: 0　Área: 5　<line-height=110%><size=90%>⏎Atinge inimigos com uma chuva de gelo.<line-height=100%>⏎<#ffffdd>Maior potência contra demônios aquáticos.<line-height=100%>
+27	魔法名称_en		Frio Repentino
+27	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: Especial　Área: Direcional<line-height=110%><size=90%>⏎Invoca uma pequena era do gelo em linha reta.<line-height=100%>⏎<#ffffdd>Maior potência contra demônios aquáticos.<line-height=100%>
+28	魔法名称_en		Túmulo de Pedra
+28	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: 4　Área: 2　<line-height=110%><size=90%>⏎Empala inimigos com estalagmites.<line-height=100%>⏎<#ddddff>Não tem efeito sobre cavaleiros aéreos， demônios voadores， fantasmas ou dragões.<line-height=100%>
+29	魔法名称_en		Terremoto
+29	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: 0　Área: Especial<line-height=110%><size=90%>⏎Provoca um terremoto.<line-height=100%>⏎<#ddddff>Não tem efeito sobre cavaleiros aéreos， demônios voadores， fantasmas ou dragões.<line-height=100%>
+30	魔法名称_en		Retribuição
+30	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: 0　Área: 4　<line-height=110%><size=90%>⏎Força os mortos-vivos a seguir para o próximo mundo.<line-height=100%>⏎<#ffffdd>Afeta apenas mortos-vivos e vampiros.<line-height=100%>
+31	魔法名称_en		Chama Sagrada
+31	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: Especial　Área: Direcional<line-height=110%><size=90%>⏎Castiga a terra com um poder celestial.<line-height=100%>⏎<#ffffdd>Maior potência contra demônios， fantasmas e mortos-vivos.<line-height=100%>
+32	魔法名称_en		Monumento Divino
+32	説明_en		<size=100%>Tipo: Magia de Ataque<size=100%>　Alcance: 4　Área: 3　<line-height=110%><size=90%>⏎Um pilar divino de luz desce dos céus.<line-height=100%>⏎<#ffffdd>Maior potência contra demônios， fantasmas e mortos-vivos.<line-height=100%>
+33	魔法名称_en		Cura 1
+33	説明_en		<size=100%>Tipo: Magia de Cura<size=100%>　Alcance: 3　Área: 1　<line-height=110%><size=90%>⏎Restaura o HP de um aliado em <#5eff00>40％<#ffffff>.<line-height=100%>
+34	魔法名称_en		Cura 2
+34	説明_en		<size=100%>Tipo: Magia de Cura<size=100%>　Alcance: 4　Área: 1　<line-height=110%><size=90%>⏎Restaura o HP de um aliado em <#5eff00>70％<#ffffff>.<line-height=100%>
+35	魔法名称_en		Cura 3
+35	説明_en		<size=100%>Tipo: Magia de Cura<size=100%>　Alcance: 5　Área: 1　<line-height=110%><size=90%>⏎Restaura o HP de um aliado em <#5eff00>100％<#ffffff>.<line-height=100%>
+36	魔法名称_en		Cura Maior 1
+36	説明_en		<size=100%>Tipo: Magia de Cura<size=100%>　Alcance: 3　Área: 3　<line-height=110%><size=90%>⏎Cura o HP dos aliados em <#5eff00>30％<#ffffff>.<line-height=100%>
+37	魔法名称_en		Cura Maior 2
+37	説明_en		<size=100%>Tipo: Magia de Cura<size=100%>　Alcance: 4　Área: 3　<line-height=110%><size=90%>⏎Cura o HP dos aliados em <#5eff00>45％<#ffffff>.<line-height=100%>
+38	魔法名称_en		Cura Maior 3
+38	説明_en		<size=100%>Tipo: Magia de Cura<size=100%>　Alcance: 5　Área: 3　<line-height=110%><size=90%>⏎Cura o HP dos aliados em <#5eff00>60％<#ffffff>.<line-height=100%>
+39	魔法名称_en		Vento Purificador
+39	説明_en		<size=100%>Tipo: Magia de Cura<size=100%>　Alcance: 3　Área: 3　<line-height=110%><size=90%>[Duração]３⏎Cura o HP dos aliados em <#5eff00>20％<#ffffff> no início do seu turno.<line-height=100%>
+40	魔法名称_en		Afiar 1
+40	説明_en		<size=100%>Tipo: Magia de Aprimoramento<size=100%>　Alcance: 3　Área: 2　<line-height=110%><size=90%>[Duração]２⏎Aumenta o ATQ dos aliados em <#ffdd00>25<#ffffff>.<line-height=100%>
+41	魔法名称_en		Afiar 2
+41	説明_en		<size=100%>Tipo: Magia de Aprimoramento<size=100%>　Alcance: 3　Área: 2　<line-height=110%><size=90%>[Duração]２⏎Aumenta o ATQ dos aliados em <#ffdd00>50<#ffffff>.<line-height=100%>
+42	魔法名称_en		Afiar 3
+42	説明_en		<size=100%>Tipo: Magia de Aprimoramento<size=100%>　Alcance: 3　Área: 3　<line-height=110%><size=90%>[Duração]２⏎Aumenta o ATQ dos aliados em <#ffdd00>80<#ffffff>.<line-height=100%>
+43	魔法名称_en		Égide 1
+43	説明_en		<size=100%>Tipo: Magia de Aprimoramento<size=100%>　Alcance: 3　Área: 2　<line-height=110%><size=90%>[Duração]２⏎Aumenta a DEF dos aliados em <#ffdd00>20<#ffffff>.<line-height=100%>
+44	魔法名称_en		Égide 2
+44	説明_en		<size=100%>Tipo: Magia de Aprimoramento<size=100%>　Alcance: 4　Área: 2　<line-height=110%><size=90%>[Duração]２⏎Aumenta a DEF dos aliados em <#ffdd00>40<#ffffff>.<line-height=100%>
+45	魔法名称_en		Égide 3
+45	説明_en		<size=100%>Tipo: Magia de Aprimoramento<size=100%>　Alcance: 4　Área: 3　<line-height=110%><size=90%>[Duração]２⏎Aumenta a DEF dos aliados em <#ffdd00>60<#ffffff>.<line-height=100%>
+46	魔法名称_en		Precisão
+46	説明_en		<size=100%>Tipo: Magia de Aprimoramento<size=100%>　Alcance: 3　Área: 2　<line-height=110%><size=90%>[Duração]２⏎Aumenta a DES dos aliados em <#ffdd00>10<#ffffff>.<line-height=100%>
+47	魔法名称_en		Acelerar
+47	説明_en		<size=100%>Tipo: Magia de Aprimoramento<size=100%>　Alcance: 4　Área: 2　<line-height=110%><size=90%>[Duração]２⏎Aumenta o MOV dos aliados em <#ffdd00>2<#ffffff>.<line-height=100%>
+48	魔法名称_en		Decadência
+48	説明_en		<size=100%>Tipo: Magia de Enfraquecimento<size=100%>　Alcance: 5　Área: 1　<line-height=110%><size=90%>[Duração]２⏎Reduz a RMG do inimigo em <#88aaff>80<#ffffff>.<line-height=100%>
+49	魔法名称_en		Supressão
+49	説明_en		<size=100%>Tipo: Magia de Enfraquecimento<size=100%>　Alcance: 4　Área: 1　<line-height=110%><size=90%>[Duração]２⏎Torna as Habilidades de Comando do inimigo ineficazes.<line-height=100%>
+50	魔法名称_en		Embotar
+50	説明_en		<size=100%>Tipo: Magia de Enfraquecimento<size=100%>　Alcance: 4　Área: 2　<line-height=110%><size=90%>[Duração]２⏎Reduz o ATQ dos inimigos em <#88aaff>35<#ffffff>.<line-height=100%>
+51	魔法名称_en		Estilhaçar
+51	説明_en		<size=100%>Tipo: Magia de Enfraquecimento<size=100%>　Alcance: 5　Área: 2　<line-height=110%><size=90%>[Duração]２⏎Reduz a DEF dos inimigos em <#88aaff>35<#ffffff>.<line-height=100%>
+52	魔法名称_en		Canção de Ninar
+52	説明_en		<size=100%>Tipo: Magia Especial<size=100%>　Alcance: 4　Área: 1　<line-height=110%><size=90%>[Duração]２⏎Faz um inimigo adormecer.<line-height=100%>
+53	魔法名称_en		Encanto
+53	説明_en		<size=100%>Tipo: Magia Especial<size=100%>　Alcance: 4　Área: 1　<line-height=110%><size=90%>[Duração]２⏎Converte temporariamente um inimigo.<line-height=100%>
+54	魔法名称_en		Pedra
+54	説明_en		<size=100%>Tipo: Magia Especial<size=100%>　Alcance: 2　Área: 1　<line-height=110%><size=90%>⏎Para o Basilisco.<line-height=100%>
+55	魔法名称_en		Silêncio
+55	説明_en		<size=100%>Tipo: Magia Especial<size=100%>　Alcance: 4　Área: 1　<line-height=110%><size=90%>[Duração]２⏎Sela a magia de um inimigo.<line-height=100%>
+56	魔法名称_en		Confusão
+56	説明_en		<size=100%>Tipo: Magia Especial<size=100%>　Alcance: 4　Área: 1　<line-height=110%><size=90%>[Duração]２⏎Confunde um inimigo.<line-height=100%>
+57	魔法名称_en		Aleijar
+57	説明_en		<size=100%>Tipo: Magia Especial<size=100%>　Alcance: 4　Área: 1　<line-height=110%><size=90%>[Duração]２⏎Reduz o MOV de um inimigo.<line-height=100%>
+58	魔法名称_en		Amarrar
+58	説明_en		<size=100%>Tipo: Magia Especial<size=100%>　Alcance: 4　Área: 1　<line-height=110%><size=90%>[Duração]２⏎Paralisa um inimigo.<line-height=100%>
+59	魔法名称_en		Vazio
+59	説明_en		<size=100%>Tipo: Magia Especial<size=100%>　Alcance: 1　Área: 4　<line-height=110%><size=90%>⏎Anula efeitos negativos causados por inimigos.<line-height=100%>
+60	魔法名称_en		Cadência
+60	説明_en		<size=100%>Tipo: Magia Especial<size=100%>　Alcance: 4　Área: 1　<line-height=110%><size=90%>⏎Permite que um aliado aja novamente.<line-height=100%>
+61	魔法名称_en		Teletransporte
+61	説明_en		<size=100%>Tipo: Magia Especial<size=100%>　Alcance: 4　Área: 1　<line-height=110%><size=90%>⏎Envia todos os aliados， exceto você， para outro local.<line-height=100%>
+62	魔法名称_en		Dreno de HP
+62	説明_en		<size=100%>Tipo: Magia Especial<size=100%>　Alcance: 4　Área: 1　<line-height=110%><size=90%>⏎Rouba o HP de um inimigo.<line-height=100%>
+63	魔法名称_en		Dreno de MP
+63	説明_en		<size=100%>Tipo: Magia Especial<size=100%>　Alcance: 4　Área: 1　<line-height=110%><size=90%>⏎Rouba o MP de um inimigo.<line-height=100%>
+64	魔法名称_en		Fenrir
+64	説明_en		<size=100%>Tipo: Magia de Invocação<size=100%>　Alcance: 2　Área: 1　<line-height=110%><size=90%>⏎Invoca Fenrir.<line-height=100%>⏎<#88aaff>Só pode ser invocado com Gleipnir equipado.<line-height=100%>
+65	魔法名称_en		Valquíria
+65	説明_en		<size=100%>Tipo: Magia de Invocação<size=100%>　Alcance: 2　Área: 1　<line-height=110%><size=90%>⏎Invoca uma Valquíria.⏎<line-height=100%>
+66	魔法名称_en		Freya
+66	説明_en		<size=100%>Tipo: Magia de Invocação<size=100%>　Alcance: 2　Área: 1　<line-height=110%><size=90%>⏎Invoca Freya.⏎<line-height=100%>
+67	魔法名称_en		Lorde Demônio
+67	説明_en		<size=100%>Tipo: Magia de Invocação<size=100%>　Alcance: 2　Área: 1　<line-height=110%><size=90%>⏎Invoca um Lorde Demônio.⏎<line-height=100%>
+68	魔法名称_en		Golem de Ferro
+68	説明_en		<size=100%>Tipo: Magia de Invocação<size=100%>　Alcance: 2　Área: 1　<line-height=110%><size=90%>⏎Invoca um Golem de Ferro.⏎<line-height=100%>
+69	魔法名称_en		Salamandra
+69	説明_en		<size=100%>Tipo: Magia de Invocação<size=100%>　Alcance: 2　Área: 1　<line-height=110%><size=90%>⏎Invoca uma Salamandra.⏎<line-height=100%>
+70	魔法名称_en		Dragão Branco
+70	説明_en		<size=100%>Tipo: Magia de Invocação<size=100%>　Alcance: 2　Área: 1　<line-height=110%><size=90%>⏎Invoca um Dragão Branco.⏎<line-height=100%>
+71	魔法名称_en		Sleipnir
+71	説明_en		<size=100%>Tipo: Magia de Invocação<size=100%>　Alcance: 2　Área: 1　<line-height=110%><size=90%>⏎Invoca Sleipnir.<line-height=100%>⏎<#88aaff>Só pode ser usado com o Escudo de Odin equipado.<line-height=100%>
+72	魔法名称_en		Irmão
+72	説明_en		<size=100%>Tipo: Magia de Invocação<size=100%>　Alcance: 2　Área: 1　<line-height=110%><size=90%>⏎Invoca Irmão.<line-height=100%>⏎<#88aaff>Só pode ser usado com o Haltere equipado.<line-height=100%>
+73	魔法名称_en		Matador de Dragões
+73	説明_en		<size=100%>Tipo: Magia Especial<size=100%>　Alcance: 4　Área: 2　<line-height=110%><size=90%>⏎<line-height=100%>
+74	魔法名称_en		Afiar Debug
+74	説明_en		<size=100%>Tipo: Magia Debug<size=100%>　Alcance: 4　Área: 2　<line-height=110%><size=90%>⏎<line-height=100%>
+75	魔法名称_en		Meteoro Debug
+75	説明_en		<size=100%>Tipo: Magia Debug<size=100%>　Alcance: 6　Área: 2　<line-height=110%><size=90%>⏎<line-height=100%>

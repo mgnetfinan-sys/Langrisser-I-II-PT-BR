@@ -1,0 +1,390 @@
+linha	coluna	ingles	portugues
+8	メッセージEN		<size=80%><cspace=2em>Infantaria</size></cspace>
+9	メッセージEN		<size=80%><cspace=2em>Lanceiro</size></cspace>
+10	メッセージEN		<size=80%><cspace=2em>Cavalaria</size></cspace>
+11	メッセージEN		<size=75%><cspace=2em>Cav. Alado</size></cspace>
+12	メッセージEN		<size=80%><cspace=2em>Naval</size></cspace>
+13	メッセージEN		<size=80%><cspace=2em>Feiticeiro</size></cspace>
+14	メッセージEN		<size=80%><cspace=2em>Sacerdote</size></cspace>
+15	メッセージEN		<size=80%><cspace=2em>Bandido</size></cspace>
+16	メッセージEN		<size=80%><cspace=2em>Salteador</size></cspace>
+17	メッセージEN		<size=80%><cspace=2em>Arqueiro</size></cspace>
+18	メッセージEN		<size=80%><cspace=2em>Balista</size></cspace>
+19	メッセージEN		<size=80%><cspace=2em>Demônio</size></cspace>
+20	メッセージEN		<size=80%><cspace=2em>Morto-vivo</size></cspace>
+21	メッセージEN		<size=80%><cspace=2em>Vampiro</size></cspace>
+22	メッセージEN		<size=80%><cspace=2em>Demônio</size></cspace>
+23	メッセージEN		<size=80%><cspace=2em>Demônio</size></cspace>
+24	メッセージEN		<size=80%><cspace=2em>Demônio</size></cspace>
+25	メッセージEN		<size=80%><cspace=2em>Demônio</size></cspace>
+26	メッセージEN		<size=80%><cspace=2em>Espectro</size></cspace>
+27	メッセージEN		<size=80%><cspace=2em>Dragão</size></cspace>
+28	メッセージEN		 (Disponível no nível <color=#ff4444>
+29	メッセージEN		</color>)
+30	メッセージEN		Nenhuma magia aprendida.
+31	メッセージEN		<color=#ff4444>Magias bloqueadas por Silêncio.</color>
+32	メッセージEN		Carregando...
+33	メッセージEN		Salvando...
+34	メッセージEN		<size=70%>Capítulo</size>
+35	メッセージEN		Extras
+36	メッセージEN		<color=#ffdd00>
+37	メッセージEN		<color=#88aaff>
+38	メッセージEN		<color=#ff4444>
+39	メッセージEN		<color=#ffdd00>
+40	メッセージEN		</color>
+43	メッセージEN		Nenhum
+44	メッセージEN		 - Esquadrão
+45	メッセージEN		<color=#ffdd00>E:</color>
+48	メッセージEN		HP
+49	メッセージEN		MP
+50	メッセージEN		ATQ
+51	メッセージEN		DEF
+52	メッセージEN		AGI
+53	メッセージEN		DES
+54	メッセージEN		MAG
+55	メッセージEN		RMG
+56	メッセージEN		MOV
+57	メッセージEN		<size=80%>Área de Comando</size>
+58	メッセージEN		ATQ de Comando
+59	メッセージEN		DEF de Comando
+60	メッセージEN		MAG de Comando
+61	メッセージEN		RMG de Comando
+68	メッセージEN		<size=70%>HP</size>
+69	メッセージEN		<size=70%>MOV</size>
+70	メッセージEN		<size=70%>ATQ</size>
+71	メッセージEN		<size=70%>Nível</size>
+72	メッセージEN		<size=70%>Seu Exército</size>
+73	メッセージEN		<size=70%>Inimigos</size>
+78	メッセージEN		Atacar
+79	メッセージEN		Investir
+80	メッセージEN		Defender
+81	メッセージEN		Aguardar
+87	メッセージEN		S<size=320>air do Jogo</size>
+88	メッセージEN		O<size=320>pções</size>
+89	メッセージEN		I<size=320>dioma</size>
+90	メッセージEN		N<size=320>ovo Jogo</size>
+91	メッセージEN		C<size=320>arregar</size>
+92	メッセージEN		C<size=320>ontinuar</size>
+93	メッセージEN		N<size=320>ovo Jogo</size>
+94	メッセージEN		C<size=320>arregar</size>
+95	メッセージEN		C<size=320>ontinuar</size>
+96	メッセージEN		<size=600>O</size>pções
+97	メッセージEN		Efeitos
+98	メッセージEN		Música
+99	メッセージEN		Voz
+100	メッセージEN		Trilha Sonora
+101	メッセージEN		Moderna
+102	メッセージEN		Ver. 1991-94
+103	メッセージEN		Ver. 1993-96
+104	メッセージEN		Ver. 1995
+105	メッセージEN		Ver. 1997
+106	メッセージEN		Ver. 1998
+107	メッセージEN		Modo de Diálogo
+108	メッセージEN		Manual
+109	メッセージEN		Automático
+110	メッセージEN		Pular Batalha
+111	メッセージEN		OFF
+112	メッセージEN		OFF
+113	メッセージEN		ON
+114	メッセージEN		ON
+115	メッセージEN		Controles
+116	メッセージEN		Tipo A
+117	メッセージEN		Tipo B
+118	メッセージEN		Tipo C
+119	メッセージEN		Tipo D
+120	メッセージEN		Estilo Visual
+121	メッセージEN		Remasterizado
+122	メッセージEN		Clássico
+123	メッセージEN		Mapa Clássico
+124	メッセージEN		Personagens Clássicos
+125	メッセージEN		Restaurar Padrão
+126	メッセージEN		Confirmar
+127	メッセージEN		<size=400>D</size>ADOS DO <size=400>M</size>APA
+128	メッセージEN		Seu Exército
+129	メッセージEN		Exército Inimigo
+130	メッセージEN		Exército Aliado
+131	メッセージEN		<size=400>D</size>ADOS DO <size=400>M</size>APA
+132	メッセージEN		<size=600>M</size>udar Posição
+133	メッセージEN		<cspace=2em>Você pode mudar a posição dos seus comandantes.</cspace>
+134	メッセージEN		<cspace=2em>Não é possível mudar a posição dos comandantes neste capítulo.</cspace>
+135	メッセージEN		E<size=340>squadrões</size>
+136	メッセージEN		H<size=340>istórico</size>
+137	メッセージEN		S<size=340>alvar Rápido</size>
+138	メッセージEN		O<size=340>pções</size>
+139	メッセージEN		E<size=340>ncerrar Fase</size>
+140	メッセージEN		Condições de Vitória
+141	メッセージEN		Condições de Derrota
+142	メッセージEN		Turno
+143	メッセージEN		E<size=340>squadrões</size>
+154	メッセージEN		Acerto
+155	メッセージEN		Acerto
+156	メッセージEN		<size=600>D</size>etalhes do Comandante
+157	メッセージEN		Habilidade de Comando
+158	メッセージEN		<voffset=1.5em><size=80%>Área de Comando</size></voffset>
+159	メッセージEN		<size=70%>Abates</size>
+160	メッセージEN		E<size=250>quipamento</size>
+161	メッセージEN		C<size=340>lasses</size>
+162	メッセージEN		M<size=340>agias</size>
+163	メッセージEN		M<size=340>ercenários</size>
+164	メッセージEN		H<size=340>abilidades</size>
+165	メッセージEN		I<size=340>tens</size>
+166	メッセージEN		<size=600>M</size>agia
+167	メッセージEN		Magia
+168	メッセージEN		Custo de MP
+169	メッセージEN		<cspace=-10em><size=80%>Atacar</cspace></size>
+170	メッセージEN		<cspace=-10em><size=80%>Investir</cspace></size>
+171	メッセージEN		<cspace=-10em><size=80%>Defender</cspace></size>
+172	メッセージEN		<cspace=-10em><size=80%>Aguardar</cspace></size>
+173	メッセージEN		<cspace=-10em><size=80%>Mover</cspace></size>
+174	メッセージEN		<cspace=-10em><size=80%>Atacar</cspace></size>
+175	メッセージEN		<cspace=-10em><size=80%>Magia</cspace></size>
+176	メッセージEN		<cspace=-10em><size=80%>Comando</cspace></size>
+177	メッセージEN		<cspace=-10em><size=80%>Detalhes</cspace></size>
+178	メッセージEN		<cspace=-10em><size=80%>Aguardar</cspace></size>
+179	メッセージEN		<cspace=-1em><size=80%>Comando</cspace></size>
+180	メッセージEN		<cspace=-1em><size=80%>Comando</cspace></size>
+181	メッセージEN		<size=600>P</size>reparativos
+182	メッセージEN		Ouro
+183	メッセージEN		<size=80%>C<size=60%>ontratar Mercenários</size></size>
+184	メッセージEN		<size=80%>M<size=60%>udar Posições</size></size>
+185	メッセージEN		<size=80%>I<size=60%>niciar Batalha</size></size>
+186	メッセージEN		<voffset=0.4em><size=70%>Abates</size></voffset>
+187	メッセージEN		<voffset=0.4em><size=70%>Recuos</size></voffset>
+188	メッセージEN		Condições de Vitória
+189	メッセージEN		Condições de Derrota
+190	メッセージEN		<size=600>F</size>ormação
+191	メッセージEN		F<size=340>ormação Auto</size>
+192	メッセージEN		D<size=340>ispensar</size>
+193	メッセージEN		C<size=340>oncluir</size>
+194	メッセージEN		Indisponível
+195	メッセージEN		Indisponível
+196	メッセージEN		Indisponível
+197	メッセージEN		Indisponível
+198	メッセージEN		Indisponível
+199	メッセージEN		Indisponível
+200	メッセージEN		Indisponível
+201	メッセージEN		Indisponível
+202	メッセージEN		Indisponível
+203	メッセージEN		Indisponível
+204	メッセージEN		Indisponível
+205	メッセージEN		Indisponível
+206	メッセージEN		Ninguém contratado
+207	メッセージEN		Ninguém contratado
+208	メッセージEN		Ninguém contratado
+209	メッセージEN		Ninguém contratado
+210	メッセージEN		Ninguém contratado
+211	メッセージEN		Ninguém contratado
+212	メッセージEN		Ninguém contratado
+213	メッセージEN		Ninguém contratado
+214	メッセージEN		Ninguém contratado
+215	メッセージEN		Ninguém contratado
+216	メッセージEN		Ninguém contratado
+217	メッセージEN		Ninguém contratado
+218	メッセージEN		Custo
+219	メッセージEN		Possui
+220	メッセージEN		Escolha quantos contratar.
+221	メッセージEN		<size=600>R</size>esultados
+222	メッセージEN		Ouro Obtido
+223	メッセージEN		Total
+224	メッセージEN		<size=600>R</size>esultados
+225	メッセージEN		<size=70%>Abates</size>
+226	メッセージEN		<size=70%>Abates</size>
+227	メッセージEN		<size=70%>Abates</size>
+228	メッセージEN		<size=70%>Abates</size>
+229	メッセージEN		<size=70%>Abates</size>
+230	メッセージEN		<size=70%>Abates</size>
+231	メッセージEN		<size=70%>Abates</size>
+232	メッセージEN		<size=70%>Abates</size>
+233	メッセージEN		OBTIDO
+234	メッセージEN		OBTIDO
+235	メッセージEN		OBTIDO
+236	メッセージEN		OBTIDO
+237	メッセージEN		OBTIDO
+238	メッセージEN		OBTIDO
+239	メッセージEN		OBTIDO
+240	メッセージEN		OBTIDO
+241	メッセージEN		<size=80%>Terreno</size>
+242	メッセージEN		<size=600>H</size>istórico
+243	メッセージEN		C<size=320>omandantes</size>
+244	メッセージEN		<cspace=0.4em>L<size=340>oja</size></cspace>
+245	メッセージEN		<cspace=0.3em>H<size=340>istória</size></cspace>
+246	メッセージEN		D<size=340>ados</size>
+247	メッセージEN		P<size=340>artir</size>
+248	メッセージEN		<size=600>Á</size>rvore de Classes
+249	メッセージEN		Recompensas
+250	メッセージEN		Recompensas
+251	メッセージEN		Desbloquear esta classe?
+252	メッセージEN		Pontos de Classe Necessários
+253	メッセージEN		Sim
+254	メッセージEN		Não
+255	メッセージEN		<size=600>H</size>abilidades
+256	メッセージEN		<size=600>M</size>ercenários
+257	メッセージEN		Custo
+258	メッセージEN		Custo
+259	メッセージEN		Custo
+260	メッセージEN		Custo
+261	メッセージEN		Custo
+262	メッセージEN		<size=600>I</size>tens
+263	メッセージEN		Possui
+264	メッセージEN		<size=600>L</size>oja
+265	メッセージEN		Ouro
+266	メッセージEN		Loja
+267	メッセージEN		Comprar
+268	メッセージEN		Vender
+269	メッセージEN		Sair da Loja
+270	メッセージEN		Possui
+271	メッセージEN		Preço
+272	メッセージEN		EXP Obtida
+273	メッセージEN		Ouro Obtido
+274	メッセージEN		Obtido
+275	メッセージEN		Qualquer Botão
+276	メッセージEN		Qualquer Botão
+277	メッセージEN		<size=600>D</size>ados
+278	メッセージEN		S<size=340>alvar</size>
+279	メッセージEN		C<size=340>arregar</size>
+280	メッセージEN		C<size=340>ontinuar</size>
+281	メッセージEN		Ouro
+282	メッセージEN		Ouro
+283	メッセージEN		Ouro
+284	メッセージEN		Ouro
+285	メッセージEN		Ouro
+286	メッセージEN		Sem dados.
+287	メッセージEN		Sem dados.
+288	メッセージEN		Sem dados.
+289	メッセージEN		Sem dados.
+290	メッセージEN		Sem dados.
+291	メッセージEN		<size=70%>Cap.</size>
+292	メッセージEN		<size=70%>Cap.</size>
+293	メッセージEN		<size=70%>Cap.</size>
+294	メッセージEN		<size=70%>Cap.</size>
+295	メッセージEN		<size=70%>Cap.</size>
+301	メッセージEN		<size=650>Á</size>rvore da História
+302	メッセージEN		<size=80%>Capítulo</size>  1
+303	メッセージEN		<size=80%>Capítulo</size>  2
+304	メッセージEN		<size=80%>Capítulo</size>  3
+305	メッセージEN		<size=80%>Capítulo</size>  4
+306	メッセージEN		<size=80%>Capítulo</size>  5
+307	メッセージEN		<size=80%>Capítulo</size>  6
+308	メッセージEN		<size=80%>Capítulo</size>  7
+309	メッセージEN		<size=80%>Capítulo</size>  8
+310	メッセージEN		<size=80%>Capítulo</size>  9
+311	メッセージEN		<size=80%>Capítulo</size> 10
+312	メッセージEN		<size=80%>Capítulo</size> 11
+313	メッセージEN		<size=80%>Capítulo</size> 12
+314	メッセージEN		<size=80%>Capítulo</size> 13
+315	メッセージEN		<size=80%>Capítulo</size> 14
+316	メッセージEN		<size=80%>Capítulo</size> 15
+317	メッセージEN		<size=80%>Capítulo</size> 16
+318	メッセージEN		<size=80%>Capítulo</size> 17
+319	メッセージEN		<size=80%>Capítulo</size> 18
+320	メッセージEN		<size=80%>Capítulo</size> 19
+321	メッセージEN		<size=80%>Capítulo</size> 20
+322	メッセージEN		<size=80%>Capítulo</size>  1
+323	メッセージEN		<size=80%>Capítulo</size>  2
+324	メッセージEN		<size=80%>Capítulo</size>  3
+325	メッセージEN		<size=80%>Capítulo</size>  4
+326	メッセージEN		<size=80%>Capítulo</size>  5
+327	メッセージEN		<size=80%>Capítulo</size>  6
+328	メッセージEN		<size=80%>Capítulo</size>  7
+329	メッセージEN		<size=80%>Capítulo</size>  8
+330	メッセージEN		<size=80%>Capítulo</size>  9
+331	メッセージEN		<size=80%>Capítulo</size> 10
+332	メッセージEN		<size=80%>Capítulo</size> 11
+333	メッセージEN		<size=80%>Capítulo</size> 12
+334	メッセージEN		<size=80%>Capítulo</size> 13
+335	メッセージEN		<size=80%>Capítulo</size> 14
+336	メッセージEN		<size=80%>Capítulo</size> 15
+337	メッセージEN		<size=80%>Capítulo</size> 16
+338	メッセージEN		<size=80%>Capítulo</size> 17
+339	メッセージEN		<size=80%>Capítulo</size> 18
+340	メッセージEN		<size=80%>Capítulo</size> 19
+341	メッセージEN		<size=80%>Capítulo</size> 20
+342	メッセージEN		<size=80%>Capítulo</size> 21
+343	メッセージEN		Rota A
+344	メッセージEN		Rota B
+345	メッセージEN		Rota C
+346	メッセージEN		Rota D
+347	メッセージEN		Rota E
+348	メッセージEN		Rota F
+349	メッセージEN		Rota G
+350	メッセージEN		Rota H
+351	メッセージEN		Rota A
+352	メッセージEN		Rota B
+353	メッセージEN		Rota C
+354	メッセージEN		Rota D
+355	メッセージEN		Rota E
+356	メッセージEN		Rota F
+357	メッセージEN		Rota G
+358	メッセージEN		Rota H
+359	メッセージEN		Rota A
+360	メッセージEN		Rota B
+361	メッセージEN		Rota C
+362	メッセージEN		Rota D
+363	メッセージEN		Rota E
+364	メッセージEN		Rota F
+365	メッセージEN		Rota G
+366	メッセージEN		Rota H
+367	メッセージEN		Rota I
+368	メッセージEN		Rota J
+369	メッセージEN		Rota K
+370	メッセージEN		Rota L
+371	メッセージEN		Rota M
+372	メッセージEN		Rota A
+373	メッセージEN		Rota B
+374	メッセージEN		Rota C
+375	メッセージEN		Rota D
+376	メッセージEN		Rota E
+377	メッセージEN		Rota F
+378	メッセージEN		Rota G
+379	メッセージEN		Rota H
+380	メッセージEN		Rota I
+381	メッセージEN		Rota J
+382	メッセージEN		Rota K
+383	メッセージEN		Rota L
+384	メッセージEN		Rota M
+385	メッセージEN		Idioma
+386	メッセージEN		Idioma
+387	メッセージEN		OK
+390	メッセージEN		Tem certeza?
+391	メッセージEN		sim
+392	メッセージEN		não
+393	メッセージEN		<size=600>O</size>pções
+394	メッセージEN		Efeitos
+395	メッセージEN		Música
+396	メッセージEN		Voz
+397	メッセージEN		Trilha Sonora
+398	メッセージEN		Moderna
+399	メッセージEN		Ver. 1991-94
+400	メッセージEN		Ver. 1993-96
+401	メッセージEN		Ver. 1995
+402	メッセージEN		Ver. 1997
+403	メッセージEN		Ver. 1998
+404	メッセージEN		Modo de Diálogo
+405	メッセージEN		Manual
+406	メッセージEN		Automático
+407	メッセージEN		Pular Batalha
+408	メッセージEN		OFF
+409	メッセージEN		OFF
+410	メッセージEN		ON
+411	メッセージEN		ON
+412	メッセージEN		Gráficos
+413	メッセージEN		Teclado
+414	メッセージEN		Estilo Visual
+415	メッセージEN		Remasterizado
+416	メッセージEN		Clássico
+417	メッセージEN		Mapa Clássico
+418	メッセージEN		Personagens Clássicos
+419	メッセージEN		Restaurar Padrão
+420	メッセージEN		Confirmar
+423	メッセージEN		Tipo de tela / resolução
+424	メッセージEN		Tela cheia
+425	メッセージEN		Janela - 1280 x 720
+426	メッセージEN		Janela - 1366 x 768
+427	メッセージEN		Janela - 1600 x 900
+428	メッセージEN		Janela - 1920 x 1080
+429	メッセージEN		Janela - 2560 x 1440
+430	メッセージEN		Janela - 3840 x 2160
+431	メッセージEN		Aplicar
+432	メッセージEN		Voltar
+433	メッセージEN		Teclado
+434	メッセージEN		<size=70%>'Backspace'=Alterar / 'F1'=Aplicar / 'Delete'=Restaurar padrão / 'Esc'=Voltar

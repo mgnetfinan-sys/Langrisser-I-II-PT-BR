@@ -1,0 +1,18 @@
+TRADUÇÃO PT-BR — Langrisser I & II
+==================================
+No jogo, escolha o idioma ENGLISH: o texto em inglês foi substituído pelo português.
+
+Pastas
+  textos/       planilhas .tsv (linha, coluna, ingles, portugues). Coluna "portugues" vazia = fica em inglês.
+                A coluna "ingles" vem vazia; extrair.py a preenche a partir do seu jogo.
+  ferramentas/  scripts (precisam de Python 3 + UnityPy, numpy, Pillow)
+
+Comandos (dentro de ferramentas/)
+  python montar.py                            gera o jogo traduzido a partir do backup original
+  python restaurar.py                         volta tudo ao original
+  python extrair.py                           preenche a coluna "ingles" a partir do seu jogo
+  python limpar_ingles.py                     esvazia a coluna "ingles" (antes de um commit)
+
+Regras de texto: nunca usar vírgula comum (o script troca por "，" sozinho), manter ⏎ como quebra de linha
+e manter as tags <size=...>, <color=...> etc. Evitar Õ e Ü maiúsculos em textos de menu (a fonte SkipStd não tem espaço).
+Se a Steam "verificar integridade dos arquivos", a tradução some: basta rodar montar.py de novo.

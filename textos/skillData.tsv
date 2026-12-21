@@ -1,0 +1,301 @@
+linha	coluna	ingles	portugues
+11	スキル名称_E		Habilidade 0
+11	説明文_E		Português:0
+11	説明文ショート_E		Português:0
+12	スキル名称_E		Soldado Recruta
+12	説明文_E		DEF <#ffdd00>+5<#ffffff>　⏎Novos soldados precisam sobreviver tempo suficiente para melhorar.
+12	説明文ショート_E		DEF <#ffdd00>+5<#ffffff>　
+13	スキル名称_E		Caminho da Espada
+13	説明文_E		ATQ <#ffdd00>+5<#ffffff>　⏎O caminho da lâmina é longo e cheio de conflitos.
+13	説明文ショート_E		ATQ <#ffdd00>+5<#ffffff>　
+14	スキル名称_E		Escudeiro
+14	説明文_E		Bônus de Comandante: DEF <#ffdd00>+5%<#ffffff>　⏎Cavaleiros são treinados cedo para liderar homens na batalha.
+14	説明文ショート_E		DEF de Mercenário <#ffdd00>+5%<#ffffff>
+15	スキル名称_E		Cavaleiro Aéreo Novato
+15	説明文_E		DES <#ffdd00>+1<#ffffff>　⏎Quem conquista os céus domina o campo de batalha.
+15	説明文ショート_E		DES <#ffdd00>+1<#ffffff>　
+16	スキル名称_E		Despojos de Guerra
+16	説明文_E		ATQ de Mercenário <#ffdd00>+5%<#ffffff>　⏎Nada motiva mercenários como a promessa de saque.
+16	説明文ショート_E		ATQ de Mercenário <#ffdd00>+5%<#ffffff>　
+17	スキル名称_E		Aprendiz
+17	説明文_E		MAG <#ffdd00>+5<#ffffff>　⏎Aprendizes de feiticeiros quase só carregam baldes de água.
+17	説明文ショート_E		MAG <#ffdd00>+5<#ffffff>　
+18	スキル名称_E		Aprendiz
+18	説明文_E		MAG <#ffdd00>+5<#ffffff>　⏎Aprendizes de feiticeiros quase só carregam baldes de água.
+18	説明文ショート_E		MAG <#ffdd00>+5<#ffffff>　
+19	スキル名称_E		Acólito
+19	説明文_E		RMG <#ffdd00>+5<#ffffff>　⏎Acólitos aprendem que a fé se alimenta da oração diária.
+19	説明文ショート_E		RMG <#ffdd00>+5<#ffffff>　
+20	スキル名称_E		Acólito
+20	説明文_E		RMG <#ffdd00>+5<#ffffff>　⏎Acólitos aprendem que a fé se alimenta da oração diária.
+20	説明文ショート_E		RMG <#ffdd00>+5<#ffffff>　
+21	スキル名称_E		Orgulho
+21	説明文_E		ATQ <#ffdd00>+10<#ffffff>　⏎A combinação certa de habilidade e crença faz um cavaleiro forte.
+21	説明文ショート_E		ATQ <#ffdd00>+10<#ffffff>　
+22	スキル名称_E		Lâmina Guardiã
+22	説明文_E		DEF <#ffdd00>+10<#ffffff>　⏎Técnicas de espada para se defender também podem proteger os outros.
+22	説明文ショート_E		DEF <#ffdd00>+10<#ffffff>　
+23	スキル名称_E		Robusto
+23	説明文_E		HP <#ffdd00>+20<#ffffff>　⏎Neste mundo cruel， um corpo robusto é a chave para sobreviver.
+23	説明文ショート_E		HP <#ffdd00>+20<#ffffff>　
+24	スキル名称_E		Linhagem da Luz
+24	説明文_E		ATQ de Mercenário <#ffdd00>+5%<#ffffff>　⏎Um coração puro e olhos que brilham com esperança acolhem a todos.
+24	説明文ショート_E		ATQ de Mercenário <#ffdd00>+5%<#ffffff>　
+25	スキル名称_E		Falange
+25	説明文_E		DEF de Mercenário <#ffdd00>+10%<#ffffff>　Contra Cavalaria <#ffdd00>+20% DANO<#ffffff>　⏎Ver soldados em formação perfeita pode dispersar exércitos.
+25	説明文ショート_E		DEF de Mercenário <#ffdd00>+10%<#ffffff>　Contra Cavalaria <#ffdd00>+20% DANO<#ffffff>　
+26	スキル名称_E		Domínio do Monarca
+26	説明文_E		ATQ <#ffdd00>+5<#ffffff>　DEF <#ffdd00>+5<#ffffff>　ATQ de Mercenário <#ffdd00>+5%<#ffffff>　DEF de Mercenário <#ffdd00>+5%<#ffffff>　⏎Quem reúne os soldados conquista a coroa da vitória.
+26	説明文ショート_E		ATQ <#ffdd00>+5<#ffffff>　DEF <#ffdd00>+5<#ffffff>　ATQ de Mercenário <#ffdd00>+5%<#ffffff>　DEF de Mercenário <#ffdd00>+5%<#ffffff>　
+27	スキル名称_E		Ordem Cavaleiresca
+27	説明文_E		DEF <#ffdd00>+10<#ffffff>　HP <#ffdd00>+10<#ffffff>　⏎Prova de ser reconhecido como defensor do reino.
+27	説明文ショート_E		DEF <#ffdd00>+10<#ffffff>　HP <#ffdd00>+10<#ffffff>　
+28	スキル名称_E		Olho de Falcão
+28	説明文_E		ATQ <#ffdd00>+10<#ffffff>　AGI <#ffdd00>+5<#ffffff>　⏎Uma visão aguçada pode ser tão importante quanto uma lâmina afiada.
+28	説明文ショート_E		ATQ <#ffdd00>+10<#ffffff>　AGI <#ffdd00>+5<#ffffff>　
+29	スキル名称_E		Abordagem Naval
+29	説明文_E		ATQ <#ffdd00>+10<#ffffff>　DES <#ffdd00>+5<#ffffff>　⏎A forma mais rápida de afundar um navio é ao leme.
+29	説明文ショート_E		ATQ <#ffdd00>+10<#ffffff>　DES <#ffdd00>+5<#ffffff>　
+30	スキル名称_E		Estudo Dedicado
+30	説明文_E		RMG <#ffdd00>+10<#ffffff>　MP <#ffdd00>+4<#ffffff>　⏎Magia não é só bola de fogo. Na maior parte， é estudo.
+30	説明文ショート_E		RMG <#ffdd00>+10<#ffffff>　MP <#ffdd00>+4<#ffffff>　
+31	スキル名称_E		Orientação Herege
+31	説明文_E		MAG <#ffdd00>+10<#ffffff>　MP <#ffdd00>+4<#ffffff>　⏎A curiosidade costuma levar a caminhos sombrios.
+31	説明文ショート_E		MAG <#ffdd00>+10<#ffffff>　MP <#ffdd00>+4<#ffffff>　
+32	スキル名称_E		Barreira Mágica
+32	説明文_E		RMG <#ffdd00>+20<#ffffff>　⏎Que sua fé seja um escudo contra o mal.
+32	説明文ショート_E		RMG <#ffdd00>+20<#ffffff>　
+33	スキル名称_E		Agente da Noite
+33	説明文_E		Contra Infantaria <#ffdd00>+20% DANO<#ffffff>　Contra Cavalaria <#ffdd00><#88aaff>-20% DANO<#ffffff>　⏎O poder de derrubar seus inimigos sem errar.
+33	説明文ショート_E		Contra Infantaria <#ffdd00>+20% DANO<#ffffff>　Contra Cavalaria <#ffdd00><#88aaff>-20% DANO<#ffffff>　
+34	スキル名称_E		Mestre do Corpo a Corpo
+34	説明文_E		ATQ <#ffdd00>+20<#ffffff>　Contra Lanceiros <#ffdd00>+20% DANO<#ffffff>　⏎Quem lidera a investida é o primeiro a reclamar a glória.
+34	説明文ショート_E		ATQ <#ffdd00>+20<#ffffff>　Contra Lanceiros <#ffdd00>+20% DANO<#ffffff>　
+35	スキル名称_E		Escaramuçador
+35	説明文_E		Área de Comando <#ffdd00>+1<#ffffff>　ATQ de Mercenário <#ffdd00>+10%<#ffffff>　⏎Uma formação de apoio que aproveita bem sua mobilidade.
+35	説明文ショート_E		Área de Comando <#ffdd00>+1<#ffffff>　ATQ de Mercenário <#ffdd00>+10%<#ffffff>　
+36	スキル名称_E		Princesa Guerreira
+36	説明文_E		ATQ <#ffdd00>+20<#ffffff>　ATQ de Mercenário <#ffdd00>+10%<#ffffff>　⏎Amada por seus soldados， ela se junta a eles na linha de frente.
+36	説明文ショート_E		ATQ <#ffdd00>+20<#ffffff>　ATQ de Mercenário <#ffdd00>+10%<#ffffff>　
+37	スキル名称_E		Medalha de Assalto
+37	説明文_E		DEF <#ffdd00>+20<#ffffff>　Área de Comando <#ffdd00>+1<#ffffff>　⏎Uma honraria concedida por investir corajosamente contra a linha inimiga.
+37	説明文ショート_E		DEF <#ffdd00>+20<#ffffff>　Área de Comando <#ffdd00>+1<#ffffff>　
+38	スキル名称_E		Formação de Incursão
+38	説明文_E		ATQ <#ffdd00>+25<#ffffff>　RMG <#88aaff>-20<#ffffff>　⏎Uma investida imprudente que lança o inimigo na desordem.
+38	説明文ショート_E		ATQ <#ffdd00>+25<#ffffff>　RMG <#88aaff>-20<#ffffff>　
+39	スキル名称_E		Cavaleiro da Torrente
+39	説明文_E		DEF <#ffdd00>+10<#ffffff>　RMG <#ffdd00>+10<#ffffff>　HP <#ffdd00>+20<#ffffff>　⏎Ondas furiosas são como águas calmas para um hábil Cavaleiro Serpente.
+39	説明文ショート_E		DEF <#ffdd00>+10<#ffffff>　RMG <#ffdd00>+10<#ffffff>　HP <#ffdd00>+20<#ffffff>　
+40	スキル名称_E		Fogo de Supressão
+40	説明文_E		DEF <#88aaff>-10<#ffffff>　MAG <#ffdd00>+25<#ffffff>　MP <#ffdd00>+10<#ffffff>　⏎Deixe o avanço para os soldados rasos e continue lançando bolas de fogo!
+40	説明文ショート_E		DEF <#88aaff>-10<#ffffff>　MAG <#ffdd00>+25<#ffffff>　MP <#ffdd00>+10<#ffffff>　
+41	スキル名称_E		Muro de Miasma
+41	説明文_E		DEF <#ffdd00>+10<#ffffff>　MAG <#ffdd00>+15<#ffffff>　RMG <#ffdd00>+10<#ffffff>　MP <#ffdd00>+10<#ffffff>　⏎Uma barreira de névoa sombria com cheiro de morte.
+41	説明文ショート_E		DEF <#ffdd00>+10<#ffffff>　MAG <#ffdd00>+15<#ffffff>　RMG <#ffdd00>+10<#ffffff>　MP <#ffdd00>+10<#ffffff>　
+42	スキル名称_E		Fé Inabalável
+42	説明文_E		DEF <#ffdd00>+20<#ffffff>　RMG <#ffdd00>+15<#ffffff>　HP <#ffdd00>+20<#ffffff>　⏎Espadas enferrujam e a magia se esvai. Só a fé é eterna.
+42	説明文ショート_E		DEF <#ffdd00>+20<#ffffff>　RMG <#ffdd00>+15<#ffffff>　HP <#ffdd00>+20<#ffffff>　
+43	スキル名称_E		Coração Amoroso
+43	説明文_E		RMG <#ffdd00>+20<#ffffff>　MP <#ffdd00>+5<#ffffff>　RMG de Mercenário <#ffdd00>+10%<#ffffff>　⏎A força vence guerras， mas o amor conquista tudo.
+43	説明文ショート_E		RMG <#ffdd00>+20<#ffffff>　MP <#ffdd00>+5<#ffffff>　RMG de Mercenário <#ffdd00>+10%<#ffffff>　
+44	スキル名称_E		Muro de Ferro
+44	説明文_E		DEF <#ffdd00>+30<#ffffff>　MOV <#88aaff>-1<#ffffff>　DEF de Mercenário <#ffdd00>+15%<#ffffff>　Contra Cavalaria <#ffdd00>+20% DANO<#ffffff>　⏎Flechas， lâminas e homens se chocam contra este muro. 
+44	説明文ショート_E		DEF <#ffdd00>+30<#ffffff>　MOV <#88aaff>-1<#ffffff>⏎DEF de Mercenário <#ffdd00>+15%<#ffffff>　Contra Cavalaria <#ffdd00>+20% DANO<#ffffff>　
+45	スキル名称_E		Rugido do Deus da Espada
+45	説明文_E		ATQ <#ffdd00>+40<#ffffff>　DEF <#88aaff>-30<#ffffff>　⏎Um golpe fluido e mortal é o ápice do caminho da espada.
+45	説明文ショート_E		ATQ <#ffdd00>+40<#ffffff>　DEF <#88aaff>-30<#ffffff>　
+46	スキル名称_E		Honra do Cavaleiro
+46	説明文_E		DEF <#ffdd00>+10<#ffffff>　RMG <#ffdd00>+10<#ffffff>　DEF de Mercenário <#ffdd00>+10%<#ffffff>　⏎As habilidades de quem liderou homens em incontáveis batalhas.
+46	説明文ショート_E		DEF <#ffdd00>+10<#ffffff>　RMG <#ffdd00>+10<#ffffff>⏎DEF de Mercenário <#ffdd00>+10%<#ffffff>　
+47	スキル名称_E		Redemoinho
+47	説明文_E		ATQ <#ffdd00>+20<#ffffff>　RMG <#88aaff>-20<#ffffff>　MP <#ffdd00>+20<#ffffff>　DES <#ffdd00>+10<#ffffff>　⏎Varra o inimigo， deixando apenas terra queimada para trás.
+47	説明文ショート_E		ATQ <#ffdd00>+20<#ffffff>　RMG <#88aaff>-20<#ffffff>　MP <#ffdd00>+20<#ffffff>　DES <#ffdd00>+10<#ffffff>　
+48	スキル名称_E		Almirante
+48	説明文_E		Área de Comando <#ffdd00>+1<#ffffff>　ATQ de Mercenário <#ffdd00>+10%<#ffffff>　Contra Marinheiros <#ffdd00>+20% DANO<#ffffff>　Contra Demônios Aquáticos <#ffdd00>+20% DANO<#ffffff>　⏎Um posto que denota domínio no comando de exércitos no mar.
+48	説明文ショート_E		Área de Comando <#ffdd00>+1<#ffffff>⏎ATQ de Mercenário <#ffdd00>+10%<#ffffff>⏎Contra Marinheiros <#ffdd00>+20% DANO<#ffffff>⏎Contra Demônios Aquáticos <#ffdd00>+20% DANO<#ffffff>　
+49	スキル名称_E		Emblema da Caveira
+49	説明文_E		DEF <#88aaff>-10<#ffffff>　MAG <#ffdd00>+40<#ffffff>　HP <#88aaff>-30<#ffffff>　⏎Quem domina a arte da esquiva não tem o que temer.
+49	説明文ショート_E		DEF <#88aaff>-10<#ffffff>　MAG <#ffdd00>+40<#ffffff>　HP <#88aaff>-30<#ffffff>　
+50	スキル名称_E		Erudito Arcano
+50	説明文_E		MAG <#ffdd00>+20<#ffffff>　RMG <#ffdd00>+30<#ffffff>　HP <#88aaff>-40<#ffffff>　MP <#ffdd00>+20<#ffffff>　⏎A magia， como qualquer disciplina， exige estudo incansável.
+50	説明文ショート_E		MAG <#ffdd00>+20<#ffffff>　RMG <#ffdd00>+30<#ffffff>　HP <#88aaff>-40<#ffffff>　MP <#ffdd00>+20<#ffffff>　
+51	スキル名称_E		Luz Sagrada
+51	説明文_E		DEF <#ffdd00>+10<#ffffff>　MAG <#ffdd00>+20<#ffffff>　MP <#ffdd00>+20<#ffffff>　⏎Uma bênção da deusa para quem tem coração puro.
+51	説明文ショート_E		DEF <#ffdd00>+10<#ffffff>　MAG <#ffdd00>+20<#ffffff>　MP <#ffdd00>+20<#ffffff>　
+52	スキル名称_E		Véu Sagrado
+52	説明文_E		MAG <#ffdd00>+10<#ffffff>　RMG <#ffdd00>+20<#ffffff>　RMG de Mercenário <#ffdd00>+10%<#ffffff>　⏎A deusa sorri para quem nunca esquece de orar.
+52	説明文ショート_E		MAG <#ffdd00>+10<#ffffff>　RMG <#ffdd00>+20<#ffffff>⏎RMG de Mercenário <#ffdd00>+10%<#ffffff>　
+53	スキル名称_E		Força Furtiva
+53	説明文_E		ATQ <#ffdd00>+20<#ffffff>　MOV <#ffdd00>+2<#ffffff>　Quantidade de Mercenários <#88aaff>-1<#ffffff>　⏎Suas ordens: flanquear o inimigo e neutralizar seu comandante.
+53	説明文ショート_E		ATQ <#ffdd00>+20<#ffffff>　MOV <#ffdd00>+2<#ffffff>⏎Quantidade de Mercenários <#88aaff>-1<#ffffff>　
+54	スキル名称_E		Autoridade do Imperador
+54	説明文_E		ATQ <#ffdd00>+20<#ffffff>　MOV <#88aaff>-1<#ffffff>　Área de Comando <#ffdd00>+1<#ffffff>　ATQ de Mercenário <#ffdd00>+25%<#ffffff>　⏎Pelo medo ou pela fé， um imperador comanda seus soldados.
+54	説明文ショート_E		ATQ <#ffdd00>+20<#ffffff>　MOV <#88aaff>-1<#ffffff>⏎Área de Comando <#ffdd00>+1<#ffffff>　ATQ de Mercenário <#ffdd00>+25%<#ffffff>　
+55	スキル名称_E		Dignidade do Soberano
+55	説明文_E		MOV <#88aaff>-1<#ffffff>　Área de Comando <#ffdd00>+1<#ffffff>　DEF de Mercenário <#ffdd00>+20%<#ffffff>　RMG de Mercenário <#ffdd00>+20%<#ffffff>　⏎Soldados darão tudo para servir a um rei justo.
+55	説明文ショート_E		MOV <#88aaff>-1<#ffffff>　Área de Comando <#ffdd00>+1<#ffffff>⏎DEF de Mercenário <#ffdd00>+20%<#ffffff>⏎RMG de Mercenário <#ffdd00>+20%<#ffffff>　
+56	スキル名称_E		Olhar da Imperatriz
+56	説明文_E		ATQ <#ffdd00>+20<#ffffff>　MAG <#ffdd00>+30<#ffffff>　ATQ de Mercenário <#ffdd00>+20%<#ffffff>　DEF de Mercenário <#ffdd00>+10%<#ffffff>　⏎Um olhar dela e seus soldados avançarão com prazer rumo à morte.
+56	説明文ショート_E		ATQ <#ffdd00>+20<#ffffff>　MAG <#ffdd00>+30<#ffffff>⏎ATQ de Mercenário <#ffdd00>+20%<#ffffff>⏎DEF de Mercenário <#ffdd00>+10%<#ffffff>　
+57	スキル名称_E		Bênção das Trevas
+57	説明文_E		MP <#ffdd00>+25<#ffffff>　ATQ de Mercenário <#ffdd00>+25%<#ffffff>　⏎Abençoada pelo Caos， a donzela agora reza pela destruição.
+57	説明文ショート_E		MP <#ffdd00>+25<#ffffff>　ATQ de Mercenário <#ffdd00>+25%<#ffffff>　
+58	スキル名称_E		Coragem
+58	説明文_E		ATQ <#ffdd00>+30<#ffffff>　DEF <#ffdd00>+30<#ffffff>　MOV <#ffdd00>+2<#ffffff>　Quantidade de Mercenários <#88aaff>-2<#ffffff>⏎Contra Dragões <#ffdd00>+50% DANO<#ffffff>　⏎É na pior das crises que a alma brilha mais.
+58	説明文ショート_E		ATQ <#ffdd00>+30<#ffffff>　DEF <#ffdd00>+30<#ffffff>　MOV <#ffdd00>+2<#ffffff>⏎Quantidade de Mercenários <#88aaff>-2<#ffffff>　Contra Dragões <#ffdd00>+50% DANO<#ffffff>　
+59	スキル名称_E		Bênção da Luz
+59	説明文_E		MP <#ffdd00>+20<#ffffff>　DEF de Mercenário <#ffdd00>+20%<#ffffff>　RMG de Mercenário <#ffdd00>+20%<#ffffff>　⏎Abençoada pela luz， a donzela reza pela salvação.
+59	説明文ショート_E		MP <#ffdd00>+20<#ffffff>　DEF de Mercenário <#ffdd00>+20%<#ffffff>⏎RMG de Mercenário <#ffdd00>+20%<#ffffff>　
+60	スキル名称_E		Decreto do Cavaleiro
+60	説明文_E		RMG <#88aaff>-10<#ffffff>　HP <#ffdd00>+50<#ffffff>　ATQ de Mercenário <#ffdd00>+10%<#ffffff>　DEF de Mercenário <#ffdd00>+10%<#ffffff>　⏎O chamado deles dá aos soldados coragem para continuar lutando.
+60	説明文ショート_E		RMG <#88aaff>-10<#ffffff>　HP <#ffdd00>+50<#ffffff>⏎ATQ de Mercenário <#ffdd00>+10%<#ffffff>⏎DEF de Mercenário <#ffdd00>+10%<#ffffff>　
+61	スキル名称_E		Carnificina Sem Esforço
+61	説明文_E		ATQ <#ffdd00>+50<#ffffff>　DES <#ffdd00>+10<#ffffff>　Contra Arqueiros <#ffdd00><#88aaff>-30% DANO<#ffffff>　Contra Balistas <#ffdd00><#88aaff>-10%<#ffffff>　⏎Inimigos caem como bonecos de palha diante de tamanho poder.
+61	説明文ショート_E		ATQ <#ffdd00>+50<#ffffff>　DES <#ffdd00>+10<#ffffff>⏎Contra Arqueiros <#ffdd00><#88aaff>-30% DANO<#ffffff>⏎Contra Balistas <#ffdd00><#88aaff>-10%<#ffffff>　
+62	スキル名称_E		Demônio do Mar
+62	説明文_E		DEF <#ffdd00>+20<#ffffff>　MAG <#ffdd00>+20<#ffffff>　RMG <#ffdd00>+20<#ffffff>　MOV <#ffdd00>+1<#ffffff>　Quantidade de Mercenários <#88aaff>-1<#ffffff>　⏎O título de um grande guerreiro temido em todos os mares.
+62	説明文ショート_E		DEF <#ffdd00>+20<#ffffff>　MAG <#ffdd00>+20<#ffffff>　RMG <#ffdd00>+20<#ffffff>　MOV <#ffdd00>+1<#ffffff>　⏎Quantidade de Mercenários <#88aaff>-1<#ffffff>　
+63	スキル名称_E		Segredos Arcanos
+63	説明文_E		MAG <#ffdd00>+40<#ffffff>　RMG <#ffdd00>+20<#ffffff>　Quantidade de Mercenários <#88aaff>-1<#ffffff>　⏎Ao fim de décadas de estudo: a verdade de todas as coisas.
+63	説明文ショート_E		MAG <#ffdd00>+40<#ffffff>　RMG <#ffdd00>+20<#ffffff>　Quantidade de Mercenários <#88aaff>-1<#ffffff>　
+64	スキル名称_E		Feitiçaria Sombria
+64	説明文_E		MAG <#ffdd00>+50<#ffffff>　Área de Comando <#ffdd00>+1<#ffffff>　Contra Sacerdotes <#ffdd00><#88aaff>-20% DANO<#ffffff>　⏎Descarte tudo pelo poder， e o poder é tudo o que você precisará.
+64	説明文ショート_E		MAG <#ffdd00>+50<#ffffff>　Área de Comando <#ffdd00>+1<#ffffff>⏎Contra Sacerdotes <#ffdd00><#88aaff>-20% DANO<#ffffff>　
+65	スキル名称_E		Mensageiro Celestial
+65	説明文_E		DEF <#ffdd00>+20<#ffffff>　MAG <#ffdd00>+30<#ffffff>　RMG <#ffdd00>+20<#ffffff>　⏎Prova de que suas ações são sancionadas pela deusa.
+65	説明文ショート_E		DEF <#ffdd00>+20<#ffffff>　MAG <#ffdd00>+30<#ffffff>　RMG <#ffdd00>+20<#ffffff>　
+66	スキル名称_E		Vale Mil
+66	説明文_E		ATQ <#ffdd00>+20<#ffffff>　DEF <#ffdd00>+20<#ffffff>　MAG <#ffdd00>+20<#ffffff>　RMG <#ffdd00>+20<#ffffff>　DES <#ffdd00>+10<#ffffff>⏎Quantidade de Mercenários <#88aaff>-2<#ffffff>　⏎Com tamanho poder， subordinados só atrapalham.
+66	説明文ショート_E		ATQ <#ffdd00>+20<#ffffff>　DEF <#ffdd00>+20<#ffffff>　MAG <#ffdd00>+20<#ffffff>　RMG <#ffdd00>+20<#ffffff>　DES <#ffdd00>+10<#ffffff>⏎Quantidade de Mercenários <#88aaff>-2<#ffffff>　
+67	スキル名称_E		Corpo Gelatinoso
+67	説明文_E		Nenhum⏎É um segredo para todos...
+67	説明文ショート_E		Nenhum 
+68	スキル名称_E		Fera Interior
+68	説明文_E		ATQ <#ffdd00>+10<#ffffff>　HP <#ffdd00>+20<#ffffff>　ATQ de Mercenário <#ffdd00>+10%<#ffffff>　⏎Fome de carne e sede de sangue.
+68	説明文ショート_E		ATQ <#ffdd00>+10<#ffffff>　HP <#ffdd00>+20<#ffffff>⏎ATQ de Mercenário <#ffdd00>+10%<#ffffff>　
+69	スキル名称_E		Mal Sedutor
+69	説明文_E		DEF <#ffdd00>+10<#ffffff>　RMG <#ffdd00>+10<#ffffff>　AGI <#ffdd00>+5<#ffffff>　DEF de Mercenário <#ffdd00>+10%<#ffffff>　⏎Presas tolas atraídas por um aroma sedutor são devoradas rapidamente.
+69	説明文ショート_E		DEF <#ffdd00>+10<#ffffff>　RMG <#ffdd00>+10<#ffffff>　AGI <#ffdd00>+5<#ffffff>⏎DEF de Mercenário <#ffdd00>+10%<#ffffff>　
+70	スキル名称_E		Desejo por Conhecimento
+70	説明文_E		MAG <#ffdd00>+20<#ffffff>　RMG <#ffdd00>+15<#ffffff>　HP <#88aaff>-20<#ffffff>　⏎Mesmo sem corpo， esta alma ainda arde por conhecimento.
+70	説明文ショート_E		MAG <#ffdd00>+20<#ffffff>　RMG <#ffdd00>+15<#ffffff>　HP <#88aaff>-20<#ffffff>　
+71	スキル名称_E		Rugido do Cão Infernal
+71	説明文_E		ATQ <#ffdd00>+20<#ffffff>　DEF <#88aaff>-10<#ffffff>　Contra Lanceiros <#ffdd00>+20% DANO<#ffffff>　⏎Três cabeças significam três bocas babando para alimentar.
+71	説明文ショート_E		ATQ <#ffdd00>+20<#ffffff>　DEF <#88aaff>-10<#ffffff>　Contra Lanceiros <#ffdd00>+20% DANO<#ffffff>　
+72	スキル名称_E		Investida do Tsunami
+72	説明文_E		ATQ <#ffdd00>+15<#ffffff>　DEF <#ffdd00>+10<#ffffff>　ATQ de Mercenário <#ffdd00>+10%<#ffffff>　⏎Nada detém a investida de uma serpente marinha enfurecida.
+72	説明文ショート_E		ATQ <#ffdd00>+15<#ffffff>　DEF <#ffdd00>+10<#ffffff>⏎ATQ de Mercenário <#ffdd00>+10%<#ffffff>　
+73	スキル名称_E		Lâmina da Vingança
+73	説明文_E		ATQ <#ffdd00>+20<#ffffff>　MP <#88aaff>-10<#ffffff>　Contra Infantaria <#ffdd00>+20% DANO<#ffffff>　⏎Embora seu corpo tenha partido， seu desejo de vingança permanece.
+73	説明文ショート_E		ATQ <#ffdd00>+20<#ffffff>　MP <#88aaff>-10<#ffffff>　Contra Infantaria <#ffdd00>+20% DANO<#ffffff>　
+74	スキル名称_E		Armadura do Rancor
+74	説明文_E		ATQ <#ffdd00>+20<#ffffff>　DEF <#ffdd00>+20<#ffffff>　RMG <#ffdd00>+20<#ffffff>　AGI <#88aaff>-10<#ffffff>　⏎Esta armadura outrora polida agora está manchada de negro pelo ódio.
+74	説明文ショート_E		ATQ <#ffdd00>+20<#ffffff>　DEF <#ffdd00>+20<#ffffff>　RMG <#ffdd00>+20<#ffffff>　AGI <#88aaff>-10<#ffffff>　
+75	スキル名称_E		Pena Ardente
+75	説明文_E		DEF <#88aaff>-20<#ffffff>　MAG <#ffdd00>+20<#ffffff>　RMG <#ffdd00>+20<#ffffff>　MP <#ffdd00>+20<#ffffff>　⏎Suas penas， brilhando como o sol， estão cheias de magia poderosa.
+75	説明文ショート_E		DEF <#88aaff>-20<#ffffff>　MAG <#ffdd00>+20<#ffffff>　RMG <#ffdd00>+20<#ffffff>　MP <#ffdd00>+20<#ffffff>　
+76	スキル名称_E		Banquete do Êxtase
+76	説明文_E		MAG <#ffdd00>+20<#ffffff>　AGI <#ffdd00>+10<#ffffff>　Área de Comando <#ffdd00>+1<#ffffff>　RMG de Mercenário <#ffdd00>+10%<#ffffff>　⏎Incontáveis aventureiros caíram às suas tentações.
+76	説明文ショート_E		MAG <#ffdd00>+20<#ffffff>　AGI <#ffdd00>+10<#ffffff>　Área de Comando <#ffdd00>+1<#ffffff>　RMG de Mercenário <#ffdd00>+10%<#ffffff>　
+77	スキル名称_E		Tentáculos Furiosos
+77	説明文_E		ATQ <#ffdd00>+20<#ffffff>　DEF <#ffdd00>+15<#ffffff>　DES <#ffdd00>+10<#ffffff>　Contra Marinheiros <#ffdd00>+20% DANO<#ffffff>　⏎Seus braços em fúria podem partir um navio ao meio.
+77	説明文ショート_E		ATQ <#ffdd00>+20<#ffffff>　DEF <#ffdd00>+15<#ffffff>　DES <#ffdd00>+10<#ffffff>⏎Contra Marinheiros <#ffdd00>+20% DANO<#ffffff>　
+78	スキル名称_E		Investida Louca
+78	説明文_E		ATQ <#ffdd00>+40<#ffffff>　DEF <#88aaff>-20<#ffffff>　RMG <#88aaff>-20<#ffffff>　HP <#ffdd00>+40<#ffffff>　⏎Nenhum muro ou escudo resiste à pura fúria.
+78	説明文ショート_E		ATQ <#ffdd00>+40<#ffffff>　DEF <#88aaff>-20<#ffffff>　RMG <#88aaff>-20<#ffffff>　HP <#ffdd00>+40<#ffffff>　
+79	スキル名称_E		Punho de Pedra
+79	説明文_E		ATQ <#ffdd00>+20<#ffffff>　DEF <#88aaff>-10<#ffffff>　Contra Infantaria <#ffdd00>+20% DANO<#ffffff>　Contra Cavalaria <#ffdd00>+20% DANO<#ffffff>⏎Contra Cavaleiros Aéreos <#ffdd00><#88aaff>-20% DANO<#ffffff>　⏎Não há necessidade de truques quando se tem um braço gigante de pedra.
+79	説明文ショート_E		ATQ <#ffdd00>+20<#ffffff>　DEF <#88aaff>-10<#ffffff>⏎Contra Infantaria <#ffdd00>+20% DANO<#ffffff>⏎Contra Cavalaria <#ffdd00>+20% DANO<#ffffff>⏎Contra Cavaleiros Aéreos <#ffdd00><#88aaff>-20% DANO<#ffffff>　
+80	スキル名称_E		Instinto Feroz
+80	説明文_E		ATQ <#ffdd00>+30<#ffffff>　MOV <#ffdd00>+1<#ffffff>　HP <#ffdd00>+40<#ffffff>　Quantidade de Mercenários <#88aaff>-1<#ffffff>　⏎A única coisa em sua mente é despedaçar a presa.
+80	説明文ショート_E		ATQ <#ffdd00>+30<#ffffff>　MOV <#ffdd00>+1<#ffffff>　HP <#ffdd00>+40<#ffffff>⏎Quantidade de Mercenários <#88aaff>-1<#ffffff>　
+81	スキル名称_E		Senhor dos Mortos
+81	説明文_E		MAG <#ffdd00>+20<#ffffff>　MP <#ffdd00>+20<#ffffff>　ATQ de Mercenário <#ffdd00>+15%<#ffffff>　⏎Soldados perfeitos， os mortos seguem ordens sem hesitar.
+81	説明文ショート_E		MAG <#ffdd00>+20<#ffffff>　MP <#ffdd00>+20<#ffffff>⏎ATQ de Mercenário <#ffdd00>+15%<#ffffff>　
+82	スキル名称_E		Escamas de Obsidiana
+82	説明文_E		DEF <#ffdd00>+30<#ffffff>　RMG <#ffdd00>+30<#ffffff>　AGI <#88aaff>-5<#ffffff>　⏎Escamas mais escuras que a noite e mais duras que o aço.
+82	説明文ショート_E		DEF <#ffdd00>+30<#ffffff>　RMG <#ffdd00>+30<#ffffff>　AGI <#88aaff>-5<#ffffff>　
+83	スキル名称_E		Veneno Deicida
+83	説明文_E		ATQ <#ffdd00>+30<#ffffff>　DEF <#ffdd00>+20<#ffffff>　RMG <#88aaff>-20<#ffffff>　Quantidade de Mercenários <#88aaff>-1<#ffffff>　⏎Veneno vil， letal o bastante para matar até deuses.
+83	説明文ショート_E		ATQ <#ffdd00>+30<#ffffff>　DEF <#ffdd00>+20<#ffffff>　RMG <#88aaff>-20<#ffffff>⏎Quantidade de Mercenários <#88aaff>-1<#ffffff>　
+84	スキル名称_E		Cura de HP (P)
+84	説明文_E		Recuperação de HP (P)<#ffffff>　⏎Cura 20% do HP a cada turno.
+84	説明文ショート_E		Recuperação de HP (P)<#ffffff>　
+85	スキル名称_E		Cura de HP (G)
+85	説明文_E		Recuperação de HP (G)<#ffffff>　⏎Cura 40% do HP a cada turno.
+85	説明文ショート_E		Recuperação de HP (G)<#ffffff>　
+86	スキル名称_E		Cura de MP (P)
+86	説明文_E		Recuperação de MP (P)<#ffffff>　⏎Cura 10 MP a cada turno.
+86	説明文ショート_E		Recuperação de MP (P)<#ffffff>　
+87	スキル名称_E		Cura de MP (G)
+87	説明文_E		Recuperação de MP (G)<#ffffff>　⏎Cura 20 MP a cada turno.
+87	説明文ショート_E		Recuperação de MP (G)<#ffffff>　
+88	スキル名称_E		Custo de MP pela Metade
+88	説明文_E		Custo de MP reduzido à metade<#ffffff>　⏎Reduz pela metade o custo de MP das ações que usam MP.
+88	説明文ショート_E		Custo de MP reduzido à metade<#ffffff>　
+89	スキル名称_E		Habilidade 78:
+89	説明文_E		Nenhum⏎É um segredo para todos...
+89	説明文ショート_E		Nenhum 
+90	スキル名称_E		Habilidade 79:
+90	説明文_E		Nenhum⏎É um segredo para todos...
+90	説明文ショート_E		Nenhum 
+91	スキル名称_E		Habilidade 80:
+91	説明文_E		Nenhum⏎É um segredo para todos...
+91	説明文ショート_E		Nenhum 
+92	スキル名称_E		Habilidade 81:
+92	説明文_E		Nenhum⏎É um segredo para todos...
+92	説明文ショート_E		Nenhum 
+93	スキル名称_E		Habilidade 82:
+93	説明文_E		Nenhum⏎É um segredo para todos...
+93	説明文ショート_E		Nenhum 
+94	スキル名称_E		Habilidade 83:
+94	説明文_E		Nenhum⏎É um segredo para todos...
+94	説明文ショート_E		Nenhum 
+95	スキル名称_E		Habilidade 84:
+95	説明文_E		Nenhum⏎É um segredo para todos...
+95	説明文ショート_E		Nenhum 
+96	スキル名称_E		Habilidade 85:
+96	説明文_E		Nenhum⏎É um segredo para todos...
+96	説明文ショート_E		Nenhum 
+97	スキル名称_E		Habilidade 86:
+97	説明文_E		Nenhum⏎É um segredo para todos...
+97	説明文ショート_E		Nenhum 
+98	スキル名称_E		Habilidade 87:
+98	説明文_E		Nenhum⏎É um segredo para todos...
+98	説明文ショート_E		Nenhum 
+99	スキル名称_E		Habilidade 88:
+99	説明文_E		Nenhum⏎É um segredo para todos...
+99	説明文ショート_E		Nenhum 
+100	スキル名称_E		Habilidade 89:
+100	説明文_E		DES <#ffdd00>+1<#ffffff>　⏎É um segredo para todos...
+100	説明文ショート_E		DES <#ffdd00>+1<#ffffff>　
+101	スキル名称_E		Habilidade 90:
+101	説明文_E		DES <#ffdd00>+1<#ffffff>　⏎É um segredo para todos...
+101	説明文ショート_E		DES <#ffdd00>+1<#ffffff>　
+102	スキル名称_E		Habilidade 91:
+102	説明文_E		DES <#ffdd00>+1<#ffffff>　⏎É um segredo para todos...
+102	説明文ショート_E		DES <#ffdd00>+1<#ffffff>　
+103	スキル名称_E		Eu Sento
+103	説明文_E		MOV <#88aaff>-30<#ffffff>　DES <#ffdd00>+1<#ffffff>　⏎Cabe， então...
+103	説明文ショート_E		MOV <#88aaff>-30<#ffffff>　DES <#ffdd00>+1<#ffffff>　
+104	スキル名称_E		Cair de Pé
+104	説明文_E		DEF <#ffdd00>+500<#ffffff>　RMG <#ffdd00>+500<#ffffff>　DES <#ffdd00>+500<#ffffff>　AGI <#ffdd00>+500<#ffffff>　⏎Gatos conseguem. Agora， você também consegue.
+104	説明文ショート_E		DEF <#ffdd00>+500<#ffffff>　RMG <#ffdd00>+500<#ffffff>　DES <#ffdd00>+500<#ffffff>　AGI <#ffdd00>+500<#ffffff>　
+105	スキル名称_E		O Miado do Gato
+105	説明文_E		Área de Comando <#ffdd00>+4<#ffffff>　ATQ de Mercenário <#ffdd00>+200%<#ffffff>　DEF de Mercenário <#ffdd00>+300%<#ffffff>　MAG de Mercenário <#ffdd00>+100%<#ffffff>　RMG de Mercenário <#ffdd00>+300%<#ffffff>　⏎Não é mesmo o miado mais fofo do gato?
+105	説明文ショート_E		Área de Comando <#ffdd00>+4<#ffffff>　ATQ de Mercenário <#ffdd00>+200%<#ffffff>　DEF de Mercenário <#ffdd00>+300%<#ffffff>　MAG de Mercenário <#ffdd00>+100%<#ffffff>　RMG de Mercenário <#ffdd00>+300%<#ffffff>　
+106	スキル名称_E		Almofadas das Patas
+106	説明文_E		MOV <#ffdd00>+30<#ffffff>　⏎Tão macio e fofinho...
+106	説明文ショート_E		MOV <#ffdd00>+30<#ffffff>　
+107	スキル名称_E		Pata do Gato Branco
+107	説明文_E		ATQ <#ffdd00>+500<#ffffff>　DEF <#ffdd00>+500<#ffffff>　MAG <#ffdd00>+500<#ffffff>　RMG <#ffdd00>+500<#ffffff>　⏎Nya...
+107	説明文ショート_E		ATQ <#ffdd00>+500<#ffffff>　DEF <#ffdd00>+500<#ffffff>　MAG <#ffdd00>+500<#ffffff>　RMG <#ffdd00>+500<#ffffff>　
+108	スキル名称_E		Pata do Gato Preto
+108	説明文_E		HP <#ffdd00>+500<#ffffff>　MP <#ffdd00>+100<#ffffff>　⏎Miau...
+108	説明文ショート_E		HP <#ffdd00>+500<#ffffff>　MP <#ffdd00>+100<#ffffff>　
+109	スキル名称_E		Pedra
+109	説明文_E		Petrificação <#ffffff>　⏎Pedra， mas não role.
+109	説明文ショート_E		Petrificação <#ffffff>　
+110	スキル名称_E		Super Depuração Lendária
+110	説明文_E		ATQ <#ffdd00>+500<#ffffff>　DEF <#ffdd00>+500<#ffffff>　MOV <#ffdd00>+30<#ffffff>　HP <#ffdd00>+500<#ffffff>　MP <#ffdd00>+500<#ffffff>　⏎O verdadeiro poder do QA， liberado.
+110	説明文ショート_E		ATQ <#ffdd00>+500<#ffffff>　DEF <#ffdd00>+500<#ffffff>　MOV <#ffdd00>+30<#ffffff>　HP <#ffdd00>+500<#ffffff>　MP <#ffdd00>+500<#ffffff>　

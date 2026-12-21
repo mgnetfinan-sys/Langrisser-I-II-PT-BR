@@ -1,0 +1,814 @@
+linha	coluna	ingles	portugues
+8	メッセージEN		<size=80%>Realizar mudança de classe.</size>
+8	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+8	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+8	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+8	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+9	メッセージEN		<size=80%>Ver magias aprendidas.</size>
+9	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+9	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+9	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+9	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+10	メッセージEN		<size=80%>Ver mercenários disponíveis.</size>
+10	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+10	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+10	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+10	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+11	メッセージEN		<size=80%>Trocar as habilidades que você possui.</size>
+11	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+11	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+11	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+11	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+12	メッセージEN		<size=80%>Trocar itens equipados.</size>
+12	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+12	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+12	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+12	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+13	メッセージEN		<size=80%>Comprar itens.</size>
+13	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+13	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+13	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+13	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+14	メッセージEN		<size=80%>Vender itens.</size>
+14	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+14	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+14	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+14	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+15	メッセージEN		<size=80%>Voltar ao Menu Principal.</size>
+15	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+15	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+15	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+15	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+16	メッセージEN		<size=80%>Salvar dados.</size>
+16	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+16	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+16	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+16	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+17	メッセージEN		<size=80%>Carregar dados.</size>
+17	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+17	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+17	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+17	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+18	メッセージEN		<size=80%>Retomar o jogo a partir de um save rápido.</size>
+18	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+18	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+18	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+18	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+19	メッセージEN		<size=80%>Ver progresso ou jogar uma fase novamente.</size>
+19	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+19	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+19	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+19	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+20	メッセージEN		<size=80%>Preparar seus mercenários.</size>
+20	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=12><size=70%>Mapa Estendido </size><sprite=\"TMP_Buttons\" index=2><size=70%>Selecionar Início da Batalha </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+20	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=12><size=70%>Mapa Estendido </size><sprite=\"TMP_Buttons\" index=2><size=70%>Selecionar Início da Batalha </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+20	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=12><size=70%>Mapa Estendido </size><sprite=\"TMP_Buttons\" index=3><size=70%>Selecionar Início da Batalha </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+20	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=12><size=70%>Mapa Estendido </size><sprite=\"TMP_Buttons\" index=3><size=70%>Selecionar Início da Batalha </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+21	メッセージEN		<size=80%>Ajustar posições iniciais.</size>
+21	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=12><size=70%>Mapa Estendido </size><sprite=\"TMP_Buttons\" index=2><size=70%>Selecionar Início da Batalha </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+21	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=12><size=70%>Mapa Estendido </size><sprite=\"TMP_Buttons\" index=2><size=70%>Selecionar Início da Batalha </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+21	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=12><size=70%>Mapa Estendido </size><sprite=\"TMP_Buttons\" index=3><size=70%>Selecionar Início da Batalha </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+21	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=12><size=70%>Mapa Estendido </size><sprite=\"TMP_Buttons\" index=3><size=70%>Selecionar Início da Batalha </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+22	メッセージEN		<size=80%>Iniciar batalha.</size>
+22	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=12><size=70%>Mapa Estendido </size><sprite=\"TMP_Buttons\" index=2><size=70%>Selecionar Início da Batalha </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+22	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=12><size=70%>Mapa Estendido </size><sprite=\"TMP_Buttons\" index=2><size=70%>Selecionar Início da Batalha </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+22	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=12><size=70%>Mapa Estendido </size><sprite=\"TMP_Buttons\" index=3><size=70%>Selecionar Início da Batalha </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+22	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=12><size=70%>Mapa Estendido </size><sprite=\"TMP_Buttons\" index=3><size=70%>Selecionar Início da Batalha </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+23	メッセージEN		<size=80%>Designar mercenários aos comandantes.</size>
+23	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+23	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+23	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+23	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+24	メッセージEN		<size=80%>Designar mercenários aos comandantes.</size>
+24	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+24	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+24	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+24	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+25	メッセージEN		<size=80%>Designar mercenários aos comandantes.</size>
+25	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+25	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+25	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+25	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+26	メッセージEN		<size=80%>Designar mercenários aos comandantes.</size>
+26	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+26	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+26	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+26	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+27	メッセージEN		<size=80%>Designar mercenários aos comandantes.</size>
+27	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+27	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+27	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+27	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+28	メッセージEN		<size=80%>Designar mercenários aos comandantes.</size>
+28	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+28	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+28	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+28	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+29	メッセージEN		<size=80%>Designar mercenários aos comandantes.</size>
+29	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+29	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+29	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+29	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+30	メッセージEN		<size=80%>Designar mercenários aos comandantes.</size>
+30	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+30	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+30	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+30	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+31	メッセージEN		<size=80%>Selecione um comandante para entrar.</size>
+31	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+31	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+31	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+31	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+32	メッセージEN		<size=80%>Selecione um comandante para entrar.</size>
+32	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+32	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+32	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+32	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+33	メッセージEN		<size=80%>Selecione um comandante para entrar.</size>
+33	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+33	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+33	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+33	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+34	メッセージEN		<size=80%>Selecione um comandante para entrar.</size>
+34	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+34	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+34	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+34	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+35	メッセージEN		<size=80%>Formar esquadrões de mercenários automaticamente.</size>
+35	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+35	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+35	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+35	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+36	メッセージEN		<size=80%>Redefinir todas as formações de mercenários.</size>
+36	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+36	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+36	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+36	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+37	メッセージEN		<size=80%>Voltar ao menu de preparação.</size>
+37	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+37	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+37	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+37	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+38	メッセージEN		<size=80%>Selecione um comandante para sair.</size>
+38	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+38	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+38	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+38	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+39	メッセージEN		<size=80%>Selecione um comandante para sair.</size>
+39	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+39	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+39	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+39	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+40	メッセージEN		<size=80%>Selecione um comandante para sair.</size>
+40	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+40	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+40	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+40	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+41	メッセージEN		<size=80%>Selecione um comandante para sair.</size>
+41	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+41	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+41	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+41	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+42	メッセージEN		<size=80%>Selecione um comandante para sair.</size>
+42	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+42	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+42	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+42	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+43	メッセージEN		<size=80%>Selecione um comandante para sair.</size>
+43	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+43	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+43	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+43	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+44	メッセージEN		<size=80%>Selecione um comandante para sair.</size>
+44	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+44	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+44	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+44	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+45	メッセージEN		<size=80%>Selecione um comandante para sair.</size>
+45	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+45	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+45	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+45	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+46	メッセージEN		<size=80%>Selecione mercenários para formar um esquadrão.</size>
+46	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+46	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+46	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+46	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+47	メッセージEN		<size=80%>Selecione mercenários para formar um esquadrão.</size>
+47	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+47	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+47	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+47	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+48	メッセージEN		<size=80%>Selecione mercenários para formar um esquadrão.</size>
+48	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+48	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+48	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+48	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+49	メッセージEN		<size=80%>Selecione mercenários para formar um esquadrão.</size>
+49	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+49	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+49	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+49	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+50	メッセージEN		<size=80%>Selecione mercenários para formar um esquadrão.</size>
+50	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+50	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+50	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+50	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+51	メッセージEN		<size=80%>Selecione a quantidade de mercenários a contratar.</size>
+51	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+51	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+51	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+51	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+52	メッセージEN		<size=80%>Selecione a quantidade de mercenários a contratar.</size>
+52	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+52	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+52	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+52	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+53	メッセージEN		<size=80%>Selecione a quantidade de mercenários a contratar.</size>
+53	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+53	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+53	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+53	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+54	メッセージEN		<size=80%>Selecione a quantidade de mercenários a contratar.</size>
+54	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+54	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+54	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+54	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+55	メッセージEN		<size=80%>Selecione a quantidade de mercenários a contratar.</size>
+55	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+55	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+55	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+55	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+56	メッセージEN		<size=80%>Selecione a quantidade de mercenários a contratar.</size>
+56	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+56	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+56	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+56	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+57	メッセージEN		<size=80%>Selecione a quantidade de mercenários a contratar.</size>
+57	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+57	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+57	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+57	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+58	メッセージEN		<size=80%>Exibir lista de esquadrões.</size>
+58	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=2><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+58	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=2><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+58	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=3><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+58	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=3><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+59	メッセージEN		<size=80%>Exibir registro da história.</size>
+59	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=2><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+59	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=2><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+59	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=3><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+59	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=3><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+60	メッセージEN		<size=80%>Salvar o progresso deste capítulo.</size>
+60	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=2><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+60	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=2><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+60	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=3><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+60	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=3><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+61	メッセージEN		<size=80%>Alterar configurações do jogo.</size>
+61	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=2><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+61	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=2><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+61	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=3><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+61	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=3><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+62	メッセージEN		<size=80%>Encerrar fase do jogador.</size>
+62	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=2><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+62	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=2><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+62	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=3><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+62	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=3><size=70%>Selecionar Fim de Fase </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+63	メッセージEN		<size=80%>Navegar no menu e ver as habilidades dos comandantes.</size>
+63	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+63	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+63	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+63	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+64	メッセージEN		<size=80%>Navegar no menu e ver as habilidades dos comandantes.</size>
+64	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+64	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+64	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+64	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+65	メッセージEN		<size=80%>Navegar no menu e ver as habilidades dos comandantes.</size>
+65	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+65	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+65	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+65	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+66	メッセージEN		<size=80%>Navegar no menu e ver as habilidades dos comandantes.</size>
+66	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+66	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+66	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+66	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+67	メッセージEN		<size=80%>Navegar no menu e ver as habilidades dos comandantes.</size>
+67	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+67	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+67	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+67	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+68	メッセージEN		<size=80%>Navegar no menu e ver as habilidades dos comandantes.</size>
+68	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+68	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+68	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+68	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+69	メッセージEN		<size=80%>Navegar no menu e ver as habilidades dos comandantes.</size>
+69	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+69	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+69	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+69	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+70	メッセージEN		<size=80%>Navegar no menu e ver as habilidades dos comandantes.</size>
+70	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+70	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+70	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+70	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+71	メッセージEN		<size=80%>Navegar no menu e ver as habilidades dos comandantes.</size>
+71	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+71	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+71	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+71	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+72	メッセージEN		<size=80%>Navegar no menu e ver as habilidades dos comandantes.</size>
+72	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+72	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=3><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+72	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+72	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Filtrar Lista </size><sprite=\"TMP_Buttons\" index=2><size=70%>Info do Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+73	メッセージEN		<size=80%>Ver diálogos e reproduzir vozes.</size>
+73	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Jogar
+73	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Jogar
+73	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Jogar
+73	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Jogar
+74	メッセージEN		<size=80%>Ver diálogos e reproduzir vozes.</size>
+74	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Jogar
+74	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Jogar
+74	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Jogar
+74	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Jogar
+75	メッセージEN		<size=80%>Ver diálogos e reproduzir vozes.</size>
+75	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Jogar
+75	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Jogar
+75	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Jogar
+75	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Jogar
+76	メッセージEN		<size=80%>Ver diálogos e reproduzir vozes.</size>
+76	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Jogar
+76	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Jogar
+76	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Jogar
+76	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Jogar
+77	メッセージEN		<size=80%>Alterar volume dos efeitos.</size>
+77	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+77	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+77	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+77	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+78	メッセージEN		<size=80%>Alterar volume da BGM.</size>
+78	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+78	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+78	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+78	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+79	メッセージEN		<size=80%>Alterar volume de voz.</size>
+79	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Ouvir Amostra
+79	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Ouvir Amostra
+79	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Ouvir Amostra
+79	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Ouvir Amostra
+80	メッセージEN		<size=80%>Alterar tipo de BGM.</size>
+80	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Ouvir Amostra
+80	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Ouvir Amostra
+80	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Ouvir Amostra
+80	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Ouvir Amostra
+81	メッセージEN		<size=80%>Alterar a exibição das mensagens.</size>
+81	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+81	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+81	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+81	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+82	メッセージEN		<size=80%>Ativar para pular animações de batalha.</size>
+82	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+82	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+82	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+82	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+83	メッセージEN		<size=80%>Alterar layout dos botões.</size>
+83	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+83	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+83	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+83	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+84	メッセージEN		<size=80%>Escolher o estilo de arte.</size>
+84	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+84	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+84	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+84	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+85	メッセージEN		<size=80%>Restaurar configurações padrão.</size>
+85	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+85	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+85	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+85	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+86	メッセージEN		<size=80%>Confirmar alterações e voltar.</size>
+86	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+86	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+86	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+86	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+87	メッセージEN		<size=80%>Iniciar Langrisser I.</size>
+87	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+87	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+87	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+87	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+88	メッセージEN		<size=80%>Iniciar Langrisser II.</size>
+88	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+88	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+88	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+88	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+89	メッセージEN		<size=80%>Alterar configurações do jogo.</size>
+89	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+89	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+89	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+89	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+90	メッセージEN		<size=80%>Alterar idioma.</size>
+90	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+90	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+90	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+90	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+91	メッセージEN		<size=80%>Começar a história do início.</size>
+91	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+91	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+91	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+91	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+92	メッセージEN		<size=80%>Carregar e retomar o save.</size>
+92	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+92	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+92	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+92	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+93	メッセージEN		<size=80%>Retomar o jogo a partir de um save rápido.</size>
+93	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+93	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+93	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+93	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+94	メッセージEN		<size=80%>Começar a história do início.</size>
+94	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+94	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+94	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+94	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+95	メッセージEN		<size=80%>Carregar save e iniciar o jogo.</size>
+95	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+95	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+95	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+95	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+96	メッセージEN		<size=80%>Retomar o jogo a partir de um save rápido.</size>
+96	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+96	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+96	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+96	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+97	メッセージEN		<size=80%>Gerenciar seus comandantes.</size>
+97	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+97	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+97	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+97	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+98	メッセージEN		<size=80%>Comprar e vender itens.</size>
+98	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+98	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+98	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+98	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+99	メッセージEN		<size=80%>Ver progresso da história.</size>
+99	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+99	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+99	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+99	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+100	メッセージEN		<size=80%>Salvar ou carregar o jogo.</size>
+100	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+100	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+100	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+100	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+101	メッセージEN		<size=80%>Avançar na história.</size>
+101	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+101	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+101	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+101	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Sinopse </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+102	メッセージEN		<size=80%>Gerenciar seus comandantes.</size>
+102	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+102	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+102	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+102	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+103	メッセージEN		<size=80%>Comprar e vender itens.</size>
+103	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+103	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+103	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+103	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+104	メッセージEN		<size=80%>Ver progresso da história.</size>
+104	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+104	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+104	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+104	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+105	メッセージEN		<size=80%>Salvar ou carregar o jogo.</size>
+105	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+105	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+105	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+105	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+106	メッセージEN		<size=80%>Avançar na história.</size>
+106	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+106	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=3><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=2><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+106	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+106	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=13><size=70%>Menu do Sistema </size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=2><size=70%>Disposição das Unidades </size><sprite=\"TMP_Buttons\" index=3><size=70%>Implantar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+107	メッセージEN		97
+107	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+107	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+107	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+107	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+108	メッセージEN		Voltar ao menu principal?
+108	ボタン説明EN－Ａ		Sim
+108	ボタン説明EN－Ｂ		Não
+109	メッセージEN		Disposição inicial das unidades.
+109	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+109	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+109	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+109	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+110	メッセージEN		Sinopse
+110	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+110	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+110	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+110	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+111	メッセージEN		Menu do Sistema
+111	ボタン説明EN－Ａ		Continuar jogo
+111	ボタン説明EN－Ｂ		Voltar ao menu principal
+111	ボタン説明EN－Ｃ		Voltar à tela de título
+112	メッセージEN		 
+112	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+112	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+112	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+112	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+113	メッセージEN		Selecione um comandante para personalizar.
+113	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%></size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Menu do Comandante
+113	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%></size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Menu do Comandante
+113	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%></size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Menu do Comandante
+113	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%></size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Menu do Comandante
+114	メッセージEN		Selecione a classe do comandante.
+114	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+114	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+114	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+114	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+115	メッセージEN		Selecione um item para trocar.
+115	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=2><size=70%>Remover </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+115	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=2><size=70%>Remover </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+115	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=3><size=70%>Remover </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+115	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=3><size=70%>Remover </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+116	メッセージEN		Selecione um item para equipar.
+116	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+116	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+116	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+116	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+117	メッセージEN		Selecione uma habilidade para trocar.
+117	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=2><size=70%>Remover </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+117	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=2><size=70%>Remover </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+117	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=3><size=70%>Remover </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+117	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=3><size=70%>Remover </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+118	メッセージEN		Selecione uma habilidade para usar.
+118	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+118	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+118	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+118	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+119	メッセージEN		Ver magias aprendidas.
+119	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+119	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+119	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+119	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+120	メッセージEN		Selecione uma magia para usar.
+120	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+120	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+120	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+120	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+121	メッセージEN		Ver mercenários disponíveis.
+121	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+121	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+121	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+121	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Trocar Comandante </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+122	メッセージEN		Selecione mercenários para formar um esquadrão.
+122	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+122	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+122	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+122	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+123	メッセージEN		Você começará com este herói. Tem certeza?
+123	ボタン説明EN－Ａ		Recomeçar
+123	ボタン説明EN－Ｂ		Iniciar jogo
+123	ボタン説明EN－Ｃ		Voltar à tela de título
+124	メッセージEN		Ver atributos do comandante.
+124	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Lista de Magias
+124	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Lista de Magias
+124	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Lista de Magias
+124	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Lista de Magias
+125	メッセージEN		Ver magias aprendidas.
+125	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+125	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+125	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+125	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+126	メッセージEN		Dados do save concluído.
+126	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Encerrar Sem Salvar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+126	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Encerrar Sem Salvar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+126	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Encerrar Sem Salvar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+126	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Encerrar Sem Salvar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+127	メッセージEN		Você está usando conteúdo bônus para download.
+127	ボタン説明EN－Ａ		Não foi possível confirmar a licença do conteúdo para download. O carregamento falhou.
+128	メッセージEN		Deseja salvar?
+128	ボタン説明EN－Ａ		Sim
+128	ボタン説明EN－Ｂ		Não
+129	メッセージEN		Deseja carregar?
+129	ボタン説明EN－Ａ		Sim
+129	ボタン説明EN－Ｂ		Não
+130	メッセージEN		Voltar ao menu principal?
+130	ボタン説明EN－Ａ		Sim
+130	ボタン説明EN－Ｂ		Não
+131	メッセージEN		Voltar à tela de título?
+131	ボタン説明EN－Ａ		Sim
+131	ボタン説明EN－Ｂ		Não
+132	メッセージEN		Voltar sem confirmar as alterações?
+132	ボタン説明EN－Ａ		Sim
+132	ボタン説明EN－Ｂ		Não
+133	メッセージEN		Selecione um item para comprar.
+133	ボタン説明EN－Ａ		<sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK</size>
+133	ボタン説明EN－Ｂ		<sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK</size>
+133	ボタン説明EN－Ｃ		<sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK</size>
+133	ボタン説明EN－Ｄ		<sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK</size>
+134	メッセージEN		Selecione um item para vender.
+134	ボタン説明EN－Ａ		<sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK</size>
+134	ボタン説明EN－Ｂ		<sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK</size>
+134	ボタン説明EN－Ｃ		<sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK</size>
+134	ボタン説明EN－Ｄ		<sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK</size>
+135	メッセージEN		Voltar ao menu principal.
+135	ボタン説明EN－Ａ		<sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK</size>
+135	ボタン説明EN－Ｂ		<sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK</size>
+135	ボタン説明EN－Ｃ		<sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK</size>
+135	ボタン説明EN－Ｄ		<sprite=\"TMP_Buttons\" index=9><size=70%></size><sprite=\"TMP_Buttons\" index=8><size=70%>Próx. Info </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK</size>
+136	メッセージEN		128
+137	メッセージEN		129
+138	メッセージEN		<size=80%>Sair para fechar o aplicativo.</size>
+138	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+138	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+138	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+138	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+139	メッセージEN		<size=80%>Configurar a janela.</size>
+139	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+139	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+139	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+139	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+140	メッセージEN		<size=80%>Configurar o teclado.</size>
+140	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+140	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+140	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=0><size=70%>OK
+140	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=1><size=70%>OK
+141	メッセージEN		129
+142	メッセージEN		129
+143	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+143	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+143	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar
+143	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=7><size=70%></size><sprite=\"TMP_Buttons\" index=6><size=70%>Trocar </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar
+144	メッセージEN		Save Concluído
+144	ボタン説明EN－Ａ		Salvando dados do save concluído.
+144	ボタン説明EN－Ｂ		Recomeçar a história do início com
+144	ボタン説明EN－Ｃ		seus níveis， equipamentos e ouro mantidos.
+145	メッセージEN		Realize a mudança de classe!
+145	ボタン説明EN－Ｂ		No <color=#ffdd00>Menu do Comandante</color>， você pode mudar a classe dos seus comandantes.
+145	ボタン説明EN－Ｃ		Fazer isso os tornará mais fortes.
+146	メッセージEN		Menu do Sistema
+146	ボタン説明EN－Ａ		Retomar jogo
+146	ボタン説明EN－Ｂ		Voltar ao título
+146	ボタン説明EN－Ｃ		Como jogar
+147	メッセージEN		Tem certeza de que deseja voltar ao menu de título?
+147	ボタン説明EN－Ａ		Retomar jogo
+147	ボタン説明EN－Ｂ		Voltar ao título
+148	メッセージEN		Menu do Sistema
+148	ボタン説明EN－Ａ		Retomar jogo
+148	ボタン説明EN－Ｂ		Voltar ao menu principal
+148	ボタン説明EN－Ｃ		Como jogar
+149	メッセージEN		Tem certeza de que deseja voltar?
+149	ボタン説明EN－Ａ		Retomar jogo
+149	ボタン説明EN－Ｂ		Voltar ao menu principal
+151	メッセージEN		Capítulo 
+151	ボタン説明EN－Ａ		O progresso da história voltará a este capítulo.
+151	ボタン説明EN－Ｂ		Seu ouro， EXP e itens atuais serão mantidos， 
+151	ボタン説明EN－Ｃ		<color=#ffdd00>mas você não poderá retornar diretamente ao capítulo atual.</color>
+152	メッセージEN		Tem certeza de que deseja reverter o progresso da história?
+152	ボタン説明EN－Ａ		Sim
+152	ボタン説明EN－Ｂ		Não
+153	メッセージEN		Selecione Início Fácil.
+153	ボタン説明EN－Ａ		Você pode começar com um extra de 
+153	ボタン説明EN－Ｂ		ouro， itens e CP.
+154	メッセージEN		Deseja aceitar?
+154	ボタン説明EN－Ａ		Começar com Início Fácil
+154	ボタン説明EN－Ｂ		Começar sem Início Fácil
+155	メッセージEN		Este item será consumido， 
+155	ボタン説明EN－Ａ		e você aprenderá a magia: <color=#ffdd00>
+155	ボタン説明EN－Ｂ		Está certo?
+155	ボタン説明EN－Ｃ		Sim
+155	ボタン説明EN－Ｄ		Não
+156	メッセージEN		Este item será consumido， 
+156	ボタン説明EN－Ａ		e você aprenderá a habilidade: <color=#ffdd00>
+156	ボタン説明EN－Ｂ		Está certo?
+156	ボタン説明EN－Ｃ		Sim
+156	ボタン説明EN－Ｄ		Não
+157	メッセージEN		Este item será consumido， 
+157	ボタン説明EN－Ａ		e você obterá o mercenário: <color=#ffdd00>
+157	ボタン説明EN－Ｂ		Está certo?
+157	ボタン説明EN－Ｃ		Sim
+157	ボタン説明EN－Ｄ		Não
+158	メッセージEN		<color=#ffdd00> 
+158	ボタン説明EN－Ａ		aprendeu 
+158	ボタン説明EN－Ｂ		</color>!
+159	メッセージEN		<color=#ffdd00> 
+159	ボタン説明EN－Ａ		aprendeu 
+159	ボタン説明EN－Ｂ		</color>!
+160	メッセージEN		<color=#ffdd00> 
+160	ボタン説明EN－Ａ		agora pode usar 
+160	ボタン説明EN－Ｂ		</color>!
+161	メッセージEN		<color=#ffdd00> 
+161	ボタン説明EN－Ａ		obteve 
+161	ボタン説明EN－Ｂ		</color>CP!
+162	メッセージEN		Você obteve um item: <color=#ffdd00>
+162	ボタン説明EN－Ａ		</color>!
+163	メッセージEN		Você obteve <color=#ffdd00>
+163	ボタン説明EN－Ａ		</color>G! 
+164	メッセージEN		Você obteve <color=#ffdd00>
+164	ボタン説明EN－Ａ		</color>G 
+164	ボタン説明EN－Ｂ		como bônus de conclusão!
+165	メッセージEN		Como você não tem mais acesso ao conteúdo adicional，
+165	ボタン説明EN－Ａ		este save não pode ser carregado.
+166	メッセージEN		CP 
+166	ボタン説明EN－Ａ		foi obtido.
+167	メッセージEN		ATQ
+167	ボタン説明EN－Ａ		DEF
+167	ボタン説明EN－Ｂ		MAG
+167	ボタン説明EN－Ｃ		RMG
+167	ボタン説明EN－Ｄ		MOV
+168	メッセージEN		HP
+168	ボタン説明EN－Ａ		MP
+168	ボタン説明EN－Ｂ		AGI
+168	ボタン説明EN－Ｃ		DES
+170	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Jogar
+170	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Jogar
+170	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>Jogar
+170	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>Jogar
+171	メッセージEN		Deseja salvar?
+171	ボタン説明EN－Ａ		Sim
+171	ボタン説明EN－Ｂ		Não
+172	メッセージEN		Deseja carregar?
+172	ボタン説明EN－Ａ		Sim
+172	ボタン説明EN－Ｂ		Não
+173	メッセージEN		Comprar item?
+173	ボタン説明EN－Ａ		Sim
+173	ボタン説明EN－Ｂ		Não
+174	メッセージEN		Vender item?
+174	ボタン説明EN－Ａ		Sim
+174	ボタン説明EN－Ｂ		Não
+175	メッセージEN		Deseja implantar?
+175	ボタン説明EN－Ａ		Sim
+175	ボタン説明EN－Ｂ		Não
+176	メッセージEN		Iniciar a batalha?
+176	ボタン説明EN－Ａ		Sim
+176	ボタン説明EN－Ｂ		Não
+177	メッセージEN		Retomar seu save rápido?
+177	ボタン説明EN－Ａ		Sim
+177	ボタン説明EN－Ｂ		Não
+178	メッセージEN		129
+178	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>OK </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=2><size=70%>Comandar Todos </size><sprite=\"TMP_Buttons\" index=3><size=70%>Exibir Zona de Ataque Inimiga
+178	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>OK </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=2><size=70%>Comandar Todos </size><sprite=\"TMP_Buttons\" index=3><size=70%>Exibir Zona de Ataque Inimiga
+178	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=0><size=70%>OK </size><sprite=\"TMP_Buttons\" index=1><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=3><size=70%>Comandar Todos </size><sprite=\"TMP_Buttons\" index=2><size=70%>Exibir Zona de Ataque Inimiga
+178	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=1><size=70%>OK </size><sprite=\"TMP_Buttons\" index=0><size=70%>Voltar </size><sprite=\"TMP_Buttons\" index=3><size=70%>Comandar Todos </size><sprite=\"TMP_Buttons\" index=2><size=70%>Exibir Zona de Ataque Inimiga
+179	メッセージEN		Este recurso está desativado na demo.
+179	ボタン説明EN－Ａ		O save rápido pode ser usado na versão completa.
+180	メッセージEN		Este recurso está desativado na demo.
+180	ボタン説明EN－Ａ		Você pode jogar fases anteriores na versão completa.
+181	メッセージEN		129
+181	ボタン説明EN－Ａ		<sprite=\"TMP_Buttons\" index=2><size=80%>Executar</size>
+181	ボタン説明EN－Ｂ		<sprite=\"TMP_Buttons\" index=2><size=80%>Executar</size>
+181	ボタン説明EN－Ｃ		<sprite=\"TMP_Buttons\" index=3><size=80%>Executar</size>
+181	ボタン説明EN－Ｄ		<sprite=\"TMP_Buttons\" index=3><size=80%>Executar</size>
+182	メッセージEN		Tem certeza de que deseja sair?
+182	ボタン説明EN－Ａ		Sim
+182	ボタン説明EN－Ｂ		Não
+183	メッセージEN		Bônus da Demo
+183	ボタン説明EN－Ａ		Aceite para iniciar o jogo 
+183	ボタン説明EN－Ｂ		com ouro e CP extras.
+184	メッセージEN		Deseja receber o bônus da demo?
+184	ボタン説明EN－Ａ		Sim
+184	ボタン説明EN－Ｂ		Não
+185	メッセージEN		129
+186	メッセージEN		129
+186	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=3><size=70%>Avanço Rápido
+186	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=3><size=70%>Avanço Rápido
+186	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=2><size=70%>Avanço Rápido
+186	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=2><size=70%>Avanço Rápido
+187	メッセージEN		129
+187	ボタン説明EN－Ａ		</size><sprite=\"TMP_Buttons\" index=3><size=70%>Avanço Rápido </size><sprite=\"TMP_Buttons\" index=2><size=70%>Ocultar
+187	ボタン説明EN－Ｂ		</size><sprite=\"TMP_Buttons\" index=3><size=70%>Avanço Rápido </size><sprite=\"TMP_Buttons\" index=2><size=70%>Ocultar
+187	ボタン説明EN－Ｃ		</size><sprite=\"TMP_Buttons\" index=2><size=70%>Avanço Rápido </size><sprite=\"TMP_Buttons\" index=3><size=70%>Ocultar
+187	ボタン説明EN－Ｄ		</size><sprite=\"TMP_Buttons\" index=2><size=70%>Avanço Rápido </size><sprite=\"TMP_Buttons\" index=3><size=70%>Ocultar
+188	メッセージEN		129
+189	メッセージEN		Iniciar Novo Jogo+ com um save concluído
+189	ボタン説明EN－Ａ		permitirá jogar no Modo Desafio.
+189	ボタン説明EN－Ｂ		Não entanto， os inimigos no Modo Desafio
+189	ボタン説明EN－Ｃ		ficam mais fortes a cada vez que você o vence.
+189	ボタン説明EN－Ｄ		Iniciar Novo Jogo+ com um save concluído⏎permitirá jogar no Modo Desafio.⏎Não entanto， os inimigos no Modo Desafio⏎ficam mais fortes a cada vez que você o vence.
+190	メッセージEN		Você também pode jogar o Modo Desafio sem
+190	ボタン説明EN－Ａ		levando seus itens， atributos e ouro
+190	ボタン説明EN－Ｂ		do seu save concluído.
+191	メッセージEN		Jogar o Modo Desafio sem levar
+191	ボタン説明EN－Ａ		seu progresso vai colocar suas habilidades à prova.
+192	メッセージEN		Selecione Novo Jogo+
+192	ボタン説明EN－Ａ		Jogar com itens， atributos e ouro salvos.
+192	ボタン説明EN－Ｂ		Jogar o Modo Desafio sem itens， atributos e ouro salvos.
+192	ボタン説明EN－Ｃ		Jogar o Modo Desafio com itens， atributos e ouro salvos.
+193	メッセージEN		Deseja iniciar o Modo Desafio?
+193	ボタン説明EN－Ａ		Sim
+193	ボタン説明EN－Ｂ		Não
+194	メッセージEN		Iniciar o jogo com itens， atributos e ouro do seu save concluído?
+194	ボタン説明EN－Ａ		Sim
+194	ボタン説明EN－Ｂ		Não
+195	メッセージEN		129
+196	メッセージEN		129
+197	メッセージEN		Estes são dados do Novo Jogo+.
+197	ボタン説明EN－Ａ		Ao selecionar estes dados，
+197	ボタン説明EN－Ｂ		selecione na tela de título.
+198	メッセージEN		129

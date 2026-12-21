@@ -1,0 +1,122 @@
+linha	coluna	ingles	portugues
+6	質問_E		Bem-vindo a El Sallia. Eu sou Lucilis.⏎Neste mundo， sou conhecida⏎como a Deusa da Luz.
+7	質問_E		Estamos em tempos difíceis.⏎O mundo está ameaçado pelas trevas.
+8	質問_E		Eu esperava por alguém⏎tão corajoso quanto você.
+9	質問_E		Para testar se você é capaz⏎de salvar este mundo， farei⏎algumas perguntas.
+10	質問_E		Agora， Ledin， por favor responda às minhas perguntas.
+11	質問_E		Agora， Elwin， por favor responda às minhas perguntas.
+12	質問_E		Enquanto reabastece seus recursos，⏎você é emboscado por um inimigo.⏎O que você faz?
+12	選択肢１_E		Recuar
+12	選択肢２_E		Defender
+12	選択肢３_E		Contra-atacar
+13	質問_E		Onde você acredita que os deuses existem?
+13	選択肢１_E		Deuses Não Existem
+13	選択肢２_E		Nos Céus
+13	選択肢３_E		Dentro de Nossos Corações
+14	質問_E		Qual característica você busca ao⏎escolher quais unidades recrutar?
+14	選択肢１_E		Poder
+14	選択肢２_E		Liderança
+14	選択肢３_E		Mobilidade
+15	質問_E		Qual destes ventos você mais gosta?
+15	選択肢１_E		Brisa do Oceano
+15	選択肢２_E		Ar da Primavera
+15	選択肢３_E		Zéfiro Vivo
+16	質問_E		Quando o mundo enfrenta uma catástrofe，⏎em que você confiará para salvar a todos?
+16	選択肢１_E		Fé
+16	選択肢２_E		Conhecimento
+16	選択肢３_E		Força
+17	質問_E		O que você espera das tropas⏎sob seu comando?
+17	選択肢１_E		Trabalho Duro
+17	選択肢２_E		Obediência Total
+17	選択肢３_E		Moral Alta
+18	質問_E		Na batalha， qual estratégia você⏎usará com mais frequência em seu exército?
+18	選択肢１_E		Siga Minha Liderança
+18	選択肢２_E		Priorizar a Defesa
+18	選択肢３_E		Priorizar o Ataque
+19	質問_E		Como você vê os demônios?
+19	選択肢１_E		Inimigos Malignos
+19	選択肢２_E		Dignos de Adoração
+19	選択肢３_E		Insignificantes
+20	質問_E		Pelo que você vive neste mundo?
+20	選択肢１_E		Pelo Amor
+20	選択肢２_E		Pela Fama
+20	選択肢３_E		Pelos Meus Sonhos
+21	質問_E		Um esquadrão aliado foi cercado，⏎mas o seu também está em perigo.⏎Que ordem você dará?
+21	選択肢１_E		Recuar
+21	選択肢２_E		Manter a Posição
+21	選択肢３_E		Ajudar os Aliados
+22	質問_E		Se houvesse uma coisa na vida que⏎você pudesse ter， qual seria?
+22	選択肢１_E		Conhecimento
+22	選択肢２_E		Riqueza
+22	選択肢３_E		Poder
+23	質問_E		Se você adquirisse grande poder，⏎para que o usaria?
+23	選択肢１_E		Proteger o Povo
+23	選択肢２_E		Impor Controle
+23	選択肢３_E		Distribuir Justiça
+24	質問_E		O que é o amor para você?
+24	選択肢１_E		Algo Que Eu Dou
+24	選択肢２_E		Algo Que Eu Recebo
+24	選択肢３_E		Poder Ilimitado
+25	質問_E		O que você deseja neste mundo?
+25	選択肢１_E		Amor e Esperança
+25	選択肢２_E		Liberdade
+25	選択肢３_E		Lei e Ordem
+26	質問_E		Qual você acredita ser a característica mais⏎importante de um governante?
+26	選択肢１_E		Carisma
+26	選択肢２_E		Determinação
+26	選択肢３_E		Decisão
+27	質問_E		O que faz alguém ser um herói?
+27	選択肢１_E		Tenacidade
+27	選択肢２_E		Liderança
+27	選択肢３_E		Bravura
+28	質問_E		Um homem de verdade tem...
+28	選択肢１_E		Um Coração Compassivo
+28	選択肢２_E		Uma Alma Ardente
+28	選択肢３_E		Um Corpo de Aço
+29	質問_E		Qual é a característica mais importante⏎para se ter no campo de batalha?
+29	選択肢１_E		Genialidade Tática
+29	選択肢２_E		Raciocínio Sereno
+29	選択肢３_E		Força Incomparável
+30	質問_E		Como seria seu esquadrão ideal?
+30	選択肢１_E		Poucos Elitistas
+30	選択肢２_E		Um Exército de Soldados Rasos
+30	選択肢３_E		Só Eu
+31	質問_E		Por fim， pelo que você luta?
+31	選択肢１_E		Pela Glória
+31	選択肢２_E		Pelo Meu Lar
+31	選択肢３_E		Pelos Meus Entes Queridos
+32	質問_E		Bem-vindo à demo. Eu sou Lucilis.⏎Neste mundo， sou conhecida como a⏎Deusa da Luz.
+32	選択肢１_E		Pela Demo de Lang I
+33	質問_E		Nesta demo， você poderá⏎vivenciar o início do Langrisser I.
+33	選択肢１_E		Pela Demo de Lang I
+34	質問_E		Enquanto aproveita a história，⏎tente dominar o básico do combate.
+34	選択肢１_E		Pela Demo de Lang I
+35	質問_E		Se você salvar o jogo， pode⏎encontrar uma surpresa esperando⏎quando jogar o jogo completo.
+35	選択肢１_E		Pela Demo de Lang I
+36	質問_E		Agora， vamos começar a demo do Langrisser I.
+36	選択肢１_E		Pela Demo de Lang I
+37	選択肢１_E		Pela Demo de Lang I
+38	選択肢１_E		Pela Demo de Lang I
+39	選択肢１_E		Pela Demo de Lang I
+40	選択肢１_E		Pela Demo de Lang I
+41	選択肢１_E		Pela Demo de Lang I
+42	質問_E		Bem-vindo à demo. Eu sou Lucilis.⏎Neste mundo， sou conhecida⏎como a Deusa da Luz.
+42	選択肢１_E		Demo de Langrisser II
+43	質問_E		Nesta demo， você poderá experimentar⏎os Capítulos 4 a 6 de Langrisser II.⏎Aqui está um breve resumo dos Capítulos 1 a 3.
+43	選択肢１_E		Demo de Langrisser II
+44	質問_E		É uma era de conflitos constantes por⏎toda a terra. Elwin viaja pelo mundo⏎com um jovem mago， Hein.
+44	選択肢１_E		Demo de Langrisser II
+45	質問_E		Certo dia， eles salvam a amiga de infância de Hein，⏎Liana， de cavaleiros do Império⏎Rayguard， que buscam unificar a terra.
+45	選択肢１_E		Demo de Langrisser II
+46	質問_E		Com a ajuda de Loren， o duque local，⏎eles repelem os cavaleiros imperiais，⏎mas temem pela segurança de Liana.
+46	選択肢１_E		Demo de Langrisser II
+47	質問_E		Assim， buscam a ajuda dos sacerdotes do⏎Templo da Luz， enquanto são perseguidos⏎pelos Cavaleiros do Dragão Azul do império.
+47	選択肢１_E		Demo de Langrisser II
+48	質問_E		Ao chegar ao templo， os sacerdotes estão⏎fora caçando demônios， e o exército imperial⏎está lá procurando a lendária Espada Amaldiçoada.
+48	選択肢１_E		Demo de Langrisser II
+49	質問_E		A batalha que se segue danifica o templo.⏎Elwin e Hein então se voltam para o Reino⏎de Kalxath， a base da aliança rebelde.
+49	選択肢１_E		Demo de Langrisser II
+50	質問_E		A demo começa aqui. Se você salvar seu jogo，⏎poderá encontrar uma surpresa esperando⏎por você quando jogar o jogo completo.
+50	選択肢１_E		Demo de Langrisser II
+51	質問_E		Agora， vamos começar a Demo de Langrisser II.
+51	選択肢１_E		Demo de Langrisser II
