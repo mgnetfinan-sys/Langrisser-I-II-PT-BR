@@ -18,3 +18,8 @@ lotes/
 *.resS
 *.bak*
 *.pyc
+
+# Mod (plugins BepInEx compilados)
+!/mod/
+!/mod/*.dll
+!/mod/LEIA-ME.md
