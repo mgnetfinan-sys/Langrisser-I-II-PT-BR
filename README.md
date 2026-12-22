@@ -183,6 +183,12 @@ _traducao/
 
 ---
 
+## 🧪 Mod extra: 2x XP/ouro e balanceamento
+
+Na pasta [`mod/`](mod/LEIA-ME.md) há dois plugins BepInEx opcionais, independentes da tradução: `Xp2x.dll` (dobra XP e ouro) e `Balanceamento.dll` (ajustes de balanceamento). Só os `.dll` compilados estão publicados.
+
+---
+
 ## 🤝 Como contribuir
 
 Achou um erro de digitação, uma frase estranha ou um texto que não cabe na tela? Ajude! 💙
